@@ -6,7 +6,7 @@ RUNS is the directory of the files written by run_forge.py (78b-32-*.csv, 58-32-
 and run_synthetic.py (synthetic.csv). Writes, under this directory:
 <well>/cases.csv, <well>/by-assembly.csv, error.csv, reproduction.csv and
 synthetic/cases.csv. Reads the declared predictions and scores from the
-repository; of 78B-32 it reads only the return and EYE score files and the
+repository; of 78B-32 it reads the return, EYE and part A score files and the
 thermal samples.
 """
 import csv
@@ -143,6 +143,8 @@ def error_table(tables):
     specs = [
         ("78b-32", "return", "validation/forge78b-32/scores/part-b-return-windows.csv", "pred_v1.9.0",
          ("return", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
+        ("78b-32", "MWD Temp sensor (part A)", "validation/forge78b-32/scores/part-a-windows.csv", "pred_v1.9.0",
+         ("sensor", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
         ("78b-32", "EYE sensor", "validation/forge78b-32/scores/part-b-eye-windows.csv", "pred_v1.9.0",
          ("sensor", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
         ("58-32", "return", "validation/forge58-32/scores/windows.csv", "primary_v1.9.0",
