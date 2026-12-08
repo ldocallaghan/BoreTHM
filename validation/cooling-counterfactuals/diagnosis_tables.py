@@ -7,6 +7,12 @@ and energy-78b-32.csv and energy-58-32.csv (forge_energy.py). Writes, under
 this directory: forge-closure.csv, synthetic/energy.csv, synthetic/solutions.csv,
 synthetic/chiller-drops.csv, synthetic/above-formation.csv and
 synthetic/nov-matches.csv.
+
+`closure_check_rejects` in synthetic/energy.csv is true where the run's closure
+scale exceeds 1e-3, the tolerance of the energy-closure check on the branch
+solver-acceptance (`model1_coupled.ENERGY_CLOSURE_TOL`). Where RUNS/closure/synthetic.csv
+exists, the run_synthetic.py output of BoreTHM 1.9.0 with that check added,
+its BHCT is given beside the declared one.
 """
 import csv
 from pathlib import Path
@@ -102,6 +108,9 @@ def synthetic(runs):
     sols = read(runs/"solutions-raw.csv")
     committed = {tuple(r[k] for k in ("tvd_km", "lateral_km", "flow_m3_min", "rop_m_h", "fluid", "case")): r
                  for r in read(HERE/"synthetic"/"cases.csv")}
+    checked = {}
+    if (runs/"closure"/"synthetic.csv").exists():
+        checked = {tuple(ident(r).values()): r for r in read(runs/"closure"/"synthetic.csv")}
     by_run = {}
     for s in sols:
         by_run.setdefault((*(s[k] for k in KEY), s["case"]), []).append(s)
@@ -138,6 +147,11 @@ def synthetic(runs):
                     distinct_converged_bhct_C=";".join(f"{v:.2f}" for v in d_conv),
                     distinct_closing_bhct_C=";".join(f"{v:.2f}" for v in d_good),
                     more_than_one_solution=str(len(d_good) > 1))
+        rec["closure_check_rejects"] = str(not closes(r))
+        if checked:
+            k = checked[tuple(rid.values())]
+            rec["bhct_with_closure_check_C"] = fmt(num(k.get("bhct_C")), 2)
+            rec["closure_check_changes_bhct"] = str(rec["bhct_with_closure_check_C"] != c["bhct_C"])
         energy.append(rec)
         for x in found[1:]:
             solutions.append(ident(x) | dict(start=x["start"], status=x.get("status", ""), success=x.get("success", ""),
