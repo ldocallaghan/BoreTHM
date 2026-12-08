@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.9.1 (8 December 2026)
+## v1.9.1 (9 December 2026)
 
 **Changes to results.** None found. The five built-in sites were evaluated
 under both physics choices at this release and at v1.9.0, and every value of
