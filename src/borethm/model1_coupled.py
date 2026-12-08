@@ -95,6 +95,13 @@ NOZZLE_CD = 0.95
 SECONDS_PER_YEAR = 3.1536e7
 BLEND = 1.0                 # m, width over which a change of geometry is ramped
 T_EXPOSURE_FLOOR = 3600.0   # s
+# Acceptance of a solution by its energy balance (energy_closure). Over the
+# 2,774 FORGE 78B-32 and 58-32 drilling-window solves of the cooling
+# counterfactuals the closure scale is at most 2.1e-4, with a median of about
+# 1e-5; the solve's collocation tolerance is 1e-4. The tolerance is about five
+# times the largest FORGE value.
+ENERGY_CLOSURE_TOL = 1.0e-3
+ENERGY_CLOSURE_DZ = 0.5     # m, interval of the closure's four-point Gauss-Legendre grid
 
 
 def exposure_from_rop(md_bit, rop_m_per_h, t_circulating=0.0):
@@ -339,6 +346,61 @@ def _source_integral(source, L):
     z = np.unique(np.r_[np.linspace(0, L, 4001), knots[(knots > 0) & (knots < L)]])
     return float(np.trapezoid(np.asarray(source(z), float), z))
 
+def energy_closure(res, m_dot, t_years, k_rock, geometry, exposure, fluid, rhocp_rock, film_mult,
+                   P_surface, rock_response, annulus_model, Trock, Q_face, friction_heat, annulus_heat_W):
+    """Energy balance of a solved circulation [W].
+
+    The heat the fluid gains, integrated along the string and up the annulus
+    with c_p at the local temperature and pressure, is set against its
+    sources: heat from the rock, integrated over the hole from the same
+    conductances the solve uses; friction heat in the string and annulus and
+    at the bit nozzles, as applied by the solve and recorded in
+    res['energy_check']; the bit-face heat Q_face; and any annulus heat
+    source. The closure scale is the absolute difference over the larger of
+    the absolute gain and the sum of the absolute sources. A solution of the
+    equations closes to the collocation accuracy; a solution reported
+    converged that does not close is not accepted (ENERGY_CLOSURE_TOL).
+
+    Not evaluated, and passed, where the solve's friction heat has no
+    recorded terms: the legacy friction of hydraulics_model 'v1.5.0'.
+    """
+    if friction_heat:
+        check = res.get('energy_check') or {}
+        if 'applied_bore_W' not in check:
+            return dict(evaluated=False, passed=True, status='no recorded friction terms',
+                        tolerance=ENERGY_CLOSURE_TOL)
+        friction = float(check['applied_bore_W']) + float(check['applied_annulus_W'])
+        nozzle = float(check['nozzle_W'])
+    else:
+        friction = nozzle = 0.0
+    L = geometry.md_bit
+    n = max(int(np.ceil(L / ENERGY_CLOSURE_DZ)), 2)
+    x, w = np.polynomial.legendre.leggauss(4)
+    edges = np.linspace(0.0, L, n + 1)
+    half = np.diff(edges) / 2
+    z = ((edges[:-1] + edges[1:])[:, None] / 2 + half[:, None] * x).ravel()
+    w = (half[:, None] * w).ravel()
+    Td, Tu = res['sol'].sol(z)
+    dTd, dTu = res['sol'].sol(z, 1)
+    P = P_of_z(geometry.survey.tvd(z), P_surface)
+    gain = float(np.sum(m_dot * (_cp(Td, P, fluid) * dTd - _cp(Tu, P, fluid) * dTu) * w))
+    P_L = float(P_of_z(geometry.survey.tvd(L), P_surface))
+    cp_L = float(_cp(np.array([res['Td'][-1]]), np.array([P_L]), fluid)[0])
+    gain += m_dot * cp_L * float(res['Tu'][-1] - res['Td'][-1])
+    _, UAo, _ = conductances(z, Td, Tu, m_dot, t_years, k_rock, geometry, exposure, fluid, rhocp_rock,
+                             None, film_mult, P_surface, rock_response, annulus_model)
+    rock = float(np.sum(UAo * (np.asarray(Trock(z), float) - Tu) * w))
+    extra = 0.0 if annulus_heat_W is None else float(annulus_heat_W)
+    closure = gain - (rock + friction + nozzle + Q_face + extra)
+    scale = max(abs(gain), abs(rock) + abs(friction) + abs(nozzle) + abs(Q_face) + abs(extra), 1.0)
+    fraction = abs(closure) / scale
+    passed = bool(np.isfinite(fraction) and fraction <= ENERGY_CLOSURE_TOL)
+    return dict(evaluated=True, passed=passed, gain_W=gain, rock_W=rock, friction_W=friction,
+                nozzle_W=nozzle, face_W=float(Q_face), annulus_heat_W=extra, closure_W=closure,
+                closure_scale_fraction=fraction, tolerance=ENERGY_CLOSURE_TOL,
+                status='closes' if passed else 'energy balance does not close')
+
+
 def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
           target_rock_T=C.TARGET_ROCK_TEMP, Q_face=28000.0, t_years=1.0,
           pipe=None, k_rock=C.K_ROCK, n_nodes=160, verbose=True,
@@ -550,6 +612,14 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
                     status='diagnostic unavailable',error=f'{type(error).__name__}: {error}')
         else:
             res['energy_check']=dict(enabled=False,status='friction heating disabled')
+    if res['success']:
+        res['energy_closure'] = energy_closure(res, m_dot, t_years, k_rock, geometry, exposure, fluid,
+                                               rhocp_rock, film_mult, P_surface, rock_response, annulus_model,
+                                               Trock, Q_face, friction_heat, res['annulus_heat_W'])
+        res['success'] = res['energy_closure']['passed']
+    else:
+        res['energy_closure'] = dict(evaluated=False, passed=False, status='not converged',
+                                     tolerance=ENERGY_CLOSURE_TOL)
     if verbose:
         _print(res, T_inj, Q_face, t_years if exposure is None else "by depth")
     return res
