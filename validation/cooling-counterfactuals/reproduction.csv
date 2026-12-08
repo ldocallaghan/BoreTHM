@@ -1,0 +1,6 @@
+well,quantity,case_a_windows,declared_windows,values_compared,present_in_one_only,max_abs_difference_K
+78b-32,return,209,209,209,0,0
+78b-32,bit,209,209,209,0,0
+78b-32,sensor,209,209,205,0,0
+58-32,return,760,760,760,0,0
+58-32,bit,760,760,760,0,0
