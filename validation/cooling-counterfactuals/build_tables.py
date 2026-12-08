@@ -142,11 +142,11 @@ def error_table(tables):
     """Median change on the scored windows beside the declared RMSE and bias of v1.9.0 on the same windows."""
     specs = [
         ("78b-32", "return", "validation/forge78b-32/scores/part-b-return-windows.csv", "pred_v1.9.0",
-         ("return", "measured"), ("bit", "inferred"), ("bhct", "inferred")),
+         ("return", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
         ("78b-32", "EYE sensor", "validation/forge78b-32/scores/part-b-eye-windows.csv", "pred_v1.9.0",
-         ("sensor", "measured"), ("bit", "inferred"), ("bhct", "inferred")),
+         ("sensor", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
         ("58-32", "return", "validation/forge58-32/scores/windows.csv", "primary_v1.9.0",
-         ("return", "measured"), ("bit", "inferred"), ("bhct", "inferred")),
+         ("return", "scored at this position"), ("bit", "nearest scored position, inferred"), ("bhct", "nearest scored position, inferred")),
     ]
     out = []
     for well, target, path, column, *positions in specs:
@@ -164,7 +164,7 @@ def error_table(tables):
                     smaller = "" if s["n"] == 0 else str(abs(num(s["median"])) < rmse)
                     out.append(dict(well=well, scored_target=target, bha=bha, scored_windows=len(err),
                                     rmse_K=fmt(rmse, 2), bias_K=fmt(bias, 2), case=case, position=p,
-                                    comparison=basis, windows=s["n"], median_change_K=s["median"],
+                                    error_position=basis, windows=s["n"], median_change_K=s["median"],
                                     min_change_K=s["min"], max_change_K=s["max"],
                                     abs_median_below_rmse=smaller))
     write(HERE/"error.csv", out)
