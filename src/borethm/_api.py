@@ -70,6 +70,10 @@ def circulating_temperatures(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT,
     downhole heat. transitions is abrupt or the zero-local-loss gradual
     idealisation. New geometry fields supply connection and tool losses.
     energy_check reports assigned and applied heat in W when enabled.
+    energy_closure records the energy balance of a converged solution:
+    the heat the fluid gains against the heat from the rock, friction,
+    the bit nozzles and the bit face. A solution whose balance differs by
+    more than ENERGY_CLOSURE_TOL, 1e-3 of the balance, is unsuccessful.
     friction selects Blasius or Colebrook for internal passages and
     for the original Bingham annulus. roughness is absolute wall roughness [m],
     zero by default, and requires friction='colebrook' when non-zero. The

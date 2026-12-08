@@ -1,5 +1,24 @@
 # Release checklist
 
+## v1.9.1
+
+- [x] Bring in the energy-balance check of `model1_coupled.solve` with its tests, unchanged.
+- [x] Compare every `result_dict` value of the five built-in sites under both physics choices with v1.9.0, excluding `versions`.
+- [x] Reproduce case A of the FORGE 78B-32 and 58-32 forecasts of the cooling counterfactuals with the check.
+- [x] Run the golden and slow test modules with the check.
+- [x] Compare public names and signatures with v1.9.0.
+- [x] Run the fast suite locally.
+- [x] Build and check the wheel and source distribution.
+- [x] Check a fresh wheel installation outside the checkout.
+- [x] Run the link checker and the strict documentation build from a clean export.
+- [x] Confirm that the results archives under `validation/` are unchanged since they were committed.
+- [ ] Confirm the citation date against the actual tag date.
+- [ ] Record the fast matrix and slow job from CI.
+- [ ] Tag v1.9.1 and publish the GitHub release.
+- [ ] Check PyPI, the website and the Zenodo version DOI, and record publication.
+
+See the [v1.9.1 release record](../releases/v1.9.1.md) for the checks and publication status.
+
 ## v1.9.0
 
 - [x] Apply a stated trip time or trip scale to the open-hole trip profile, with fast tests that fail before the fix.

@@ -1,5 +1,78 @@
 # Changelog
 
+## v1.9.1 (8 December 2026)
+
+**Changes to results.** None found. The five built-in sites were evaluated
+under both physics choices at this release and at v1.9.0, and every value of
+the `result_dict` apart from `versions` was compared exactly, each number,
+string and flag counted once, 71,976 in all: none changed, none is missing and
+none is added. Case A of the FORGE 78B-32 and 58-32 forecasts of the cooling
+counterfactuals, 209 and 760 windows, gives output files identical byte for
+byte to those of v1.9.0. A result changes where a solution that converged
+before has a balance that does not close; the one such case found is described
+under "The case it rejects".
+
+**Energy balance of a circulation solution.** `model1_coupled.solve`, which
+`circulating_temperatures` and the evaluator use, now checks the energy
+balance of every solution that the collocation solver reports converged. The
+heat the fluid gains along the string, at the bit and up the annulus, with the
+heat capacity at the local temperature and pressure, is compared with the heat
+from the rock, the friction heat in the string and annulus, the heat at the bit
+nozzles and the bit-face heat. The closure scale is the absolute difference
+over the larger of the absolute gain and the sum of the absolute sources. A
+solution whose closure scale exceeds `ENERGY_CLOSURE_TOL`, 1 × 10⁻³, has
+`success` false, and `solve_seeded` goes on to its next starting guess. The
+result's new `energy_closure` entry records the terms, the closure scale and
+the status. The check is not evaluated for the legacy friction of
+`hydraulics_model='v1.5.0'`, which records no friction terms.
+
+**Tolerance.** Over 2,774 drilling-window solves on FORGE 78B-32 and 58-32 the
+largest closure scale is 2.12 × 10⁻⁴, and the collocation tolerance of the
+solve is 1 × 10⁻⁴. The tolerance is about five times the largest FORGE value.
+Over the 118 solves of the UT Austin benchmark (`studies.benchmark_utaustin`)
+the largest closure scale is 5.7 × 10⁻⁴, within a factor of two of the
+tolerance.
+
+**The case it rejects.** Of the 324 synthetic horizontal wells of the cooling
+counterfactuals (`validation/cooling-counterfactuals`), the check rejects one
+solution: a well of 3.5 km true vertical depth with an 8 km lateral, at
+2.5 m³/min and 2 m/h with a 32.2 °C inlet. There the seeded solve had reported
+465.61 °C in the annulus at the bit, within the 480 °C bound, with a closure
+scale of 3.71 × 10⁻³. With the check it gives 227.02 °C, whose balance closes.
+Every other run gives the same result.
+
+**Limit.** The check finds a solution that does not satisfy the energy balance.
+It does not find a second solution that does: on another synthetic well a
+uniform-exposure seed of one year reaches 399.99 °C at the bit with a closure
+scale of 5.05 × 10⁻⁴ and a return of 283 °C, where the seeded solve gives
+203.83 °C.
+
+**Radial wall solver.** `wall_temperatures` (`wall_thermal.run`) accepts
+`dt_max`, a largest radial time step in seconds, and `grid_power`, which with a value above 1 places more
+nodes near the wall. `WallGrid` has the matching field `power`, default 1, the
+logarithmic grid. With `dt_max` given, the liquid node's equation is eliminated
+before the tridiagonal solve; in a state with an infinite film coefficient
+the fluid and the first rock node share one temperature. `time_steps` raises
+`ValueError` for a largest step that is not finite and positive. With the
+defaults the grid and the steps are as before.
+
+**Run-in and recovery models.** New modules, outside the public names, model a
+well column whose fluid moves by volume: `moving_column` (volume transport and
+radial recovery), `liquid_parcels`, `run_in_column` (after Zhang et al., 2026,
+Eqs. 4 to 25), `layered_tool` (the steel and bore-fluid heat storage of a tool,
+Eqs. 26 to 52) and `column_replay` (prescribed motion, recovery and circulation
+on one column). No evaluator calculation uses them.
+
+**Study.** `studies.ecd_temperature` calculates the equivalent circulating
+density at the bit on three FORGE 58-32 drilling windows under three fluid
+temperature treatments.
+
+**Documentation.** The website has a theme of the project's own, which replaces
+Material, with equations set by KaTeX and figures served from the site. The
+maintenance pages link to GitHub. The development log is at
+`validation/model-development/LOG.md`. The API and limitations pages describe
+the energy-balance check.
+
 ## v1.9.0 (16 November 2026)
 
 **Changes to results.** None. The five built-in sites were evaluated under
