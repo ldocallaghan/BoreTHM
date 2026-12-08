@@ -101,19 +101,32 @@ The error at a position is the declared v1.9.0 score on the same windows: the ro
 |---|---|---:|---:|---:|---|
 | 78B-32 | return | 75 | 2.25 | −1.38 | −24.32 / 1.85 / −22.10 |
 | 78B-32 | EYE sensor | 32 | 19.23 | 0.10 | −21.17 / −36.62 / −60.87 |
+| 78B-32 | `MWD Temp` sensor, part A | 108 | 9.55 | −3.00 | −15.03 / −10.43 / −26.37 |
 | 58-32 | return | 760 | 1.95 | −1.18 | −24.33 / 0.07 / −24.24 |
 
-The 78B-32 downhole error is that of the `EYE TEMP` channel of the Scientific Drilling tool on BHA 14 and 15. The part A scores of the SLB `MWD Temp` channel are outside the files this analysis reads.
+The 78B-32 downhole errors are those of two channels. `EYE TEMP` is the Scientific Drilling tool's on BHA 14 and 15, scored in part B. `MWD Temp` is the SLB tool's, scored in part A on the 108 windows of [part-a-windows.csv](../forge78b-32/scores/part-a-windows.csv); its count, RMSE and bias match the v1.9.0 row of the committed `summary.csv` (calculated). BHA 9 has no scored part A window.
+
+Part A score and median change at the sensor by assembly, K (calculated, [error.csv](error.csv)):
+
+| BHA | Windows | RMSE | Bias | B | C | D |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 3 | 42.47 | −25.78 | −9.43 | 0.00 | −9.43 |
+| 3 | 18 | 5.90 | −3.29 | −23.20 | 0.00 | −23.20 |
+| 4 | 10 | 0.88 | 0.63 | −26.35 | 0.02 | −26.32 |
+| 6 | 15 | 10.42 | −6.56 | −11.75 | −6.85 | −18.91 |
+| 7 | 44 | 5.42 | −0.79 | −14.57 | −15.65 | −31.37 |
+| 10 | 18 | 6.98 | −3.36 | −20.41 | −25.22 | −49.33 |
 
 - **Return.** The chiller's change at the return, −24.32 K on 78B-32 and −24.33 K on 58-32, is 10.8 and 12.5 times the RMSE. The coating's change at the return, 1.85 K on 78B-32 and 0.07 K on 58-32, is smaller than the RMSE on both wells, and on 78B-32 it is of the size of the bias, −1.38 K. By assembly on 78B-32 the coating's change at the return is smaller than the RMSE on BHA 9, 10 and 14, and larger on BHA 11, 15 and 21 (calculated).
-- **Downhole sensor, 78B-32.** The RMSE of 19.23 K is of the size of the chiller's change at the sensor, −21.17 K. On BHA 15 the chiller's change, −21.16 K, is smaller than that assembly's RMSE of 22.24 K. The coating's change, −36.62 K, and the combined change, −60.87 K, are 1.9 and 3.2 times the RMSE (calculated).
+- **`MWD Temp` sensor, 78B-32, part A.** Over the 108 windows the median changes of B, C and D, −15.03, −10.43 and −26.37 K, are each larger than the RMSE of 9.55 K, by 1.6, 1.1 and 2.8 times. By assembly: on BHA 1, with an RMSE of 42.47 K, all three changes are smaller than the RMSE; on BHA 3, 4 and 6 the coating's change is smaller and those of B and D are larger; on BHA 7 and 10 all three are larger (calculated).
+- **EYE sensor, 78B-32.** The RMSE of 19.23 K is of the size of the chiller's change at the sensor, −21.17 K. On BHA 15 the chiller's change, −21.16 K, is smaller than that assembly's RMSE of 22.24 K. The coating's change, −36.62 K, and the combined change, −60.87 K, are 1.9 and 3.2 times the RMSE (calculated).
 - **Bit, by inference.** On 78B-32 the median changes at the bit and at the sensor agree to within 0.01 K on every assembly with a sensor (calculated), so the sensor's error is the nearest guide to the error at the bit. On 58-32 the only scored position is the return, at surface, with the bit up to 2,295 m below it, so the return's error of 1.95 K says little about the error at the bit (inferred).
 
 ## Synthetic wells like NOV's
 
 Each well is vertical to a kick-off point, builds at 3 degrees per 30 m and reaches its true vertical depth at 90 degrees, then continues horizontally. The formation is 196 °C at that depth, on a linear geotherm from 15 °C at surface. The string, casing, bit nozzles and rock are the package's reference programme and defaults, the mud is the package's water-based mud at 1,200 kg/m³, and the well is drilled from surface at a constant rate with continuous circulation. Case A takes NOV's 61.7 °C at the inlet and case B its 32.2 °C. The declaration gives each value and its source. No oil-based mud was run, because the package has no oil-based fluid model and adding one is a change to model code.
 
-All 324 runs report converged (calculated, [synthetic/cases.csv](synthetic/cases.csv)). One of them is spurious: case B at 3.5 km depth, 8 km lateral, 2.5 m³/min and 2 m/h gives 465.61 °C in the annulus at the bit and a return of 49.86 °C, while case A of the same well gives 230.00 °C at the bit and a return of 70.41 °C. The solver's test of convergence accepts temperatures up to 480 °C. The row is kept as run, and no other run has a case B above its case A.
+All 324 runs report converged (calculated, [synthetic/cases.csv](synthetic/cases.csv)). One of them is spurious: case B at 3.5 km depth, 8 km lateral, 2.5 m³/min and 2 m/h gives 465.61 °C in the annulus at the bit and a return of 49.86 °C, while case A of the same well gives 230.00 °C at the bit and a return of 70.41 °C. The solver's test of convergence accepts temperatures up to 480 °C. The row is kept as run, and no other run has a case B above its case A. Its energy balance does not close, and the solution of the same run that closes gives 227.02 °C; four runs are flagged. Both are set out under [Diagnosis of the synthetic runs](#diagnosis-of-the-synthetic-runs).
 
 BHCT, °C (calculated). Combinations within 5 K of NOV's 186 °C (case B) or 159 °C (case D) are in bold.
 
@@ -178,16 +191,118 @@ BHCT, °C (calculated). Combinations within 5 K of NOV's 186 °C (case B) or 159
 
 Other features of the range (calculated):
 
-- 48 of the 324 runs give a BHCT above the 196 °C formation, up to 233.56 °C, leaving out the spurious run. All are case A or B on a 4 or 8 km lateral. The model's friction heating is on in every run; that it causes the excess is inferred and was not tested.
-- The chiller alone lowers the BHCT by 0.4 to 102.2 K, a median of 12.7 K, for an inlet drop of 29.5 K, leaving out the spurious run. Every drop above 55 K is at 1.5 m³/min, the largest 102.2 K at 3.5 km depth, 4 km lateral and 2 m/h. The cause was not examined.
+- 48 of the 324 runs give a BHCT above the 196 °C formation, up to 233.56 °C, leaving out the spurious run. All are case A or B on a 4 or 8 km lateral. Solved without friction heat, all fall below 196 °C; see the diagnosis.
+- The chiller alone lowers the BHCT by 0.4 to 102.2 K, a median of 12.7 K, for an inlet drop of 29.5 K, leaving out the spurious run. Every drop above 55 K is at 1.5 m³/min, the largest 102.2 K at 3.5 km depth, 4 km lateral and 2 m/h. The diagnosis compares the balances of A and B in these wells.
 - The coating alone lowers the BHCT by 22.3 to 84.4 K, a median of 57.2 K. Case D at 0.508 mm is 1.2 to 23.1 K warmer than at 0.762 mm, a median of 13.0 K.
+
+## Diagnosis of the synthetic runs
+
+[diagnosis.md](diagnosis.md) was committed alone in `1c4db07` at 16:12:22 +01:00 on 8 December 2026, before any of the checks below was run. It defines an energy balance for each run, a tolerance for its closure, the repeated solves, three questions and three flags. Every check uses BoreTHM 1.9.0 from the release. No result in [synthetic/cases.csv](synthetic/cases.csv) changes.
+
+The **closure scale** of a run is the heat the mud gains, less the heat from the rock, the friction heat and the bit heat, over the larger of the gain and the sum of those sources, all in absolute value. A run **closes** when its closure scale is at most 1 × 10⁻³. Over the 2,774 FORGE runs of cases A to D, all with `success` true, the closure scale is at most 2.12 × 10⁻⁴ (calculated, [forge-closure.csv](forge-closure.csv)), and the tolerance is about five times that.
+
+Flags (calculated, [synthetic/energy.csv](synthetic/energy.csv)), with each run's balance, standpipe pressure (SPP), laminar share of the annulus and solver fields:
+
+| Flag | Runs |
+|---|---:|
+| does not close | 1 |
+| has more than one solution | 3 |
+| over the pump limit of 51.7 MPa | 1 |
+| any of the three | 4 |
+
+All 324 runs have `success` true and collocation status 0. Over the 323 runs that close, the closure scale is at most 3.15 × 10⁻⁴, with a median of 1.34 × 10⁻⁵. SPP ranges from 8.87 to 72.44 MPa; the next highest after 72.44 MPa is 44.23 MPa (calculated).
+
+### The run at 465.61 °C
+
+Case B at 3.5 km depth, 8 km lateral, 2.5 m³/min and 2 m/h does not close: its closure is −64 kW, 2.1 % of the gain of 2.99 MW, and its closure scale is 3.71 × 10⁻³ (calculated). Its terms are 6.09 MW of string friction, 2.03 MW of annulus friction, 2.03 MW at the nozzles and −7.13 MW from the rock, which means the annulus gives 7.13 MW to the rock. Its SPP is 72.44 MPa, over the pump limit (calculated).
+
+The repeated solves, 12 in all, find two solutions (calculated, [synthetic/solutions.csv](synthetic/solutions.csv)):
+
+| Starting guess | Converged | BHCT, °C | Closure scale |
+|---|---|---:|---:|
+| default guess | yes | 465.60 | 3.68 × 10⁻³ |
+| 1/12-year seed, the one `solve_seeded` takes | yes | 465.61 | 3.71 × 10⁻³ |
+| 1/365 and 1/52-year seeds | no | | |
+| 1, 1/730 and 3-year seeds | yes | 227.02 | 4.4 × 10⁻⁵ |
+| case A's solution, and those of C, D and both other thicknesses | yes | 227.02 | 4.4 × 10⁻⁵ |
+
+The solution at 227.02 °C closes and is 2.98 K below case A's 230.00 °C (calculated). The one at 465.61 °C does not close, so it is a spurious solution of the collocation and the run's BHCT is 227.02 °C (inferred from the balance).
+
+Two other wells have more than one solution that closes (calculated):
+
+- Case A at 3.5 km, 4 km lateral, 2.5 m³/min and 20 m/h: 203.83 °C, as declared, and 399.99 °C from the 1-year seed, which closes at 5.05 × 10⁻⁴ with a return of 283 °C. The 3-year seed reached 527.46 °C and did not converge.
+- Case D and case D at 0.508 mm, at 5.5 km, 2 km lateral, 1.5 m³/min and 20 m/h: 70.10 and 85.09 °C for D, of which 70.10 °C is declared, and 71.53 and 92.17 °C for D at 0.508 mm, of which 92.17 °C is declared. The second D solution came from case C's solution and closes at 8.7 × 10⁻⁴.
+
+### Large chiller drops
+
+Ten wells have a case B BHCT more than 44.25 K, 1.5 times the inlet drop of 29.5 K, below case A (calculated, [synthetic/chiller-drops.csv](synthetic/chiller-drops.csv)). Their BHCT falls by 53.64 to 102.23 K. All ten are at 1.5 m³/min except one at 2.0 m³/min, and none is on a second solution. In each, the heat delivered to the mud reaching the bit falls by 2.34 to 7.19 MW from A to B, and the exchange from annulus to string accounts for that change; string friction changes by +11 to +21 kW and the heat from the rock rises by 0.73 to 1.51 MW (calculated). In seven of the ten the annulus is laminar over 22 to 35 % of its length in case A and over 96 to 100 % in case B; in the well at 2.0 m³/min it is laminar over 2 % in A and 30 % in B; in the other two the laminar share is the same in both (calculated). That the switch to laminar flow, by lowering the annulus film coefficient, causes the larger drop is inferred.
+
+### BHCT above the formation
+
+48 runs have a BHCT above 196 °C, all case A or B on a 4 or 8 km lateral (calculated, [synthetic/above-formation.csv](synthetic/above-formation.csv)). Leaving out the spurious run, in all 47 the hottest annulus fluid is at the bit, 1.32 to 37.56 K above 196 °C, and heating the flow by that excess needs 0.23 to 6.48 MW. The heat added at the bit, nozzle and face, is 50 to 134 kW, below the need in every run, and the total friction heat is at least the need in 9 of the 47 (calculated). All 47 close and are under the pump limit.
+
+Solved again without friction heat, all 48 runs converge at a BHCT of 158.26 to 195.62 °C, below the formation (calculated, [synthetic/friction-off.csv](synthetic/friction-off.csv); this check was added after the diagnosis was run and is not in diagnosis.md). So the excess comes from friction heat. That the counterflow between string and annulus, through which heat passes from the annulus back into the string, lets friction heat build up near the bit is inferred.
+
+### NOV's figures among runs that pass
+
+The twelve combinations within 5 K of NOV's figures all close, have one solution and are under the pump limit, so the lists above are unchanged among the runs that pass all three flags (calculated, [synthetic/nov-matches.csv](synthetic/nov-matches.csv)).
+
+### A check of the balance in the solver
+
+A solver change, not in any release, sets `success` false in `model1_coupled.solve` when a converged solution's closure scale exceeds 1 × 10⁻³, so that `solve_seeded` moves on to its next seed. With it, case A on all 209 windows of 78B-32 and all 760 of 58-32 gives output files identical byte for byte to those without it (calculated). Of the 324 synthetic runs it rejects one, the run at 465.61 °C, whose seeded solve then gives 227.02 °C; every other run gives the same BHCT (calculated, `closure_check_rejects` and `bhct_with_closure_check_C` in [synthetic/energy.csv](synthetic/energy.csv)). It does not catch the second solution at 399.99 °C, which closes.
+
+## Comparison with Wu et al. (2025)
+
+Wu et al. (2025) modelled a 1 mm internal coating at 0.47 W/(m K) on a vertical well of 8.6 km and on a well of the same depth with a 2 km lateral, at 600 gal/min (2.27 m³/min), run for 1,500 minutes; the benchmark takes the hole as already drilled, with its whole wall exposed for those 1,500 minutes. The package's benchmark, `borethm.studies.benchmark_utaustin`, rebuilds their wells from their inputs; its inputs and their results are in `src/borethm/data/benchmarks/utaustin2025.md`. [wu_benchmark.py](wu_benchmark.py) runs it with BoreTHM 1.9.0 and adds conventional pipe where the paper gives coated results only, the horizontal well at their five reservoir temperatures, and a TK Drakōn case at 0.635 mm on both base cases, which was committed in `c968ee8` before it was run. On one machine `tables()` took 11 s and all runs 13 s. Their values read off a figure have an uncertainty of ±3 °C. The temperature compared is the benchmark's, the mud delivered to the bit.
+
+Base cases, 24 °C/km, °C ([wu-benchmark.csv](wu-benchmark.csv)):
+
+| Well | Pipe | Wu et al. | BoreTHM | Difference, K |
+|---|---|---:|---:|---:|
+| vertical | conventional | 179 (figure) | 169.76 | −9.24 |
+| vertical | internal 1 mm | 76 (figure) | 126.84 | +50.84 |
+| vertical | TK Drakōn 0.635 mm | | 108.76 | |
+| horizontal | conventional | 206 (figure) | 205.07 | −0.93 |
+| horizontal | internal 1 mm | 100 (text) | 161.69 | +61.69 |
+| horizontal | TK Drakōn 0.635 mm | | 140.37 | |
+
+Of their values, only the horizontal conventional BHCT is matched within the reading uncertainty (calculated). With the 1 mm coating BoreTHM is warmer than their model by 45.64 to 97.32 K on the vertical well and 55.39 to 136.22 K on the horizontal well over reservoir temperatures of 200 to 400 °C, and by 89.73 to 100.84 K over flows of 400 to 800 gal/min at 400 °C; on both wells the difference grows with reservoir temperature (calculated).
+
+The coating effect is the BHCT without the coating minus that with it. Their effect is 103 ± 6 K on the vertical well and 106 ± 3 K on the horizontal well, taking the sum of the reading uncertainties. BoreTHM's on the same wells is 42.92 and 43.38 K, 0.42 and 0.41 of theirs (calculated, [wu-effects.csv](wu-effects.csv)). On the same wells, coating, flow and exposure, the gap lies between the two models (inferred); the paper gives no field data to say which is nearer. TK Drakōn gives 61.01 and 64.70 K, larger than BoreTHM's effect of the 1 mm coating: its thickness over its conductivity is 3.9 × 10⁻³ m² K/W, against 2.1 × 10⁻³ m² K/W for the 1 mm layer (calculated). BoreTHM's effect of the 1 mm coating rises from 37.85 to 81.40 K over reservoir temperatures of 200 to 400 °C on the vertical well, and from 57.42 to 100.24 K over flows of 400 to 800 gal/min at 400 °C (calculated).
+
+### Coating effects side by side
+
+Effect of the coating on the bottom-hole temperature, K ([coating-effects.csv](coating-effects.csv), built by [coating_effects.py](coating_effects.py)). The synthetic rows take the wells whose two runs both pass the three flags.
+
+| Source | Wells | Coating | Chiller | Runs | Median | Range | Depth, km | Flow, m³/min | Coated, m | Exposure |
+|---|---|---|---|---:|---:|---|---|---|---|---|
+| Wu et al., their model | vertical | 1 mm | no | 1 | 103 ± 6 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
+| Wu et al., their model | horizontal | 1 mm | no | 1 | 106 ± 3 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
+| BoreTHM | Wu's vertical | 1 mm | no | 1 | 42.92 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
+| BoreTHM | Wu's vertical | TK Drakōn | no | 1 | 61.01 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
+| BoreTHM | Wu's horizontal | 1 mm | no | 1 | 43.38 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
+| BoreTHM | Wu's horizontal | TK Drakōn | no | 1 | 64.70 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
+| BoreTHM | synthetic, A − C | TK Drakōn | no | 53 | 56.91 | 22.32 to 84.45 | 3.5 to 5.5 vertical | 1.5 to 2.5 | 5,460 to 13,460 | drilled from surface |
+| BoreTHM | synthetic, B − D | TK Drakōn | yes | 52 | 58.03 | 3.46 to 95.12 | 3.5 to 5.5 vertical | 1.5 to 2.5 | 5,460 to 13,460 | drilled from surface |
+| BoreTHM | 78B-32 windows, A − C | TK Drakōn | no | 209 | 16.57 | −0.03 to 88.70 | 0.08 to 2.61 bit measured depth | 1.16 to 3.80 | 0 to 2,325 | as drilled |
+| BoreTHM | 78B-32 windows, B − D | TK Drakōn | yes | 209 | 17.77 | −0.03 to 91.21 | 0.08 to 2.61 bit measured depth | 1.16 to 3.80 | 0 to 2,325 | as drilled |
+| NOV | South Texas | TK Drakōn | yes | 1 | 27 | | not published | not published | not published | not published |
+
+What differs between the rows:
+
+- **Depth.** Their wells reach 8.6 km true vertical depth, the synthetic wells 3.5 to 5.5 km, and the bit on 78B-32 is at 0.08 to 2.61 km measured depth (calculated from the inputs).
+- **Coated length.** Their coated pipe runs 8.2 and 10.4 km, the synthetic wells' 5.5 to 13.5 km, and that on 78B-32 up to 2.3 km. On 78B-32 the median effect is under a third of the synthetic wells'; that the shorter coated length accounts for it is inferred, in line with the change by assembly above.
+- **Flow.** The flows overlap: 2.27 m³/min on their wells, 1.5 to 2.5 m³/min on the synthetic wells and 1.16 to 3.80 m³/min on 78B-32.
+- **Exposure.** Their wells and BoreTHM's runs of them have the whole wall exposed for 1,500 minutes, a steady state with the hole already drilled. The synthetic wells and 78B-32 are solved with the exposure of the hole being drilled, so the wall near the bit is freshly cut.
+- **Coating.** Their coating is 1 mm at 0.47 W/(m K); the other rows use TK Drakōn at 0.635 mm and 0.162 W/(m K), as recorded in the package.
+- **NOV.** The 27 K is the difference between the two figures in NOV's blog, 186 and 159 °C. NOV gives no depth, flow, coated length or time for either figure.
 
 ## What this does not cover
 
 - Connections, trips, pumps-off periods and shut-ins. The FORGE runs are steady circulation in drilling windows; the synthetic wells circulate continuously.
 - The coating's own temperature limit. The temperature of the coating was not calculated against NOV's rating of 204 °C.
 - Heat from the BHA's tools, which is zero in the declared forecasts.
-- Whether the synthetic wells could be pumped at these flows. Pump pressure was not checked.
+- Standpipe pressure on 78B-32 and 58-32. It was calculated for the synthetic wells only.
 - The model's known errors outside drilling windows. Run-in peaks on 16A are underpredicted by about 20 to 50 °C (`validation/model-development/LOG.md`, G4), and the 58-32 timed logs after shut-in at 6,798 ft have a bias of −36.03 °C (`docs/science/validation.md`). Whether a chilled inlet or a coated pipe changes those errors is not measured here.
 
 ## The 56-32 mud cooler
@@ -208,8 +323,26 @@ Other features of the range (calculated):
 | [78b-32/by-assembly.csv](78b-32/by-assembly.csv), [58-32/by-assembly.csv](58-32/by-assembly.csv) | Median, least and greatest change by case and assembly |
 | [error.csv](error.csv) | Median change on the scored windows beside the declared RMSE and bias |
 | [synthetic/cases.csv](synthetic/cases.csv) | One row per synthetic well and case, with the comparison with NOV's figures |
+| [diagnosis.md](diagnosis.md) | The declared checks of the synthetic runs: energy balance, tolerance, repeated solves, questions and flags |
+| [energy.py](energy.py) | The energy balance, standpipe pressure and laminar share of a solved run |
+| [forge_energy.py](forge_energy.py) | Solves the FORGE windows as run_forge.py does and adds the balance of each run |
+| [synthetic_energy.py](synthetic_energy.py) | Solves each synthetic run with its balance, and again from each starting guess |
+| [diagnosis_tables.py](diagnosis_tables.py) | Writes the diagnosis tables below from those runs |
+| [friction_off.py](friction_off.py) | Solves the runs above the formation without friction heat (added after the diagnosis) |
+| [forge-closure.csv](forge-closure.csv) | Closure scale and solver status of the FORGE runs, by well and case |
+| [synthetic/energy.csv](synthetic/energy.csv) | One row per synthetic run: balance terms, closure, standpipe pressure, solver fields, solutions found, flags and the closure check |
+| [synthetic/solutions.csv](synthetic/solutions.csv) | One row per synthetic run and starting guess, with the solution's BHCT and closure |
+| [synthetic/chiller-drops.csv](synthetic/chiller-drops.csv) | Question 2: the wells with large chiller drops, with the change in each term from A to B |
+| [synthetic/above-formation.csv](synthetic/above-formation.csv) | Question 3: the runs with a BHCT above 196 °C, with friction heat and the heat the excess needs |
+| [synthetic/friction-off.csv](synthetic/friction-off.csv) | Those runs solved without friction heat |
+| [synthetic/nov-matches.csv](synthetic/nov-matches.csv) | The combinations within 5 K of NOV's figures, with their flags |
+| [wu_benchmark.py](wu_benchmark.py) | Runs the package benchmark on the wells of Wu et al. (2025), with conventional pipe and TK Drakōn added |
+| [wu-benchmark.csv](wu-benchmark.csv) | Their BHCT and BoreTHM's, by well, pipe and condition |
+| [wu-effects.csv](wu-effects.csv) | The coating effect on their wells, theirs and BoreTHM's |
+| [coating_effects.py](coating_effects.py) | Writes the side-by-side table of coating effects |
+| [coating-effects.csv](coating-effects.csv) | The coating effect from each source, with depth, flow, coated length and exposure |
 
-`tests/test_cooling_counterfactuals.py` checks that case A in `cases.csv` reproduces the declared predictions to 0.01 K, that each case changes only its declared inputs, and that the coating on the package's reference pipe equals `TK_DRAKON`.
+`tests/test_cooling_counterfactuals.py` checks that case A in `cases.csv` reproduces the declared predictions to 0.01 K, that each case changes only its declared inputs, and that the coating on the package's reference pipe equals `TK_DRAKON`. It also checks that the diagnosis tables agree with `cases.csv` and with each other, that the flags follow from their columns, and that the Wu and coating-effect tables contain the values the README gives.
 
 ## Reproduce
 
@@ -232,3 +365,17 @@ D=$PWD/validation/cooling-counterfactuals
 ```
 
 The runs use four processes. On one machine they took 9 minutes for 78B-32, 43 minutes for 58-32 and 3 minutes for the synthetic wells.
+
+The diagnosis and the Wu comparison, in the same way:
+
+```bash
+(cd ../trees/13aa9b7 && .venv/bin/python $D/forge_energy.py 78b-32 . $RUNS/energy-78b-32.csv --cases A,B,C,D,D_thin,D_thick)
+(cd ../trees/a2cb31b && .venv/bin/python $D/forge_energy.py 58-32 . $RUNS/energy-58-32.csv --cases A,D)
+(cd ../trees/13aa9b7 && .venv/bin/python $D/synthetic_energy.py $RUNS)
+../trees/13aa9b7/.venv/bin/python $D/diagnosis_tables.py $RUNS
+(cd ../trees/13aa9b7 && .venv/bin/python $D/friction_off.py)
+(cd ../trees/13aa9b7 && .venv/bin/python $D/wu_benchmark.py)
+../trees/13aa9b7/.venv/bin/python $D/coating_effects.py
+```
+
+On the same machine the FORGE balances took 9 and 15 minutes, the synthetic balances and repeated solves 32 minutes, and the rest under a minute each.
