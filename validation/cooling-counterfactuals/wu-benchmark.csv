@@ -1,0 +1,37 @@
+section,well,pipe,condition,wu_C,wu_source,wu_reading_uncertainty_K,borethm_C,difference_K,within_reading_uncertainty
+base case,vertical,conventional,"600 gal/min, 24 C/km",179,figure,3,169.76,-9.24,False
+base case,vertical,internal 1 mm,"600 gal/min, 24 C/km",76,figure,3,126.84,50.84,False
+declared case,vertical,TK-Drakon 0.635 mm,"600 gal/min, 24 C/km",,,,108.76,,
+base case,horizontal,conventional,"600 gal/min, 24 C/km",206,figure,3,205.07,-0.93,True
+base case,horizontal,internal 1 mm,"600 gal/min, 24 C/km",100,text,0,161.69,61.69,False
+declared case,horizontal,TK-Drakon 0.635 mm,"600 gal/min, 24 C/km",,,,140.37,,
+reservoir temperature,vertical,internal 1 mm,"200 C at 8.6 km, 600 gal/min",71,text,0,116.64,45.64,False
+reservoir temperature,vertical,conventional,"200 C at 8.6 km, 600 gal/min",,,,154.49,,
+reservoir temperature,vertical,internal 1 mm,"250 C at 8.6 km, 600 gal/min",80,figure,3,138.56,58.56,False
+reservoir temperature,vertical,conventional,"250 C at 8.6 km, 600 gal/min",,,,187.30,,
+reservoir temperature,vertical,internal 1 mm,"300 C at 8.6 km, 600 gal/min",89,figure,3,160.48,71.48,False
+reservoir temperature,vertical,conventional,"300 C at 8.6 km, 600 gal/min",,,,220.10,,
+reservoir temperature,vertical,internal 1 mm,"350 C at 8.6 km, 600 gal/min",98,figure,3,182.40,84.40,False
+reservoir temperature,vertical,conventional,"350 C at 8.6 km, 600 gal/min",,,,252.91,,
+reservoir temperature,vertical,internal 1 mm,"400 C at 8.6 km, 600 gal/min",107,text,0,204.32,97.32,False
+reservoir temperature,vertical,conventional,"400 C at 8.6 km, 600 gal/min",,,,285.72,,
+reservoir temperature,horizontal,internal 1 mm,"200 C at 8.6 km, 600 gal/min",92,figure,3,147.39,55.39,False
+reservoir temperature,horizontal,conventional,"200 C at 8.6 km, 600 gal/min",,,,185.74,,
+reservoir temperature,horizontal,internal 1 mm,"250 C at 8.6 km, 600 gal/min",101,figure,3,178.10,77.10,False
+reservoir temperature,horizontal,conventional,"250 C at 8.6 km, 600 gal/min",,,,227.26,,
+reservoir temperature,horizontal,internal 1 mm,"300 C at 8.6 km, 600 gal/min",109,figure,3,208.81,99.81,False
+reservoir temperature,horizontal,conventional,"300 C at 8.6 km, 600 gal/min",,,,268.79,,
+reservoir temperature,horizontal,internal 1 mm,"350 C at 8.6 km, 600 gal/min",122,figure,3,239.51,117.51,False
+reservoir temperature,horizontal,conventional,"350 C at 8.6 km, 600 gal/min",,,,310.32,,
+reservoir temperature,horizontal,internal 1 mm,"400 C at 8.6 km, 600 gal/min",134,figure,3,270.22,136.22,False
+reservoir temperature,horizontal,conventional,"400 C at 8.6 km, 600 gal/min",,,,351.84,,
+flow,vertical,internal 1 mm,"400 C at 8.6 km, 400 gal/min",145,figure,3,245.84,100.84,False
+flow,vertical,conventional,"400 C at 8.6 km, 400 gal/min",,,,303.26,,
+flow,vertical,internal 1 mm,"400 C at 8.6 km, 500 gal/min",123,figure,3,223.15,100.15,False
+flow,vertical,conventional,"400 C at 8.6 km, 500 gal/min",,,,293.30,,
+flow,vertical,internal 1 mm,"400 C at 8.6 km, 600 gal/min",107,text,0,204.32,97.32,False
+flow,vertical,conventional,"400 C at 8.6 km, 600 gal/min",,,,285.72,,
+flow,vertical,internal 1 mm,"400 C at 8.6 km, 700 gal/min",95,figure,3,188.98,93.98,False
+flow,vertical,conventional,"400 C at 8.6 km, 700 gal/min",,,,280.32,,
+flow,vertical,internal 1 mm,"400 C at 8.6 km, 800 gal/min",87,figure,3,176.73,89.73,False
+flow,vertical,conventional,"400 C at 8.6 km, 800 gal/min",,,,276.97,,

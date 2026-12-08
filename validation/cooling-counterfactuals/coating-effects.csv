@@ -1,0 +1,12 @@
+source,wells,coating,chiller,quantity,runs,effect_median_K,effect_min_K,effect_max_K,effect_uncertainty_K,depth_km,flow_m3_min,coated_m,exposure
+"Wu et al. (2025), their model",their vertical well,"internal 1 mm, 0.47 W/(m K)",no,BHCT,1,103,103,103,6,8.6 (true vertical),2.27,8233,"uniform 1,500 min, hole already drilled"
+BoreTHM 1.9.0,Wu's vertical well,"internal 1 mm, 0.47 W/(m K)",no,mud delivered to the bit,1,42.92,42.92,42.92,,8.6 (true vertical),2.27,8233,"uniform 1,500 min, hole already drilled"
+BoreTHM 1.9.0,Wu's vertical well,"TK Drakon 0.635 mm, 0.162 W/(m K)",no,mud delivered to the bit,1,61.01,61.01,61.01,,8.6 (true vertical),2.27,8233,"uniform 1,500 min, hole already drilled"
+"Wu et al. (2025), their model",their horizontal well,"internal 1 mm, 0.47 W/(m K)",no,BHCT,1,106,106,106,3,8.6 (true vertical),2.27,10379,"uniform 1,500 min, hole already drilled"
+BoreTHM 1.9.0,Wu's horizontal well,"internal 1 mm, 0.47 W/(m K)",no,mud delivered to the bit,1,43.38,43.38,43.38,,8.6 (true vertical),2.27,10379,"uniform 1,500 min, hole already drilled"
+BoreTHM 1.9.0,Wu's horizontal well,"TK Drakon 0.635 mm, 0.162 W/(m K)",no,mud delivered to the bit,1,64.70,64.70,64.70,,8.6 (true vertical),2.27,10379,"uniform 1,500 min, hole already drilled"
+BoreTHM 1.9.0,"synthetic wells passing the diagnosis flags, A minus C","TK Drakon 0.635 mm, 0.162 W/(m K)",no,BHCT,53,56.91,22.32,84.45,,3.5 to 5.5 (true vertical),1.5 to 2.5,5460 to 13460,drilled from surface at 2 or 20 m/h
+BoreTHM 1.9.0,"synthetic wells passing the diagnosis flags, B minus D","TK Drakon 0.635 mm, 0.162 W/(m K)",yes,BHCT,52,58.03,3.46,95.12,,3.5 to 5.5 (true vertical),1.5 to 2.5,5460 to 13460,drilled from surface at 2 or 20 m/h
+BoreTHM 1.9.0,"78B-32 drilling windows, A minus C","TK Drakon 0.635 mm, 0.162 W/(m K)",no,BHCT,209,16.57,-0.03,88.70,,0.08 to 2.61 (bit measured depth),1.16 to 3.80,0 to 2325,"as drilled, by window"
+BoreTHM 1.9.0,"78B-32 drilling windows, B minus D","TK Drakon 0.635 mm, 0.162 W/(m K)",yes,BHCT,209,17.77,-0.03,91.21,,0.08 to 2.61 (bit measured depth),1.16 to 3.80,0 to 2325,"as drilled, by window"
+"NOV, Geothermal Rising blog, 18 March 2026",South Texas well,TK Drakon,yes,BHCT as reported,1,27.00,27.00,27.00,,not published,not published,not published,not published
