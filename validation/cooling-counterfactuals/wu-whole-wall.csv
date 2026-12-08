@@ -1,0 +1,18 @@
+section,well,condition,wu_C,wu_source,wu_reading_uncertainty_K,borethm_conventional_C,borethm_layer_1mm_C,borethm_whole_wall_C,layer_minus_wu_K,whole_wall_minus_wu_K,whole_wall_within_reading_uncertainty,wu_effect_K,layer_effect_K,whole_wall_effect_K
+base case,vertical,"600 gal/min, 24 C/km",76,figure,3,169.76,126.84,66.57,50.84,-9.43,False,103,42.92,103.19
+base case,horizontal,"600 gal/min, 24 C/km",100,text,0,205.07,161.69,81.77,61.69,-18.23,False,106,43.38,123.30
+reservoir temperature,vertical,"200 C at 8.6 km, 600 gal/min",71,text,0,154.49,116.64,63.74,45.64,-7.26,False,,37.85,90.75
+reservoir temperature,vertical,"250 C at 8.6 km, 600 gal/min",80,figure,3,187.30,138.56,69.82,58.56,-10.18,False,,48.74,117.48
+reservoir temperature,vertical,"300 C at 8.6 km, 600 gal/min",89,figure,3,220.10,160.48,75.89,71.48,-13.11,False,,59.63,144.21
+reservoir temperature,vertical,"350 C at 8.6 km, 600 gal/min",98,figure,3,252.91,182.40,81.97,84.40,-16.03,False,,70.51,170.94
+reservoir temperature,vertical,"400 C at 8.6 km, 600 gal/min",107,text,0,285.72,204.32,88.04,97.32,-18.96,False,,81.40,197.67
+reservoir temperature,horizontal,"200 C at 8.6 km, 600 gal/min",92,figure,3,185.74,147.39,77.17,55.39,-14.83,False,,38.34,108.57
+reservoir temperature,horizontal,"250 C at 8.6 km, 600 gal/min",101,figure,3,227.26,178.10,87.05,77.10,-13.95,False,,49.16,140.21
+reservoir temperature,horizontal,"300 C at 8.6 km, 600 gal/min",109,figure,3,268.79,208.81,96.93,99.81,-12.07,False,,59.98,171.86
+reservoir temperature,horizontal,"350 C at 8.6 km, 600 gal/min",122,figure,3,310.32,239.51,106.81,117.51,-15.19,False,,70.81,203.50
+reservoir temperature,horizontal,"400 C at 8.6 km, 600 gal/min",134,figure,3,351.84,270.22,116.69,136.22,-17.31,False,,81.63,235.15
+flow,vertical,"400 C at 8.6 km, 400 gal/min",145,figure,3,303.26,245.84,118.35,100.84,-26.65,False,,57.42,184.91
+flow,vertical,"400 C at 8.6 km, 500 gal/min",123,figure,3,293.30,223.15,99.83,100.15,-23.17,False,,70.15,193.47
+flow,vertical,"400 C at 8.6 km, 600 gal/min",107,text,0,285.72,204.32,88.04,97.32,-18.96,False,,81.40,197.67
+flow,vertical,"400 C at 8.6 km, 700 gal/min",95,figure,3,280.32,188.98,80.45,93.98,-14.55,False,,91.34,199.87
+flow,vertical,"400 C at 8.6 km, 800 gal/min",87,figure,3,276.97,176.73,75.58,89.73,-11.42,False,,100.24,201.39
