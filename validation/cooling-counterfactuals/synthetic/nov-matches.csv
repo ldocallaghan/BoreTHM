@@ -1,0 +1,13 @@
+tvd_km,lateral_km,flow_m3_min,rop_m_h,fluid,case,nov_C,bhct_C,closes,more_than_one_solution,over_pump_limit,passes_all
+3.5,4.0,2.0,20.0,water-based mud,B,186.0,183.71,True,False,False,True
+3.5,8.0,1.5,2.0,water-based mud,B,186.0,181.25,True,False,False,True
+3.5,8.0,1.5,20.0,water-based mud,D,159.0,161.12,True,False,False,True
+3.5,8.0,2.0,20.0,water-based mud,D,159.0,158.31,True,False,False,True
+4.5,4.0,2.0,20.0,water-based mud,B,186.0,189.54,True,False,False,True
+4.5,8.0,1.5,2.0,water-based mud,B,186.0,188.27,True,False,False,True
+4.5,8.0,2.0,20.0,water-based mud,D,159.0,163.80,True,False,False,True
+4.5,8.0,2.5,20.0,water-based mud,D,159.0,155.09,True,False,False,True
+5.5,2.0,2.5,20.0,water-based mud,B,186.0,187.20,True,False,False,True
+5.5,4.0,2.0,2.0,water-based mud,B,186.0,184.16,True,False,False,True
+5.5,8.0,2.0,2.0,water-based mud,D,159.0,157.33,True,False,False,True
+5.5,8.0,2.5,20.0,water-based mud,D,159.0,161.00,True,False,False,True

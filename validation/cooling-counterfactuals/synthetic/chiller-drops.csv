@@ -1,0 +1,11 @@
+tvd_km,lateral_km,flow_m3_min,rop_m_h,fluid,bhct_A_C,bhct_B_C,bhct_drop_K,inlet_drop_K,heat_to_bit_A_W,heat_to_bit_B_W,heat_to_bit_change_W,change_exchange_W,change_friction_string_W,change_nozzle_W,change_face_W,change_rock_W,change_friction_annulus_W,change_gain_W,laminar_fraction_A,laminar_fraction_B,mass_flow_A,mass_flow_B,closes_A,closes_B,more_than_one_solution_A,more_than_one_solution_B,terms_accounting
+3.5,2.0,1.5,2.0,water-based mud,125.27,55.77,69.50,29.50,6254793,2338853,-3915940,-3930267,15171,-856,0,732929,21149,768385,0.300,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+3.5,2.0,1.5,20.0,water-based mud,158.05,62.29,95.76,29.50,9522079,2986770,-6535309,-6546561,13076,-1752,0,1282695,15614,1309592,0.300,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+3.5,2.0,2.0,2.0,water-based mud,168.54,113.63,54.91,29.50,14147581,10774653,-3372928,-3391764,21316,-2430,0,1386158,20126,1425179,0.017,0.300,39.3976,39.8767,True,True,False,False,exchange_W
+3.5,4.0,1.5,2.0,water-based mud,172.94,70.71,102.23,29.50,11013520,3820084,-7193436,-7204918,13913,-2138,0,1377679,17306,1406701,0.224,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+4.5,2.0,1.5,2.0,water-based mud,142.30,61.40,80.90,29.50,7918615,2892518,-5026097,-5040382,15460,-1213,0,920476,20976,955672,0.330,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+4.5,2.0,1.5,20.0,water-based mud,167.32,69.61,97.71,29.50,10414647,3706515,-6708132,-6719137,12889,-1876,0,1470467,13939,1495335,0.330,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+4.5,4.0,1.5,2.0,water-based mud,179.74,100.89,78.85,29.50,11652644,6795440,-4857204,-4867323,12111,-1688,0,1475671,13356,1499409,0.255,0.958,29.5482,29.9075,True,True,False,False,exchange_W
+5.5,2.0,1.5,2.0,water-based mud,154.59,67.50,87.09,29.50,9109373,3491047,-5618326,-5632382,15461,-1434,0,1081571,19944,1115531,0.351,1.000,29.5482,29.9075,True,True,False,False,exchange_W
+5.5,2.0,1.5,20.0,water-based mud,174.33,118.44,55.89,29.50,11079671,8517086,-2562585,-2572468,10922,-1003,0,1505785,10573,1526181,0.351,0.351,29.5482,29.9075,True,True,False,False,exchange_W
+5.5,4.0,1.5,2.0,water-based mud,184.99,131.35,53.64,29.50,12135706,9794026,-2341680,-2352517,12098,-1047,0,1405283,13107,1429378,0.280,0.280,29.5482,29.9075,True,True,False,False,exchange_W
