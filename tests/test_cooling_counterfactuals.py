@@ -137,3 +137,24 @@ def test_wu_tables_and_coating_effects():
     side = read(HERE/"coating-effects.csv")
     assert [r["effect_median_K"] for r in side] == ["103", "42.92", "61.01", "106", "43.38", "64.70",
                                                     "56.91", "58.03", "16.57", "17.77", "27.00"]
+
+
+def test_whole_wall_reading_of_the_wu_coating():
+    rows = read(HERE/"wu-whole-wall.csv")
+    assert len(rows) == 17
+    base = {r["well"]: r for r in rows if r["section"] == "base case"}
+    assert float(base["vertical"]["borethm_whole_wall_C"]) == pytest.approx(66.57, abs=0.01)
+    assert float(base["horizontal"]["borethm_whole_wall_C"]) == pytest.approx(81.77, abs=0.01)
+    vertical = base["vertical"]
+    assert abs(float(vertical["whole_wall_effect_K"])-float(vertical["wu_effect_K"])) <= 6.0
+    effects = {(r["well"], r["coating"], r["condition"]): r for r in read(HERE/"wu-effects.csv")}
+    benchmark = {(r["well"], r["pipe"], r["condition"]): r for r in read(HERE/"wu-benchmark.csv")}
+    for r in rows:
+        wu, layer, wall = (float(r[k]) for k in ("wu_C", "borethm_layer_1mm_C", "borethm_whole_wall_C"))
+        conv = float(r["borethm_conventional_C"])
+        assert wall < wu < layer
+        assert float(r["layer_effect_K"]) == pytest.approx(conv-layer, abs=0.011)
+        assert float(r["whole_wall_effect_K"]) == pytest.approx(conv-wall, abs=0.011)
+        assert r["borethm_layer_1mm_C"] == benchmark[(r["well"], "internal 1 mm", r["condition"])]["borethm_C"]
+        assert r["borethm_conventional_C"] == benchmark[(r["well"], "conventional", r["condition"])]["borethm_C"]
+        assert r["layer_effect_K"] == effects[(r["well"], "internal 1 mm", r["condition"])]["borethm_effect_K"]

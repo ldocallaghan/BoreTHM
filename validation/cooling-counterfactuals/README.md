@@ -14,7 +14,7 @@ TK Drakōn is an internal drill-pipe coating made by NOV Tuboscope. Its properti
 
 ## Declaration
 
-[declaration.md](declaration.md) was committed in `dfddcee` at 14:44:26 +01:00 on 8 December 2026, before any counterfactual case was run. It fixes these choices:
+[declaration.md](declaration.md) was committed in `1584e09`, with an author time of 14:44:26 +01:00 on 8 December 2026, before any counterfactual case was run. The commits of this folder were later moved onto v1.9.1 with no change to any file, which gave each a new hash and committer time; the author times are those of the original commits. The declaration fixes these choices:
 
 | Case | Inlet | Drill pipe |
 |---|---|---|
@@ -197,7 +197,7 @@ Other features of the range (calculated):
 
 ## Diagnosis of the synthetic runs
 
-[diagnosis.md](diagnosis.md) was committed alone in `1c4db07` at 16:12:22 +01:00 on 8 December 2026, before any of the checks below was run. It defines an energy balance for each run, a tolerance for its closure, the repeated solves, three questions and three flags. Every check uses BoreTHM 1.9.0 from the release. No result in [synthetic/cases.csv](synthetic/cases.csv) changes.
+[diagnosis.md](diagnosis.md) was committed alone in `30340f0`, with an author time of 16:12:22 +01:00 on 8 December 2026, before any of the checks below was run. It defines an energy balance for each run, a tolerance for its closure, the repeated solves, three questions and three flags. Every check uses BoreTHM 1.9.0 from the release. No result in [synthetic/cases.csv](synthetic/cases.csv) changes.
 
 The **closure scale** of a run is the heat the mud gains, less the heat from the rock, the friction heat and the bit heat, over the larger of the gain and the sum of those sources, all in absolute value. A run **closes** when its closure scale is at most 1 × 10⁻³. Over the 2,774 FORGE runs of cases A to D, all with `success` true, the closure scale is at most 2.12 × 10⁻⁴ (calculated, [forge-closure.csv](forge-closure.csv)), and the tolerance is about five times that.
 
@@ -237,6 +237,8 @@ Two other wells have more than one solution that closes (calculated):
 
 Ten wells have a case B BHCT more than 44.25 K, 1.5 times the inlet drop of 29.5 K, below case A (calculated, [synthetic/chiller-drops.csv](synthetic/chiller-drops.csv)). Their BHCT falls by 53.64 to 102.23 K. All ten are at 1.5 m³/min except one at 2.0 m³/min, and none is on a second solution. In each, the heat delivered to the mud reaching the bit falls by 2.34 to 7.19 MW from A to B, and the exchange from annulus to string accounts for that change; string friction changes by +11 to +21 kW and the heat from the rock rises by 0.73 to 1.51 MW (calculated). In seven of the ten the annulus is laminar over 22 to 35 % of its length in case A and over 96 to 100 % in case B; in the well at 2.0 m³/min it is laminar over 2 % in A and 30 % in B; in the other two the laminar share is the same in both (calculated). That the switch to laminar flow, by lowering the annulus film coefficient, causes the larger drop is inferred.
 
+These large drops depend on the annulus switching to laminar flow under the package's default mud rheology (inferred): `fluids.Mud` with a plastic viscosity of 27 mPa s at 26.7 °C and a yield point of 28 lbf/100 ft², in the annulus model of the default physics. No measured case has tested the model's laminar annulus with a chilled inlet, so this part of the result is not validated. It is open work.
+
 ### BHCT above the formation
 
 48 runs have a BHCT above 196 °C, all case A or B on a 4 or 8 km lateral (calculated, [synthetic/above-formation.csv](synthetic/above-formation.csv)). Leaving out the spurious run, in all 47 the hottest annulus fluid is at the bit, 1.32 to 37.56 K above 196 °C, and heating the flow by that excess needs 0.23 to 6.48 MW. The heat added at the bit, nozzle and face, is 50 to 134 kW, below the need in every run, and the total friction heat is at least the need in 9 of the 47 (calculated). All 47 close and are under the pump limit.
@@ -249,11 +251,11 @@ The twelve combinations within 5 K of NOV's figures all close, have one solution
 
 ### A check of the balance in the solver
 
-A solver change, not in any release, sets `success` false in `model1_coupled.solve` when a converged solution's closure scale exceeds 1 × 10⁻³, so that `solve_seeded` moves on to its next seed. With it, case A on all 209 windows of 78B-32 and all 760 of 58-32 gives output files identical byte for byte to those without it (calculated). Of the 324 synthetic runs it rejects one, the run at 465.61 °C, whose seeded solve then gives 227.02 °C; every other run gives the same BHCT (calculated, `closure_check_rejects` and `bhct_with_closure_check_C` in [synthetic/energy.csv](synthetic/energy.csv)). It does not catch the second solution at 399.99 °C, which closes.
+BoreTHM 1.9.1 sets `success` false in `model1_coupled.solve` when a converged solution's closure scale exceeds 1 × 10⁻³ (`ENERGY_CLOSURE_TOL`), so that `solve_seeded` moves on to its next seed. With the check, case A on all 209 windows of 78B-32 and all 760 of 58-32 gives output files identical byte for byte to those without it, run both with 1.9.0 with the check added and with 1.9.1 (calculated). Of the 324 synthetic runs it rejects one, the run at 465.61 °C, whose seeded solve then gives 227.02 °C; every other run gives the same BHCT (calculated, `closure_check_rejects` and `bhct_with_closure_check_C` in [synthetic/energy.csv](synthetic/energy.csv)). It does not catch the second solution at 399.99 °C, which closes.
 
 ## Comparison with Wu et al. (2025)
 
-Wu et al. (2025) modelled a 1 mm internal coating at 0.47 W/(m K) on a vertical well of 8.6 km and on a well of the same depth with a 2 km lateral, at 600 gal/min (2.27 m³/min), run for 1,500 minutes; the benchmark takes the hole as already drilled, with its whole wall exposed for those 1,500 minutes. The package's benchmark, `borethm.studies.benchmark_utaustin`, rebuilds their wells from their inputs; its inputs and their results are in `src/borethm/data/benchmarks/utaustin2025.md`. [wu_benchmark.py](wu_benchmark.py) runs it with BoreTHM 1.9.0 and adds conventional pipe where the paper gives coated results only, the horizontal well at their five reservoir temperatures, and a TK Drakōn case at 0.635 mm on both base cases, which was committed in `c968ee8` before it was run. On one machine `tables()` took 11 s and all runs 13 s. Their values read off a figure have an uncertainty of ±3 °C. The temperature compared is the benchmark's, the mud delivered to the bit.
+Wu et al. (2025) modelled a 1 mm internal coating at 0.47 W/(m K) on a vertical well of 8.6 km and on a well of the same depth with a 2 km lateral, at 600 gal/min (2.27 m³/min), run for 1,500 minutes; the benchmark takes the hole as already drilled, with its whole wall exposed for those 1,500 minutes. The package's benchmark, `borethm.studies.benchmark_utaustin`, rebuilds their wells from their inputs; its inputs and their results are in `src/borethm/data/benchmarks/utaustin2025.md`. [wu_benchmark.py](wu_benchmark.py) runs it with BoreTHM 1.9.0 and adds conventional pipe where the paper gives coated results only, the horizontal well at their five reservoir temperatures, and a TK Drakōn case at 0.635 mm on both base cases, which was committed in `77f9d18`, author time 18:46:14 +01:00, before it was run. On one machine `tables()` took 11 s and all runs 13 s. Their values read off a figure have an uncertainty of ±3 °C. The temperature compared is the benchmark's, the mud delivered to the bit.
 
 Base cases, 24 °C/km, °C ([wu-benchmark.csv](wu-benchmark.csv)):
 
@@ -268,25 +270,35 @@ Base cases, 24 °C/km, °C ([wu-benchmark.csv](wu-benchmark.csv)):
 
 Of their values, only the horizontal conventional BHCT is matched within the reading uncertainty (calculated). With the 1 mm coating BoreTHM is warmer than their model by 45.64 to 97.32 K on the vertical well and 55.39 to 136.22 K on the horizontal well over reservoir temperatures of 200 to 400 °C, and by 89.73 to 100.84 K over flows of 400 to 800 gal/min at 400 °C; on both wells the difference grows with reservoir temperature (calculated).
 
-The coating effect is the BHCT without the coating minus that with it. Their effect is 103 ± 6 K on the vertical well and 106 ± 3 K on the horizontal well, taking the sum of the reading uncertainties. BoreTHM's on the same wells is 42.92 and 43.38 K, 0.42 and 0.41 of theirs (calculated, [wu-effects.csv](wu-effects.csv)). On the same wells, coating, flow and exposure, the gap lies between the two models (inferred); the paper gives no field data to say which is nearer. TK Drakōn gives 61.01 and 64.70 K, larger than BoreTHM's effect of the 1 mm coating: its thickness over its conductivity is 3.9 × 10⁻³ m² K/W, against 2.1 × 10⁻³ m² K/W for the 1 mm layer (calculated). BoreTHM's effect of the 1 mm coating rises from 37.85 to 81.40 K over reservoir temperatures of 200 to 400 °C on the vertical well, and from 57.42 to 100.24 K over flows of 400 to 800 gal/min at 400 °C (calculated).
+The coating effect is the BHCT without the coating minus that with it. Their effect is 103 ± 6 K on the vertical well and 106 ± 3 K on the horizontal well, taking the sum of the reading uncertainties. BoreTHM's with the 1 mm layer on the same wells is 42.92 and 43.38 K, 0.42 and 0.41 of theirs (calculated, [wu-effects.csv](wu-effects.csv)). The next section compares a second reading of their coating. TK Drakōn gives 61.01 and 64.70 K, larger than BoreTHM's effect of the 1 mm coating: its thickness over its conductivity is 3.9 × 10⁻³ m² K/W, against 2.1 × 10⁻³ m² K/W for the 1 mm layer (calculated). BoreTHM's effect of the 1 mm coating rises from 37.85 to 81.40 K over reservoir temperatures of 200 to 400 °C on the vertical well, and from 57.42 to 100.24 K over flows of 400 to 800 gal/min at 400 °C (calculated).
 
-### Coating effects side by side
+### A second reading of their coating
 
-Effect of the coating on the bottom-hole temperature, K ([coating-effects.csv](coating-effects.csv), built by [coating_effects.py](coating_effects.py)). The synthetic rows take the wells whose two runs both pass the three flags.
+The package benchmark also runs their coated pipe with the conductivity of their Table 5, 0.47 W/(m K), applied across the whole pipe wall, 10.15 mm thick (`benchmark_utaustin.WHOLE_WALL`). Their paper describes a 1 mm coating and does not say how their model represents the layer. [wu-whole-wall.csv](wu-whole-wall.csv) gives this whole-wall reading beside the 1 mm layer for every internally coated row run here.
 
-| Source | Wells | Coating | Chiller | Runs | Median | Range | Depth, km | Flow, m³/min | Coated, m | Exposure |
-|---|---|---|---|---:|---:|---|---|---|---|---|
-| Wu et al., their model | vertical | 1 mm | no | 1 | 103 ± 6 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
-| Wu et al., their model | horizontal | 1 mm | no | 1 | 106 ± 3 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
-| BoreTHM | Wu's vertical | 1 mm | no | 1 | 42.92 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
-| BoreTHM | Wu's vertical | TK Drakōn | no | 1 | 61.01 | | 8.6 vertical | 2.27 | 8,233 | 1,500 min, uniform |
-| BoreTHM | Wu's horizontal | 1 mm | no | 1 | 43.38 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
-| BoreTHM | Wu's horizontal | TK Drakōn | no | 1 | 64.70 | | 8.6 vertical | 2.27 | 10,379 | 1,500 min, uniform |
-| BoreTHM | synthetic, A − C | TK Drakōn | no | 53 | 56.91 | 22.32 to 84.45 | 3.5 to 5.5 vertical | 1.5 to 2.5 | 5,460 to 13,460 | drilled from surface |
-| BoreTHM | synthetic, B − D | TK Drakōn | yes | 52 | 58.03 | 3.46 to 95.12 | 3.5 to 5.5 vertical | 1.5 to 2.5 | 5,460 to 13,460 | drilled from surface |
-| BoreTHM | 78B-32 windows, A − C | TK Drakōn | no | 209 | 16.57 | −0.03 to 88.70 | 0.08 to 2.61 bit measured depth | 1.16 to 3.80 | 0 to 2,325 | as drilled |
-| BoreTHM | 78B-32 windows, B − D | TK Drakōn | yes | 209 | 17.77 | −0.03 to 91.21 | 0.08 to 2.61 bit measured depth | 1.16 to 3.80 | 0 to 2,325 | as drilled |
-| NOV | South Texas | TK Drakōn | yes | 1 | 27 | | not published | not published | not published | not published |
+Base cases, 24 °C/km, 600 gal/min (calculated):
+
+| Well | Wu et al., °C | BoreTHM conventional, °C | BoreTHM 1 mm layer, °C | BoreTHM whole wall, °C | Wu effect, K | 1 mm effect, K | Whole-wall effect, K |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| vertical | 76 (figure) | 169.76 | 126.84 | 66.57 | 103 ± 6 | 42.92 | 103.19 |
+| horizontal | 100 (text) | 205.07 | 161.69 | 81.77 | 106 ± 3 | 43.38 | 123.30 |
+
+- On the vertical well the whole-wall reading gives a coating effect of 103.19 K, which matches their 103 ± 6 K (calculated). On the horizontal well it gives 123.30 K, 17.30 K above their 106 ± 3 K (calculated).
+- In every internally coated row, the two base cases and the 15 rows of their reservoir-temperature and flow figures, their temperature lies between BoreTHM's two readings: the 1 mm layer is 45.64 to 136.22 K warmer than their value and the whole wall 7.26 to 26.65 K colder, so their value is nearer the whole wall in every row (calculated). No whole-wall temperature is within the reading uncertainty of theirs.
+- So the larger effect in their model most likely comes from how it represents a 1 mm coating, with a thermal resistance nearer that of the whole wall at 0.47 W/(m K) than that of a 1 mm layer (inferred). Physics missing from BoreTHM is the less likely cause (inferred): the change of reading alone moves BoreTHM's effect from 0.42 of theirs to 1.00 on the vertical well, and from 0.41 to 1.16 on the horizontal well (calculated). Their paper does not say how the layer is represented, and gives no field data on the coated pipe.
+
+### Coating effects in order
+
+The coating effect from each source, with the conditions that differ (calculated, except Wu et al.'s and NOV's, which are as published). [coating-effects.csv](coating-effects.csv), built by [coating_effects.py](coating_effects.py), gives every row with its range, and the TK Drakōn case on Wu's wells.
+
+| Source | Coating | Effect, K | Depth, km | Flow, m³/min | Coated, m |
+|---|---|---|---|---|---|
+| Wu et al., their model | 1 mm at 0.47 W/(m K) | 103 ± 6 vertical, 106 ± 3 horizontal | 8.6 vertical | 2.27 | 8,233 and 10,379 |
+| BoreTHM on Wu's wells, whole wall | 10.15 mm at 0.47 W/(m K) | 103.19 vertical, 123.30 horizontal | 8.6 vertical | 2.27 | 8,233 and 10,379 |
+| BoreTHM on Wu's wells, 1 mm layer | 1 mm at 0.47 W/(m K) | 42.92 vertical, 43.38 horizontal | 8.6 vertical | 2.27 | 8,233 and 10,379 |
+| BoreTHM, synthetic wells passing the flags | TK Drakōn 0.635 mm | median 56.91 without the chiller, 58.03 with it | 3.5 to 5.5 vertical | 1.5 to 2.5 | 5,460 to 13,460 |
+| BoreTHM, 78B-32 windows | TK Drakōn 0.635 mm | median 16.57 without the chiller, 17.77 with it | 0.08 to 2.61 bit measured depth | 1.16 to 3.80 | 0 to 2,325 |
+| NOV, South Texas | TK Drakōn | 27 with the chiller | not published | not published | not published |
 
 What differs between the rows:
 
@@ -294,7 +306,7 @@ What differs between the rows:
 - **Coated length.** Their coated pipe runs 8.2 and 10.4 km, the synthetic wells' 5.5 to 13.5 km, and that on 78B-32 up to 2.3 km. On 78B-32 the median effect is under a third of the synthetic wells'; that the shorter coated length accounts for it is inferred, in line with the change by assembly above.
 - **Flow.** The flows overlap: 2.27 m³/min on their wells, 1.5 to 2.5 m³/min on the synthetic wells and 1.16 to 3.80 m³/min on 78B-32.
 - **Exposure.** Their wells and BoreTHM's runs of them have the whole wall exposed for 1,500 minutes, a steady state with the hole already drilled. The synthetic wells and 78B-32 are solved with the exposure of the hole being drilled, so the wall near the bit is freshly cut.
-- **Coating.** Their coating is 1 mm at 0.47 W/(m K); the other rows use TK Drakōn at 0.635 mm and 0.162 W/(m K), as recorded in the package.
+- **Coating.** Their coating is 1 mm at 0.47 W/(m K), and BoreTHM's whole-wall reading applies that conductivity over 10.15 mm; the other rows use TK Drakōn at 0.635 mm and 0.162 W/(m K), as recorded in the package.
 - **NOV.** The 27 K is the difference between the two figures in NOV's blog, 186 and 159 °C. NOV gives no depth, flow, coated length or time for either figure.
 
 ## What this does not cover
@@ -336,9 +348,10 @@ What differs between the rows:
 | [synthetic/above-formation.csv](synthetic/above-formation.csv) | Question 3: the runs with a BHCT above 196 °C, with friction heat and the heat the excess needs |
 | [synthetic/friction-off.csv](synthetic/friction-off.csv) | Those runs solved without friction heat |
 | [synthetic/nov-matches.csv](synthetic/nov-matches.csv) | The combinations within 5 K of NOV's figures, with their flags |
-| [wu_benchmark.py](wu_benchmark.py) | Runs the package benchmark on the wells of Wu et al. (2025), with conventional pipe and TK Drakōn added |
+| [wu_benchmark.py](wu_benchmark.py) | Runs the package benchmark on the wells of Wu et al. (2025), with conventional pipe, TK Drakōn and the whole-wall reading added |
 | [wu-benchmark.csv](wu-benchmark.csv) | Their BHCT and BoreTHM's, by well, pipe and condition |
 | [wu-effects.csv](wu-effects.csv) | The coating effect on their wells, theirs and BoreTHM's |
+| [wu-whole-wall.csv](wu-whole-wall.csv) | Their coated values beside BoreTHM's 1 mm layer and whole-wall readings, with the coating effect of each |
 | [coating_effects.py](coating_effects.py) | Writes the side-by-side table of coating effects |
 | [coating-effects.csv](coating-effects.csv) | The coating effect from each source, with depth, flow, coated length and exposure |
 

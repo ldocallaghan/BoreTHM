@@ -9,10 +9,10 @@ synthetic/chiller-drops.csv, synthetic/above-formation.csv and
 synthetic/nov-matches.csv.
 
 `closure_check_rejects` in synthetic/energy.csv is true where the run's closure
-scale exceeds 1e-3, the tolerance of the energy-closure check on the branch
-solver-acceptance (`model1_coupled.ENERGY_CLOSURE_TOL`). Where RUNS/closure/synthetic.csv
-exists, the run_synthetic.py output of BoreTHM 1.9.0 with that check added,
-its BHCT is given beside the declared one.
+scale exceeds 1e-3, the tolerance of the energy-closure check of BoreTHM 1.9.1
+(`model1_coupled.ENERGY_CLOSURE_TOL`). Where RUNS/closure/synthetic.csv exists,
+the run_synthetic.py output of BoreTHM 1.9.0 with the check of 1.9.1 added, its
+BHCT is given beside the declared one.
 """
 import csv
 from pathlib import Path
