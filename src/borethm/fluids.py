@@ -93,6 +93,16 @@ PV_REF_T = 26.7               # C
 LBF_100FT2 = 0.4788026        # Pa
 YP_REF = 28.0 * LBF_100FT2    # Pa (28 lbf/100 ft2 at 80 F), held in temperature
 
+# Development entry 18: a named mud whose PV and YP are the medians of the
+# committed FORGE mud reports (58-32, 56-32, 78B-32, 16A and 16B) with PV above
+# 3 cP, 185 readings: PV 15 cP and YP 14 lbf/100 ft2. The reports do not state
+# the temperature of the test; 48.9 C (120 F) is the temperature the FORGE
+# forecasts declared for field PV, an assumption. Mud.preset selects it; the
+# default mud is unchanged.
+MUD_PRESETS = {
+    'forge-median': dict(pv_ref=15.0e-3, yield_point=14.0 * LBF_100FT2, pv_ref_T=48.9),
+}
+
 # conventional water-based muds start to break down above about 300 F
 # (secondary source; to be confirmed against a drilling-fluids text)
 MUD_T_LIMIT = 150.0           # C
@@ -149,6 +159,15 @@ class Mud:
         self.rheology = None
         # the mud reports a PV or a YP; water() does neither
         self.reports_rheology = pv_ref is not None or self.yield_point > 0
+
+    @classmethod
+    def preset(cls, name, rho_surface, **kwargs):
+        """A mud of surface density rho_surface [kg/m3] with the PV, YP and
+        reference temperature of a named preset (MUD_PRESETS); further keywords
+        are passed to Mud."""
+        if name not in MUD_PRESETS:
+            raise ValueError(f'mud preset must be one of {tuple(MUD_PRESETS)}')
+        return cls(rho_surface, **(MUD_PRESETS[name] | kwargs))
 
     @property
     def sg(self):
