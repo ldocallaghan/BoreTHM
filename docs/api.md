@@ -667,7 +667,9 @@ annulus_rotation names a development candidate (entry 17) for the effect
 of a rotating drill string on the annulus film coefficients, one of
 annulus_rotation.CANDIDATES, and rotary_rpm is the string's rotary speed
 in rpm. It needs a Herschel-Bulkley annulus_model. None, the default,
-leaves the films as they are, and so does a rotary speed of zero.
+leaves the films as they are, and so does a rotary speed of zero. The
+candidates are untested for drilling muds and are not recommended; see
+validation/model-development/entry-17/README.md.
 The separate radial wall-temperature solver uses its supplied state
 durations, with fluid-temperature and film-coefficient boundaries from
 circulation. The exposure floors set no breakout formation delay.

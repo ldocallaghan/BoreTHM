@@ -1,10 +1,10 @@
 # Entry 17: a rotating string in the annulus films
 
-This entry adds the effect of a rotating drill string to the annulus films of BoreTHM as an option, `annulus_rotation`, which is off by default. It tests two candidates from the literature on declared development windows.
+This entry adds the effect of a rotating drill string to the annulus films of BoreTHM as an option, `annulus_rotation`, which is off by default. It tests two candidates from the literature on declared development windows. Each statement is labelled *measured* (read from a record or a source), *calculated* (derived with a stated method) or *inferred* (a conclusion the calculations support without proving).
 
-The method was fixed in the [protocol](protocol.md), committed in `5193970` before any candidate was run on FORGE data. The base is `origin/main` at `5ede621` (BoreTHM 1.9.1). No default, declared prediction, target or score changes.
+By the declared rule, `tf-additive` passes and `tf-effective-velocity` does not (calculated, [decision.csv](decision.csv)). The decision windows are 16B windows run with the original mud inputs (S1). The protocol chose S1 as primary, following entry 16, which counted 16B's laminar windows with S1. These windows are laminar only because S1 filled the missing 16B mud cells with a plastic viscosity (PV) of 27 cP and a yield point (YP) of 28 lbf/100 ft², values that the protocol of the revised mud inputs (S2) rejected for 16B's low-solids mud (measured, `forge16b/comparison_protocol_s2.md`). With S2 the same windows are turbulent, and `tf-additive` changes none of them (calculated). The pass is therefore no evidence that the term describes the downhole heat transfer (inferred), and neither candidate is adopted: `annulus_rotation` is off by default and no candidate is recommended. A test of rotation in laminar flow needs downhole data from a well whose recorded mud gives a laminar annulus (inferred).
 
-Each statement is labelled *measured* (read from a record or a source), *calculated* (derived with a stated method) or *inferred* (a conclusion the calculations support without proving). The terms (blend, classes, rotary speed, inner wall) are defined in the protocol.
+The method was fixed in the [protocol](protocol.md), committed in `5193970` before any candidate was run on FORGE data. The base is `origin/main` at `5ede621` (BoreTHM 1.9.1). No default, declared prediction, target or score changes. The terms (blend, classes, rotary speed, inner wall) are defined in the protocol.
 
 ## Result
 

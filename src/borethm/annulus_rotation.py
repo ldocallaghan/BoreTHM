@@ -37,6 +37,12 @@ inner wall. Eq. 15 holds while R_ee < 1.1 R_ea, so v_e is held at 1.1 v_a.
 The conditions of the drilling annulus lie outside their measurements in
 Prandtl number (theirs about 0.7 for the combined data) and fluid (a
 shear-thinning mud); see `validation/model-development/entry-17/protocol.md`.
+
+The candidates are untested for drilling muds and neither is recommended.
+Entry 17 found that its declared laminar windows are laminar only with mud
+inputs that a later review of the records rejected, and that none of its
+downhole development windows with the reviewed muds is laminar; see
+`validation/model-development/entry-17/README.md`.
 """
 import numpy as np
 

@@ -57,7 +57,9 @@ def circulating_temperatures(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT,
     of a rotating drill string on the annulus film coefficients, one of
     annulus_rotation.CANDIDATES, and rotary_rpm is the string's rotary speed
     in rpm. It needs a Herschel-Bulkley annulus_model. None, the default,
-    leaves the films as they are, and so does a rotary speed of zero.
+    leaves the films as they are, and so does a rotary speed of zero. The
+    candidates are untested for drilling muds and are not recommended; see
+    validation/model-development/entry-17/README.md.
     The separate radial wall-temperature solver uses its supplied state
     durations, with fluid-temperature and film-coefficient boundaries from
     circulation. The exposure floors set no breakout formation delay.
