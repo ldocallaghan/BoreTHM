@@ -1,0 +1,21 @@
+well,case,laminar_length_m,laminar_length_with_entrance_at_least_half_m,share_of_laminar_length,mean_developing_over_developed_film
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",A,4290,0,0,1.13617
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",B,5827.04,0,0,1.09679
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",A,3230,3230,1,1.18105
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",B,5827.04,0,0,1.09591
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",A,270,270,1,2.36213
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",B,3160,3160,1,1.24804
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",A,3860,3860,1,1.15161
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",B,7827.04,0,0,1.071
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",A,4560,0,0,1.12746
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",B,6827.04,0,0,1.08126
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",A,3790,3790,1,1.15436
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",B,6827.04,0,0,1.08049
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",A,4390,0,0,1.1326
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",B,8680,0,0,1.06718
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",A,5010,0,0,1.1155
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",B,7827.04,0,0,1.06974
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",A,4380,0,0,1.13295
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",B,6850,0,0,1.08448
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",A,4940,0,0,1.11723
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",B,8020,0,0,1.07202

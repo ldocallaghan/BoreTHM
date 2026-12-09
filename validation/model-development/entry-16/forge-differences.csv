@@ -1,0 +1,8 @@
+well,target,laminar_count,turbulent_count,laminar_minus_turbulent_bias_K,interval_low_K,interval_high_K,interval_excludes_zero
+16a,return,8,346,5.01026,1.86965,8.15087,True
+16b-s1,return,73,36,2.79932,1.44583,4.15282,True
+16b-s2,return,0,109,,,,
+56-32,return,166,35,0.146606,-0.309812,0.603024,False
+58-32,return,717,0,,,,
+78b-32,MWD,32,73,-4.56319,-9.61812,0.491746,False
+78b-32,return,0,75,,,,

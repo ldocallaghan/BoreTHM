@@ -1,0 +1,11 @@
+well,bhct_A_C,bhct_B_C,drop_K,laminar_share_A,laminar_share_B,run1_blend_converged,run1_blend_bhct_C,run1_blend_share_removed,run2_inner_converged,run2_inner_bhct_C,run2_inner_share_removed,run3_outer_converged,run3_outer_bhct_C,run3_outer_share_removed,run4_bore_converged,run4_bore_bhct_C,run4_bore_share_removed
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",125.269,55.7702,69.4986,0.737348,1,True,103.542,0.687381,True,105.985,0.722523,True,58.1273,0.0339152,True,55.8871,0.00168196
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",158.05,62.2891,95.7604,0.554641,1,True,144.783,0.861466,True,146.711,0.881598,True,66.9247,0.0484085,True,62.4829,0.00202416
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",168.535,113.627,54.9082,0.0480357,0.542803,True,155.98,0.771341,True,158.31,0.813769,True,114.274,0.0117846,True,115.703,0.0378027
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",172.944,70.7114,102.233,0.494061,1,True,162.422,0.897075,True,164.131,0.913791,True,74.3041,0.0351427,True,70.9027,0.00187153
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",142.304,61.4028,80.9011,0.66818,1,True,124.594,0.781095,True,127.048,0.811432,True,64.249,0.0351819,True,61.5384,0.00167639
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",167.315,69.6072,97.7079,0.555865,1,True,156.892,0.893326,True,158.401,0.908769,True,95.3211,0.263171,True,69.7924,0.00189499
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",179.741,100.885,78.856,0.497565,0.983577,True,171.314,0.893138,True,172.661,0.910218,True,110.068,0.116456,True,102.077,0.0151167
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",154.591,67.5047,87.0862,0.640312,1,True,140.209,0.834856,True,142.321,0.859104,True,70.4385,0.0336884,True,67.6647,0.00183678
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",174.327,118.443,55.8837,0.560736,0.876102,True,166.128,0.85329,True,167.285,0.873996,True,123.437,0.089365,True,119.468,0.0183489
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",184.994,131.352,53.642,0.503307,0.81697,True,178.225,0.873812,True,179.283,0.893535,True,135.711,0.0812511,True,132.594,0.0231558

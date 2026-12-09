@@ -1,0 +1,81 @@
+well,setting,converged_A,converged_B,bhct_A_C,bhct_B_C,drop_K,drop_over_1_5_inlet_drop,laminar_share_A,laminar_share_B,model_laminar_share_A,model_laminar_share_B
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",default,True,True,125.269,55.7702,69.4986,True,0.737348,1,0.737348,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,129.549,55.7691,73.7802,True,0.688969,1,0.552067,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,178.495,171.121,7.37353,False,0.295076,0.386173,0,0
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,165.482,56.1546,109.327,True,0.416881,0.999657,0.416881,0.999657
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,82.1297,56.0001,26.1295,False,1,1,1,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,173.327,159.529,13.7973,False,0,0.162464,0,0.162464
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,82.7642,56.7053,26.059,False,1,1,1,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,82.1532,56.0701,26.0832,False,1,1,1,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",default,True,True,158.05,62.2891,95.7604,True,0.554641,1,0.554641,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus herschel-bulkley,True,True,156.464,62.5863,93.8776,True,0.519815,1,0.425116,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus v1.6.0,True,True,185.235,180.798,4.43765,False,0.283925,0.356837,0,0
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 15,True,True,178.848,120.91,57.9382,True,0.369875,0.769772,0.369875,0.769772
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 40,True,True,114.577,62.236,52.3415,True,0.975124,1,0.975124,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 10,True,True,181.594,173.642,7.95185,False,0,0.13673,0,0.13673
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 45,True,True,88.3938,62.9503,25.4434,False,1,1,1,1
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP constant,True,True,87.2819,62.3919,24.8899,False,1,1,1,1
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",default,True,True,168.535,113.627,54.9082,True,0.0480357,0.542803,0.0480357,0.542803
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",annulus herschel-bulkley,True,True,162.642,114.756,47.8862,True,0.0341396,0.493567,0,0.405902
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",annulus v1.6.0,True,True,175.725,164.978,10.7474,False,0.0331103,0.188712,0,0
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",PV 15,True,True,176.714,156.217,20.4965,False,0,0.253388,0,0.253388
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",PV 40,True,True,158.757,49.9066,108.85,True,0.187682,1,0.187682,1
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",YP 10,True,True,170.578,158.794,11.7846,False,0,0,0,0
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",YP 45,True,True,134.464,49.7745,84.6892,True,0.594098,1,0.594098,1
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",YP constant,True,True,77.4621,49.8826,27.5795,False,1,1,1,1
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",default,True,True,172.944,70.7114,102.233,True,0.494061,1,0.494061,1
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,170.731,70.7767,99.9543,True,0.458041,1,0.376932,0.999745
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,198.413,195.101,3.31159,False,0.217014,0.2842,0,0
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,191.231,139.445,51.7863,True,0.309746,0.710052,0.309746,0.710052
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,133.617,70.4298,63.1876,True,0.808277,1,0.808277,1
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,193.517,187.122,6.39562,False,0,0.1193,0,0.1193
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,95.8396,71.5676,24.2719,False,1,1,1,1
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,94.7112,70.8015,23.9097,False,1,1,1,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",default,True,True,142.304,61.4028,80.9011,True,0.66818,1,0.66818,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,143.33,61.44,81.8904,True,0.632596,1,0.526139,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,184.891,179.848,5.04247,False,0.307366,0.38234,0,0
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,173.461,61.8533,111.608,True,0.431835,0.999707,0.431835,0.999707
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,86.8119,61.6422,25.1697,False,1,1,1,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,179.766,169.173,10.5923,False,0,0.180261,0,0.180261
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,87.7175,62.5453,25.1723,False,1,1,1,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,86.8068,61.821,24.9858,False,1,1,1,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",default,True,True,167.315,69.6072,97.7079,True,0.555865,1,0.555865,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus herschel-bulkley,True,True,165.047,82.4331,82.6135,True,0.524674,0.999707,0.440621,0.978767
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus v1.6.0,True,True,189.618,186.773,2.84479,False,0.305755,0.364914,0,0
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 15,True,True,184.036,143.703,40.3332,False,0.396105,0.707571,0.396105,0.707571
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 40,True,True,135.069,68.8941,66.1746,True,0.807878,1,0.807878,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 10,True,True,186.097,180.302,5.79557,False,0,0.160346,0,0.160346
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 45,True,True,94.0367,69.7926,24.244,False,1,1,1,1
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP constant,True,True,92.684,69.1615,23.5224,False,1,1,1,1
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",default,True,True,179.741,100.885,78.856,True,0.497565,0.983577,0.497565,0.983577
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,177.179,108.897,68.2816,True,0.465172,0.983577,0.391664,0.811983
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,201.325,199.116,2.20901,False,0.235927,0.294371,0,0
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,194.578,157.59,36.9882,False,0.335372,0.662363,0.335372,0.662363
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,150.33,76.7325,73.5974,True,0.726696,1,0.726696,1
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,196.506,191.628,4.87833,False,0,0.139314,0,0.139314
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,101.152,78.0627,23.0891,False,0.999773,1,0.999773,1
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,99.9268,77.238,22.6888,False,1,1,1,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",default,True,True,154.591,67.5047,87.0862,True,0.640312,1,0.640312,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,153.871,67.5877,86.2833,True,0.609018,1,0.517946,0.999745
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,189.474,186.042,3.43169,False,0.321752,0.383829,0,0
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,179.551,110.235,69.3162,True,0.44514,0.868566,0.44514,0.868566
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,91.4707,67.3806,24.0901,False,1,1,1,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,184.409,176.277,8.13265,False,0,0.19696,0,0.19696
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,92.5925,68.4916,24.1009,False,1,1,1,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,91.5032,67.6907,23.8125,False,1,1,1,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",default,True,True,174.327,118.443,55.8837,True,0.560736,0.876102,0.560736,0.876102
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus herschel-bulkley,True,True,171.708,123.025,48.683,True,0.531996,0.846213,0.454336,0.753736
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",annulus v1.6.0,True,True,192.695,190.879,1.8166,False,0.326862,0.374377,0,0
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 15,True,True,187.907,158.709,29.1983,False,0.416784,0.678375,0.416784,0.678375
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",PV 40,True,True,149.206,75.4852,73.721,True,0.75182,1,0.75182,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 10,True,True,189.278,185.052,4.22647,False,0,0.180738,0,0.180738
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP 45,True,True,99.4746,76.5595,22.915,False,1,1,1,1
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",YP constant,True,True,97.9729,75.8663,22.1066,False,1,1,1,1
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",default,True,True,184.994,131.352,53.642,True,0.503307,0.81697,0.503307,0.81697
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus herschel-bulkley,True,True,182.266,134.407,47.8588,True,0.473904,0.791942,0.405535,0.714518
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",annulus v1.6.0,True,True,203.386,201.937,1.44924,False,0.254858,0.305219,0,0
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 15,True,True,197.135,169.851,27.2843,False,0.3567,0.636484,0.3567,0.636484
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",PV 40,True,True,161.958,83.1935,78.7642,True,0.693153,1,0.693153,1
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 10,True,True,198.638,194.925,3.71258,False,0,0.157391,0,0.157391
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP 45,True,True,106.274,84.6146,21.6598,False,0.999797,1,0.999797,1
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",YP constant,True,True,104.981,83.5359,21.4449,False,1,1,1,1

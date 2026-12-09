@@ -1,0 +1,85 @@
+well,target,regime_class,rotation,count,bias_K,rmse_K,sd_K,median_md_bit_m,median_mass_flow_kg_s
+16a,return,laminar,all,8,-0.370476,4.24067,4.51613,1795.05,23.1516
+16a,return,laminar,rotating,8,-0.370476,4.24067,4.51613,1795.05,23.1516
+16a,return,laminar,not rotating,0,,,,nan,nan
+16a,return,transitional,all,4,,,,1809.03,36.7874
+16a,return,transitional,rotating,2,,,,1799.97,36.9681
+16a,return,transitional,not rotating,2,,,,1818.07,36.6097
+16a,return,turbulent,all,346,-5.38073,5.93247,2.50199,2483.57,40.2746
+16a,return,turbulent,rotating,271,-5.48347,6.08169,2.63516,2524.72,41.7979
+16a,return,turbulent,not rotating,75,-5.0095,5.35876,1.91576,2351.37,38.7995
+16a,return,all,all,358,-5.25521,5.88354,2.64922,2467.93,40.1574
+16a,return,all,rotating,281,-5.33359,6.02926,2.81655,2512.46,41.7447
+16a,return,all,not rotating,77,-4.96917,5.31798,1.90671,2348.23,38.6762
+16b-s1,return,laminar,all,73,0.0464025,2.84919,2.86852,2153.22,37.8571
+16b-s1,return,laminar,rotating,73,0.0464025,2.84919,2.86852,2153.22,37.8571
+16b-s1,return,laminar,not rotating,0,,,,nan,nan
+16b-s1,return,transitional,all,0,,,,nan,nan
+16b-s1,return,transitional,rotating,0,,,,nan,nan
+16b-s1,return,transitional,not rotating,0,,,,nan,nan
+16b-s1,return,turbulent,all,36,-2.75292,4.5082,3.62069,2861.19,44.3141
+16b-s1,return,turbulent,rotating,36,-2.75292,4.5082,3.62069,2861.19,44.3141
+16b-s1,return,turbulent,not rotating,0,,,,nan,nan
+16b-s1,return,all,all,109,-0.878145,3.48557,3.38872,2339.62,38.0574
+16b-s1,return,all,rotating,109,-0.878145,3.48557,3.38872,2339.62,38.0574
+16b-s1,return,all,not rotating,0,,,,nan,nan
+16b-s2,return,laminar,all,0,,,,nan,nan
+16b-s2,return,laminar,rotating,0,,,,nan,nan
+16b-s2,return,laminar,not rotating,0,,,,nan,nan
+16b-s2,return,transitional,all,0,,,,nan,nan
+16b-s2,return,transitional,rotating,0,,,,nan,nan
+16b-s2,return,transitional,not rotating,0,,,,nan,nan
+16b-s2,return,turbulent,all,109,-1.7218,3.47685,3.03453,2339.62,38.0574
+16b-s2,return,turbulent,rotating,109,-1.7218,3.47685,3.03453,2339.62,38.0574
+16b-s2,return,turbulent,not rotating,0,,,,nan,nan
+16b-s2,return,all,all,109,-1.7218,3.47685,3.03453,2339.62,38.0574
+16b-s2,return,all,rotating,109,-1.7218,3.47685,3.03453,2339.62,38.0574
+16b-s2,return,all,not rotating,0,,,,nan,nan
+56-32,return,laminar,all,166,-0.530807,1.24796,1.13287,2060.59,44.4341
+56-32,return,laminar,rotating,130,-0.417,1.1161,1.03927,2070.59,44.3427
+56-32,return,laminar,not rotating,36,-0.941778,1.63803,1.35923,2035.19,44.5685
+56-32,return,transitional,all,64,-1.11775,1.53815,1.06502,1831.08,44.9265
+56-32,return,transitional,rotating,53,-1.12291,1.5347,1.05613,1819.39,44.9029
+56-32,return,transitional,not rotating,11,-1.09291,1.55469,1.15969,1847.47,45.158
+56-32,return,turbulent,all,35,-0.677414,1.42819,1.27567,2650.63,44.7746
+56-32,return,turbulent,rotating,32,-0.520755,1.00475,0.873015,2649.95,44.7776
+56-32,return,turbulent,not rotating,3,,,,2660.39,44.7251
+56-32,return,all,all,265,-0.691923,1.34773,1.15874,2047.1,44.5925
+56-32,return,all,rotating,215,-0.606457,1.21822,1.059,2068.86,44.5924
+56-32,return,all,not rotating,50,-1.05943,1.80148,1.47183,1996.88,44.6407
+58-32,return,laminar,all,717,-1.18281,1.98783,1.59874,1453.12,31.1635
+58-32,return,laminar,rotating,647,-1.09813,1.94852,1.61085,1354.11,33.3764
+58-32,return,laminar,not rotating,70,-1.96551,2.31985,1.24116,1517.07,28.4273
+58-32,return,transitional,all,43,-1.12291,1.26784,0.595594,1383.6,34.1474
+58-32,return,transitional,rotating,43,-1.12291,1.26784,0.595594,1383.6,34.1474
+58-32,return,transitional,not rotating,0,,,,nan,nan
+58-32,return,turbulent,all,0,,,,nan,nan
+58-32,return,turbulent,rotating,0,,,,nan,nan
+58-32,return,turbulent,not rotating,0,,,,nan,nan
+58-32,return,all,all,760,-1.17942,1.95418,1.55917,1413.33,33.2494
+58-32,return,all,rotating,690,-1.09968,1.91319,1.5667,1378.05,33.6255
+58-32,return,all,not rotating,70,-1.96551,2.31985,1.24116,1517.07,28.4273
+78b-32,MWD,laminar,all,32,-6.19818,15.2164,14.1192,814.051,56.2519
+78b-32,MWD,laminar,rotating,32,-6.19818,15.2164,14.1192,814.051,56.2519
+78b-32,MWD,laminar,not rotating,0,,,,nan,nan
+78b-32,MWD,transitional,all,3,,,,543.124,62.8376
+78b-32,MWD,transitional,rotating,3,,,,543.124,62.8376
+78b-32,MWD,transitional,not rotating,0,,,,nan,nan
+78b-32,MWD,turbulent,all,73,-1.635,5.74789,5.54859,1517.22,51.3457
+78b-32,MWD,turbulent,rotating,65,-2.03433,4.88035,4.47066,1524.94,51.3525
+78b-32,MWD,turbulent,not rotating,8,1.60961,10.3901,10.9734,1359.69,51.2043
+78b-32,MWD,all,all,108,-3.00042,9.54649,9.10498,1237.27,51.5717
+78b-32,MWD,all,rotating,100,-3.36922,9.47576,8.90116,1202.16,51.7388
+78b-32,MWD,all,not rotating,8,1.60961,10.3901,10.9734,1359.69,51.2043
+78b-32,return,laminar,all,0,,,,nan,nan
+78b-32,return,laminar,rotating,0,,,,nan,nan
+78b-32,return,laminar,not rotating,0,,,,nan,nan
+78b-32,return,transitional,all,0,,,,nan,nan
+78b-32,return,transitional,rotating,0,,,,nan,nan
+78b-32,return,transitional,not rotating,0,,,,nan,nan
+78b-32,return,turbulent,all,75,-1.38073,2.24734,1.78511,2176.55,52.3962
+78b-32,return,turbulent,rotating,67,-1.42358,2.31476,1.83903,2167,52.4001
+78b-32,return,turbulent,not rotating,8,-1.02194,1.57306,1.27846,2210.36,52.3679
+78b-32,return,all,all,75,-1.38073,2.24734,1.78511,2176.55,52.3962
+78b-32,return,all,rotating,67,-1.42358,2.31476,1.83903,2167,52.4001
+78b-32,return,all,not rotating,8,-1.02194,1.57306,1.27846,2210.36,52.3679
