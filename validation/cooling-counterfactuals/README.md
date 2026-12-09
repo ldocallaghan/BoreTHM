@@ -239,6 +239,8 @@ Ten wells have a case B BHCT more than 44.25 K, 1.5 times the inlet drop of 29.5
 
 These large drops depend on the annulus switching to laminar flow under the package's default mud rheology (inferred): `fluids.Mud` with a plastic viscosity of 27 mPa s at 26.7 °C and a yield point of 28 lbf/100 ft², in the annulus model of the default physics. No measured case has tested the model's laminar annulus with a chilled inlet, so this part of the result is not validated. It is open work.
 
+[Development entry 16](../model-development/entry-16/README.md) examines these drops. Giving case B the film blend of case A removes 69 to 90 % of each drop, and with mud rheology that puts both cases on one side of the laminar to turbulent switch the drop is 1 to 28 K (calculated there).
+
 ### BHCT above the formation
 
 48 runs have a BHCT above 196 °C, all case A or B on a 4 or 8 km lateral (calculated, [synthetic/above-formation.csv](synthetic/above-formation.csv)). Leaving out the spurious run, in all 47 the hottest annulus fluid is at the bit, 1.32 to 37.56 K above 196 °C, and heating the flow by that excess needs 0.23 to 6.48 MW. The heat added at the bit, nozzle and face, is 50 to 134 kW, below the need in every run, and the total friction heat is at least the need in 9 of the 47 (calculated). All 47 close and are under the pump limit.
