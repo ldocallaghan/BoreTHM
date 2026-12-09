@@ -2,13 +2,15 @@
 
 This folder applies the energy rule of the [56-32 diagnosis](../forge56-32/diagnosis/README.md) to three FORGE wells. On 56-32 the rule flagged 113 of the 136 shallow windows, where the inlet record was found to be faulty, and none of the 265 deeper windows. The question here is how often the rule flags a window on a record with no known fault, and what the flagged windows have in common.
 
+On 16B and 16A the rule flags none of the 104 and 358 classified windows. On 58-32 the declared classification flags 67 of 760 windows on the primary flow, and the excess is small: in the median window the measured rise is 0.22 K above the rise the limit allows, 57 of the 67 are within 0.5 K of the limit, and 65 are on BHA 2 at bit depths of 549 to 2,133 ft, where the limit allows a rise of 0.9 to 1.9 K (calculated). Their cause is inferred: an offset between the two temperature sensors, rotary power that no bound includes, or both.
+
 The analysis is post-hoc. Its method was committed in [`declaration.md`](declaration.md) before any new classification or diagnostic was computed. No declared prediction, target or score of any well is changed, and no well is rescored. 78B-32 is not part of this work.
 
 Each statement below is labelled *measured* (read from a record), *calculated* (derived from records with a stated method) or *inferred* (a conclusion that the records support without proving).
 
 ## What the rule tests
 
-For each window the **measured heat gain** is Q = ṁ c̄_p (T_return − T_inlet). The **hydraulic heat** H is the standpipe pressure times the volumetric flow. The **rock bound** R is the larger of two upper limits on the heat the rock can give the fluid: a circulation solve with every setting moved to the side that raises heat gain, and radial conduction into a wall at the inlet temperature. A window is **energy-inconsistent** when Q exceeds the **limit**, 1.25 (R + H). The 25 % margin allows 10 % for the flow and 15 % for the density, the heat capacity and the two temperatures.
+For each window the **measured heat gain** is Q = ṁ c̄_p (T_return − T_inlet). The **hydraulic heat** H is the standpipe pressure times the volumetric flow. The **rock bound** R is the larger of two upper limits on the heat the rock can give the fluid: a circulation solve with every setting moved to the side that raises heat gain, and radial conduction into a wall at the inlet temperature. The **limit** is 1.25 times the sum of the rock bound and the hydraulic heat, 1.25 (R + H), and a window is **energy-inconsistent** when Q exceeds it. A ratio Q / (R + H) is therefore 1.25 times the ratio of Q to the limit. The 25 % margin allows 10 % for the flow and 15 % for the density, the heat capacity and the two temperatures.
 
 The rule can flag a record that needs more heat than the well can supply. It cannot flag a record that needs too little: an inlet reading too warm, a return reading too cold, or a flow recorded too low all lower Q and pass. Mechanical work from turning the string is in no bound. Where a record gives torque and rotary speed with units, a secondary classification adds the rotary power to the limit.
 
@@ -18,10 +20,13 @@ At a small temperature rise the 15 % allowance for the temperatures is a few ten
 
 [`declaration.md`](declaration.md) was committed in `e5ea9e0` before any classification below was computed. It fixes the rule, the bounds' settings, the windows and inputs of each well, the code each circulation is rerun on, the rotary secondary and the 58-32 diagnostics D1 to D9.
 
-Three points were settled after that commit, while the terms were being computed and before any 16B or 16A class or 58-32 diagnostic existed.
+### Departures from the declaration
 
-- **58-32 code.** The forecast's scripts are those of `a2cb31b`, and its [manifest](../forge58-32/predictions-v1.9.0/manifest.json) records the package as BoreTHM 1.9.0 as released. The 58-32 rerun therefore uses the `a2cb31b` scripts with 1.9.0 installed from the `v1.9.0` tag in Python 3.12.13. Every package and script hash in the manifest matches (calculated).
-- **16B rate of penetration.** The declaration names `On Bottom ROP (ft_per_hr)` for the drilling rule. The 16B extract that defines the S0 rule uses `Rate Of Penetration (ft_per_hr)` ([`build_extracts.py`](../forge16b/build_extracts.py)), and that column is used. With it, the means over the selected rows equal the candidate table's flow, pressure and temperatures in the median window and differ by at most 3.5 US gal/min, 22 psi and 0.46 °F (calculated, [`forge16b/rotary.csv`](forge16b/rotary.csv)).
+These were settled after the declaration's commit, while the terms were being computed and before any 16B or 16A class or 58-32 diagnostic existed.
+
+- **58-32 package.** The declaration names `a2cb31b` for 58-32. That commit contains the forecast's scripts, and its [manifest](../forge58-32/predictions-v1.9.0/manifest.json) records the package as BoreTHM 1.9.0 as released. The 58-32 rerun therefore uses the `a2cb31b` scripts with 1.9.0 installed from the `v1.9.0` tag in Python 3.12.13. Every package and script hash in the manifest matches (calculated).
+- **16B rate of penetration.** The declaration names `On Bottom ROP (ft_per_hr)` for the drilling rule. The 16B extract that defines the S0 rule uses `Rate Of Penetration (ft_per_hr)` ([`build_extracts.py`](../forge16b/build_extracts.py)), and that column is used. This was found before any 16B class existed. With it, the means over the selected rows equal the candidate table's flow, pressure and temperatures in the median window and differ by at most 3.5 US gal/min, 22 psi and 0.46 °F (calculated, [`forge16b/rotary.csv`](forge16b/rotary.csv)).
+- **D3 pumping filter.** The declaration takes the inlet and return "while Pason `Flow In` exceeds 300 US gal/min". D3 applies that test to the 10-minute mean of `Flow In`; D5 and D7 apply it to 10-second means.
 - **16B mud lighter than water.** For five windows, two of run 13, two of run 15 and one of run 16, the nearest sample with a density reads 8.3 lb/US gal, which BoreTHM's `Mud` rejects as lighter than water. The 16B S1 protocol treats such a density as an input failure. These windows are unclassified. With water properties, a labelled sensitivity, all five are energy-consistent at 0.10 to 0.15 of the limit (calculated).
 
 ## Flagged shares
@@ -30,10 +35,10 @@ Three points were settled after that commit, while the terms were being computed
 |---|---:|---:|---:|---|
 | 56-32 assemblies 2 to 5, committed | 136 | 113 | 83.1 % | no torque record used |
 | 56-32 assemblies 6 to 11, committed | 265 | 0 | 0 % | no torque record used |
-| 58-32 declared, primary flow | 760 | 67 | 8.8 % | torque unit not stated |
-| 58-32 declared, secondary flow | 760 | 78 | 10.3 % | torque unit not stated |
-| 58-32 under the 56-32 settings, primary flow | 760 | 58 | 7.6 % | torque unit not stated |
-| 58-32 under the 56-32 settings, secondary flow | 760 | 72 | 9.5 % | torque unit not stated |
+| 58-32 declared, primary flow | 760 | 67 | 8.8 % | no torque unit found |
+| 58-32 declared, secondary flow | 760 | 78 | 10.3 % | no torque unit found |
+| 58-32 under the 56-32 settings, primary flow | 760 | 58 | 7.6 % | no torque unit found |
+| 58-32 under the 56-32 settings, secondary flow | 760 | 72 | 9.5 % | no torque unit found |
 | 16B | 104 | 0 | 0 % | 0 of 104 |
 | 16A | 358 | 0 | 0 % | 0 of 358 |
 
@@ -85,7 +90,7 @@ The inlet and return are the depth-indexed final mud log at the bit depth, the i
 
 ### 58-32
 
-The declared classification stands as committed in [`../forge58-32/scores/windows.csv`](../forge58-32/scores/windows.csv). The medians quoted for its 67 primary-flow inconsistent windows recompute as follows (calculated): inlet 48.8 °C, return 50.8 °C, primary flow 597 US gal/min (Pason 846 US gal/min), ratio of Q to the limit 1.18, and 65 of the 67 on BHA 2, from 00:30 on 4 August to 10:30 on 6 August 2017, at bit depths up to 2,133 ft.
+The declared classification stands as committed in [`../forge58-32/scores/windows.csv`](../forge58-32/scores/windows.csv). The medians quoted for its 67 primary-flow inconsistent windows recompute as follows (calculated): inlet 48.8 °C, return 50.8 °C, primary flow 597 US gal/min (Pason 846 US gal/min), ratio of Q to the limit 1.18 (Q / (R + H) 1.47, which is 1.25 times 1.18), and 65 of the 67 on BHA 2, from 00:30 on 4 August to 10:30 on 6 August 2017, at bit depths up to 2,133 ft.
 
 Under the 56-32 settings (D8) the rule flags 58 windows on the primary flow and 72 on the secondary flow (calculated, [`forge58-32/energy_balance_5632_settings.csv`](forge58-32/energy_balance_5632_settings.csv)). Every window flagged under these settings is also flagged in the declared classification; 9 primary and 6 secondary declared flags clear. For the 67 primary-flow flags the settings raise the median rock bound from 25 kW to 33 kW, and by a median factor of 1.36 in the 54 windows whose declared rock bound is above zero. On BHA 2 the limit is set mainly by the hydraulic heat: the median H is 163 kW and the median R 33 kW, against a median Q of 258 kW (calculated). The conduction bound is the larger rock bound in all 1,520 solves.
 
@@ -116,7 +121,7 @@ Medians, with flags on either flow counted as flagged (calculated). Over the 105
 
 **Flow (D6).** For 4, 5 and 6 August, entry 11's table A2 gives report-to-Pason flow ratios of 0.708, 0.725 and 0.730, against the declared 0.70551 from September rows (calculated). With these ratios the primary flow would be 0.3 to 3.4 % higher, and Q higher by the same fraction. To put the flagged windows on the limit, the primary flow would have to be lower by a median factor of 0.26 (0.00 to 0.92), with R at its primary-flow value. The secondary-only windows cross the limit at 1.005 to 1.40 times the primary flow; the secondary flow is 1.417 times it (calculated).
 
-**Rotary power.** The rotary power that would put a flagged window on the limit has a median of 27 kW (1.4 to 178 kW). At the median `Rotary Speed` of 86 in these windows, 27 kW is a surface torque of 3.0 kN m (2.2 kft lbf), and 178 kW is 19.8 kN m (14.6 kft lbf) (calculated, with `Rotary Speed` taken as revolutions per minute; the daily reports give 90 RPM). The 58-32 heading states no unit for `Surface Torq`. Its median is 137 in the flagged BHA 2 windows and 98 in the unflagged BHA 2 windows of the same days. Across the 105 BHA 2 windows it has a correlation of 0.38 with the offset to the limit, and 0.29 after a linear trend with bit depth is removed from both (calculated). The 16B record gives a median top-drive torque of 15.5 kft lbf at 60 RPM, 147 kW (calculated), on another rig and in another hole size.
+**Rotary power.** The rotary power that would put a flagged window on the limit has a median of 27 kW (1.4 to 178 kW). At the median `Rotary Speed` of 86 in these windows, 27 kW is a surface torque of 3.0 kN m (2.2 kft lbf), and 178 kW is 19.8 kN m (14.6 kft lbf) (calculated, with `Rotary Speed` taken as revolutions per minute; the daily reports give 90 RPM). No unit for this channel was found: the Pason heading gives none, `1006.zip` contains no mud log as LAS or text, the depth record `MU-ESW1 data to 7536'(TD).csv` names it `Surface Torque (psi)`, a pressure with no stated conversion to torque, and the committed operations rows give report torques only (measured). Its median is 137 in the flagged BHA 2 windows and 98 in the unflagged BHA 2 windows of the same days. Across the 105 BHA 2 windows it has a correlation of 0.38 with the offset to the limit, and 0.29 after a linear trend with bit depth is removed from both (calculated). The 16B record gives a median top-drive torque of 15.5 kft lbf at 60 RPM, 147 kW (calculated), on another rig and in another hole size.
 
 **Lag (D7).** The time for one circulation, from the string and annulus volume, is a median 21 minutes (4.9 to 25.4 minutes). Taking the inlet one circulation earlier raises the median offset to the limit from 0.22 K to 0.33 K and removes the excess in 4 of the 67 windows; with 0.5 and 1.5 circulations it removes 2 and 9 (calculated).
 
@@ -133,7 +138,7 @@ Each assessment is inferred.
 - **A changing inlet.** The evidence does not fit in general: the lagged inlet removes the excess in 4 of 67 windows.
 - **The settings of the bound.** They account for 9 of the 67 flags.
 
-The offset and the rotary power both fit, and they can act together. A torque unit for the 58-32 Pason `Surface Torq` channel would give the rotary power directly. A temperature reading of the pumped mud from another source, or a period in which both sensors are in the same mud, would give the offset.
+The offset and the rotary power both fit, and they can act together. A torque unit for the 58-32 Pason `Surface Torq` channel would give the rotary power directly. A third temperature of the mud, from another source, or a period in which both sensors are in the same mud, would give the offset.
 
 ## Behaviour at a small rise
 
@@ -145,6 +150,8 @@ The offset and the rotary power both fit, and they can act together. A torque un
 | 16A | 357 | 4.06 | 0.16 K | 0 | | 0 |
 
 A sensor offset of 0.5 K alone can move a window across the limit when its offset to the limit is within 0.5 K. On 58-32 every such window has a rise of 2.24 K or less; on 16B and 16A none exists, and the smallest margins are 3.7 K and 20.6 K (calculated, [`small_rise.csv`](small_rise.csv)).
+
+An absolute allowance of 0.5 K on the rise, beside the 25 % margin, would clear 57 of the 67 58-32 flags on the primary flow. On 56-32 it would clear 1 of the 113 flags: 112 exceed the limit by more than 0.5 K and one by 0.28 K. These 56-32 figures were calculated after the declaration from the committed [`energy_balance.csv`](../forge56-32/diagnosis/energy_balance.csv) and are not part of the rule. The allowance is a possible change and was not made: its size would be chosen after seeing these results, so the rule stays as declared.
 
 ## Limits
 
