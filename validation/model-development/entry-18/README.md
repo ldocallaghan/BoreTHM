@@ -84,7 +84,20 @@ Calculated, [sites/site-counts.csv](sites/site-counts.csv) and [sites/site-value
 
 **Where the changes are large.**
 - Apart from Larderello under v1.8.0, the bit temperature changes by −0.16 to +0.24 K, the return by −0.25 to −0.31 K, and the standpipe pressure by −0.67 to −1.39 MPa.
-- Larderello's bit temperature under v1.8.0 rises by 14.6 K, and its mass flow by 0.11 kg/s (calculated). That is the largest change of any site. The cause was not traced in this entry.
+- Larderello's bit temperature under v1.8.0 rises by 14.6 K, and its mass flow by 0.11 kg/s (calculated). That is the largest change of any site. The next section traces it.
+
+### Why Larderello changes under v1.8.0
+
+Both evaluations were rerun with every Model 1 solve logged. The solves at the chosen flow were then repeated from other seeds and over a range of flows. The diagnostic scripts are not part of this entry.
+
+- **The same path.** Both evaluations take three fluid passes and make the same 33 circulation runs. They choose the same pipe (TK-Drakon coated) and flow (30 L/s), need no seeded retry and no backpressure, and every solve converges (calculated).
+- **The first difference** is the first solve with the mud, at 5 L/s in the second fluid pass. Its bit temperature is 100.06 °C with the current default and 99.97 °C with the preset (calculated). Below 30 L/s the solves of the two evaluations differ by at most 0.21 K. At 30 L/s the one-year solves differ by 0.04 K, and both annuli are laminar at every depth.
+- **Where the 14.6 K arises.** The final solve at 30 L/s includes the rock's exposure and is seeded from the one-year solve. Its annulus regime differs between the muds (calculated, at the second pass's 31.12 kg/s):
+  - with the current default, the largest generalised Reynolds number in the annulus is 2,609. That is 0.3 % below the lower bound of the Erge transition band (2,616), so the annulus is laminar at every depth and the bit is at 46.19 °C;
+  - with the preset, the largest is 4,073 against a lower bound of 2,653. Every depth is in the band, with a median blend of 0.29, and the bit is at 60.92 °C.
+- **One solution for each mud.** Seeded from the other mud's solution, each mud returns its own solution within 0.001 K (calculated). From a laminar seed and from a seed in the band, the preset gives the same bit temperature within 0.005 K at each flow from 29.0 to 30.0 kg/s, in steps of 0.1 kg/s (calculated). No second solution was found, and the runs show no fault of the solver or the evaluator (inferred).
+- **A steep response.** With the preset, the bit is at 47.08 °C at 29.5 kg/s, 57.18 °C at 30.0 kg/s and 60.72 °C at 31.0 kg/s. With the current default it is at 46.44 °C at 30.0 kg/s, and at most 6.2 % of the depths are in the band up to 35 kg/s (calculated). The preset's lower PV and YP lower the annulus viscosity and raise the Reynolds number. Once the annulus is in the band, its films rise towards their turbulent values. The warmer annulus has a lower viscosity and so a higher Reynolds number (inferred).
+- **What follows.** The 14.6 K comes from the preset's rheology, which moves Larderello's annulus into the transition band at a flow where the current default's annulus is 0.3 % below it in Reynolds number (calculated). With the current default, flows from 24 to 35 kg/s give bit temperatures from 45.9 to 48.7 °C, so in this range the flow alone moves the bit by at most 2.8 K (calculated). The other sites change by less than 0.3 K, so their annuli are inferred to be away from the edge of the band at their chosen flows; their regimes were not calculated here. The mass flow differs by 0.11 kg/s because the last fluid pass builds the mud at 1,036.0 kg/m³ with the preset and at 1,032.4 kg/m³ with the current default (calculated).
 
 ### The ten wells of entry 16
 
