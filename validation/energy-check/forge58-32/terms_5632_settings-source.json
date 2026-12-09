@@ -1,0 +1,13 @@
+{
+  "forecast_scripts_commit": "a2cb31b9f97d29092e9b9d7254bcb1bbef37ae2b",
+  "package": "borethm 1.9.0 (v1.9.0 tag)",
+  "windows": 760,
+  "film_mult": 100.0,
+  "k_rock_W_mK": 3.087,
+  "rhocp_rock_J_m3K": 2924147.9999999995,
+  "exposure_model_s": 3600.0,
+  "conduction_exposure": "recorded, between 1 s and one hour",
+  "friction_heat": false,
+  "motor_heat": false,
+  "profile": "PT118"
+}

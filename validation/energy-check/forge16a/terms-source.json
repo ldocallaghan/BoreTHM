@@ -1,0 +1,29 @@
+{
+  "forecast_code_commit": "85f23db51f6661e6ca09bd05c16b9ffb48881d83",
+  "well": "16a",
+  "windows": 358,
+  "film_mult": 100.0,
+  "k_rock_W_mK": 3.087,
+  "rhocp_rock_J_m3K": 2924147.9999999995,
+  "exposure_model_s": 3600.0,
+  "friction_heat": false,
+  "motor_heat": false,
+  "hole_sections": [
+    {
+      "bottom_ft": 130.0,
+      "diameter_in": 20.0
+    },
+    {
+      "bottom_ft": 1629.0,
+      "diameter_in": 17.5
+    },
+    {
+      "bottom_ft": 5110.0,
+      "diameter_in": 12.25
+    },
+    {
+      "bottom_ft": "bit",
+      "diameter_in": 8.75
+    }
+  ]
+}

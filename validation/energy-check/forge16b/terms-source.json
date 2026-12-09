@@ -1,0 +1,27 @@
+{
+  "forecast_code_commit": "85f23db51f6661e6ca09bd05c16b9ffb48881d83",
+  "well": "16b",
+  "windows": 109,
+  "film_mult": 100.0,
+  "k_rock_W_mK": 3.087,
+  "rhocp_rock_J_m3K": 2924147.9999999995,
+  "exposure_model_s": 3600.0,
+  "friction_heat": false,
+  "motor_heat": false,
+  "hole_sections": [
+    {
+      "bottom_ft": 1136.0,
+      "diameter_in": 22.0
+    },
+    {
+      "bottom_ft": 4837.0,
+      "diameter_in": 14.75
+    },
+    {
+      "bottom_ft": "bit",
+      "diameter_in": 9.5
+    }
+  ],
+  "wholewell_module": "validate_forge16b_wholewell.py at d4a4c12",
+  "wholewell_sha256": "654cb84d7075926f896919f54b2bcc800d415fccbeadb63190863456b45ee6aa"
+}
