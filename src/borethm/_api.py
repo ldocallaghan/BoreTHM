@@ -14,7 +14,8 @@ def circulating_temperatures(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT,
                             init=None, P_surface=_model.P_SURF,
                             hydraulics_model='v1.6.0', surface=None, transitions='abrupt',
                             rock_response=None, annulus_heat=None, annulus_model=None,
-                            friction=None, roughness=None, physics=None):
+                            friction=None, roughness=None, physics=None, annulus_rotation=None,
+                            rotary_rpm=0.0):
     """Compute circulating bore and annulus temperatures along a well.
 
     Supply either a PipeType or a WellGeometry. Mass flow m_dot is kg/s;
@@ -52,6 +53,11 @@ def circulating_temperatures(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT,
     'herschel-bulkley-erge' is the same with the transition band of Erge et
     al. (2015) and Gnielinski on the plastic viscosity. v1.5.0 accepts only
     'v1.6.0'.
+    annulus_rotation names a development candidate (entry 17) for the effect
+    of a rotating drill string on the annulus film coefficients, one of
+    annulus_rotation.CANDIDATES, and rotary_rpm is the string's rotary speed
+    in rpm. It needs a Herschel-Bulkley annulus_model. None, the default,
+    leaves the films as they are, and so does a rotary speed of zero.
     The separate radial wall-temperature solver uses its supplied state
     durations, with fluid-temperature and film-coefficient boundaries from
     circulation. The exposure floors set no breakout formation delay.

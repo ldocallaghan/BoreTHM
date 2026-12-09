@@ -153,7 +153,7 @@ Prepared geometry-only loss placement, shared by pressure and heat.
 ## HydraulicProgramme
 
 ```python
-HydraulicProgramme(hydraulics_model: str = 'v1.6.0', reference: str | None = 'wu2025-with-hydraulic-allowances', segments: tuple = (), hole: tuple = (), surface: borethm.hydraulic_losses.SurfaceLoss | None = None, transitions: str = 'abrupt', joints: bool = True, tools: bool = True, joint_restriction_length: float = 0.7365999999999999, hwdp_restriction_length: float = 1.2191999999999998, physics: str | None = None, annulus_model: str | None = None, friction: str | None = None, roughness: float | None = None, joint_transition: str | None = None, taper_angle_deg: float | None = None, bha_tools: tuple = ()) -> None
+HydraulicProgramme(hydraulics_model: str = 'v1.6.0', reference: str | None = 'wu2025-with-hydraulic-allowances', segments: tuple = (), hole: tuple = (), surface: borethm.hydraulic_losses.SurfaceLoss | None = None, transitions: str = 'abrupt', joints: bool = True, tools: bool = True, joint_restriction_length: float = 0.7365999999999999, hwdp_restriction_length: float = 1.2191999999999998, physics: str | None = None, annulus_model: str | None = None, friction: str | None = None, roughness: float | None = None, joint_transition: str | None = None, taper_angle_deg: float | None = None, bha_tools: tuple = (), annulus_rotation: str | None = None, rotary_rpm: float = 0.0) -> None
 ```
 
 Hydraulic mode, surface layout and reference or custom string.
@@ -623,7 +623,7 @@ Raises ValueError for an unknown or ambiguous name.
 ## circulating_temperatures
 
 ```python
-circulating_temperatures(m_dot=2.0, T_inj=40.0, G=0.035, T_surf=15.0, target_rock_T=450.0, Q_face=28000.0, t_years=1.0, pipe=None, k_rock=2.5, n_nodes=160, verbose=False, geotherm=None, target_depth=None, geometry=None, exposure=None, fluid=None, rhocp_rock=2700000.0, friction_heat=False, tfa=0.0007759, film_mult=1.0, breaks=(), init=None, P_surface=100000.0, hydraulics_model='v1.6.0', surface=None, transitions='abrupt', rock_response=None, annulus_heat=None, annulus_model=None, friction=None, roughness=None, physics=None)
+circulating_temperatures(m_dot=2.0, T_inj=40.0, G=0.035, T_surf=15.0, target_rock_T=450.0, Q_face=28000.0, t_years=1.0, pipe=None, k_rock=2.5, n_nodes=160, verbose=False, geotherm=None, target_depth=None, geometry=None, exposure=None, fluid=None, rhocp_rock=2700000.0, friction_heat=False, tfa=0.0007759, film_mult=1.0, breaks=(), init=None, P_surface=100000.0, hydraulics_model='v1.6.0', surface=None, transitions='abrupt', rock_response=None, annulus_heat=None, annulus_model=None, friction=None, roughness=None, physics=None, annulus_rotation=None, rotary_rpm=0.0)
 ```
 
 Compute circulating bore and annulus temperatures along a well.
@@ -663,6 +663,11 @@ annulus values for each wall, blended over the same transition band.
 'herschel-bulkley-erge' is the same with the transition band of Erge et
 al. (2015) and Gnielinski on the plastic viscosity. v1.5.0 accepts only
 'v1.6.0'.
+annulus_rotation names a development candidate (entry 17) for the effect
+of a rotating drill string on the annulus film coefficients, one of
+annulus_rotation.CANDIDATES, and rotary_rpm is the string's rotary speed
+in rpm. It needs a Herschel-Bulkley annulus_model. None, the default,
+leaves the films as they are, and so does a rotary speed of zero.
 The separate radial wall-temperature solver uses its supplied state
 durations, with fluid-temperature and film-coefficient boundaries from
 circulation. The exposure floors set no breakout formation delay.

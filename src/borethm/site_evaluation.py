@@ -826,6 +826,8 @@ def circulate(site, z, geotherm, pipe, m_dot, exposure=None, film_mult=1.0,
                   surface=programme.surface,transitions=programme.transitions,
                   physics=programme.physics,annulus_model=programme.annulus_model,
                   friction=programme.friction,roughness=programme.roughness)
+        if programme.annulus_rotation is not None:
+            kw.update(annulus_rotation=programme.annulus_rotation,rotary_rpm=programme.rotary_rpm)
         old = m1.solve(**kw, t_years=1.0)
         if exposure is None:
             r = old
@@ -3330,6 +3332,10 @@ def _configuration_record(configuration, physics):
     """The programme as a record. Under physics v1.7.0 it omits the fields
     added for v1.8.0, which then have no effect, so that record is unchanged."""
     record = asdict(configuration)
+    if record.get('annulus_rotation') is None:
+        # the entry 17 option, when off, leaves the record as it was
+        record.pop('annulus_rotation', None)
+        record.pop('rotary_rpm', None)
     if physics == 'v1.7.0':
         for name in ('physics', 'annulus_model', 'friction', 'roughness', 'joint_transition', 'taper_angle_deg', 'bha_tools'):
             record.pop(name, None)

@@ -242,7 +242,8 @@ def gnielinski_annulus(Re, Pr, a, wall):
     raise ValueError('wall must be inner or outer')
 
 
-def annulus_films(m_dot, g, T_u, P, fluid=None, band='founargiotakis', viscosity='wall'):
+def annulus_films(m_dot, g, T_u, P, fluid=None, band='founargiotakis', viscosity='wall',
+                  rotation=None, rpm=0.0):
     """Annulus film coefficients [W/m^2/K] at the drill-string wall and the
     hole wall, for annulus_models 'herschel-bulkley' (development entry 6:
     band 'founargiotakis', viscosity 'wall') and 'herschel-bulkley-erge'
@@ -288,10 +289,19 @@ def annulus_films(m_dot, g, T_u, P, fluid=None, band='founargiotakis', viscosity
     blend, mu_w = state['blend'], (state['mu_w'] if viscosity == 'wall' else mu)
     re_w = np.maximum(rho * v * dh / mu_w, 2300.0)
     pr_w = cp * mu_w / k
-    out = []
+    nusselt = {}
     for wall, table in (('inner', _LAMINAR_NU_II), ('outer', _LAMINAR_NU_OO)):
-        laminar = np.interp(a, _LAMINAR_R, table)
-        turbulent = gnielinski_annulus(re_w, pr_w, a, wall)
+        nusselt[wall] = (np.interp(a, _LAMINAR_R, table), gnielinski_annulus(re_w, pr_w, a, wall))
+    if rotation is not None and rpm:
+        # Development entry 17: a rotating string (annulus_rotation.apply).
+        from borethm import annulus_rotation as _rotation
+        nusselt = _rotation.apply(rotation, rpm, nusselt, dict(
+            rho=rho, cp=cp, k=k, mu_p=mu, mu_slot=state['mu_w'], v=v, dh=dh, a=a,
+            r_string=g['r_out'], r_hole=g['r_wall'], blend=blend, tau0=tau0, K=K, n=n,
+            band=band, kappa=g['r_out'] / g['r_wall'], viscosity=viscosity))
+    out = []
+    for wall in ('inner', 'outer'):
+        laminar, turbulent = nusselt[wall]
         out.append(((1.0 - blend) * laminar + blend * turbulent) * k / dh)
     return out[0], out[1]
 
@@ -299,7 +309,7 @@ def annulus_films(m_dot, g, T_u, P, fluid=None, band='founargiotakis', viscosity
 def conductances(z, T_d, T_u, m_dot, t_years, k_rock, geometry, exposure=None,
                  fluid=None, rhocp_rock=C.RHO_ROCK * C.CP_ROCK, geom_z=None,
                  film_mult=1.0, P_surface=P_SURF, rock_response='logarithmic',
-                 annulus_model='v1.6.0'):
+                 annulus_model='v1.6.0', rotation=None, rpm=0.0):
     """Vectorized per-length UAi (centre<->annulus), UAo (rock<->annulus).
     geom_z, if given, is where the string and hole are looked up (a point inside
     the same piece), so that nodes on a piece boundary take that piece's geometry.
@@ -313,9 +323,11 @@ def conductances(z, T_d, T_u, m_dot, t_years, k_rock, geometry, exposure=None,
     h_d = h_dittus(m_dot, g["A_bore"], g["Dh_bore"], T_d, P, fluid=fluid)
     if annulus_model in _ANNULUS_SETTINGS:
         band, viscosity = _ANNULUS_SETTINGS[annulus_model]
-        h_string, h_hole = annulus_films(m_dot, g, T_u, P, fluid, band, viscosity)
+        h_string, h_hole = annulus_films(m_dot, g, T_u, P, fluid, band, viscosity, rotation, rpm)
         h_string, h_hole = film_mult * h_string, film_mult * h_hole
     elif annulus_model == 'v1.6.0':
+        if rotation is not None:
+            raise ValueError('annulus_rotation needs a Herschel-Bulkley annulus_model')
         h_string = h_hole = film_mult * h_dittus(m_dot, g["A_ann"], g["Dh_ann"], T_u, P, fluid=fluid)
     else:
         raise ValueError(f'annulus_model must be one of {ANNULUS_MODELS}')
@@ -347,7 +359,8 @@ def _source_integral(source, L):
     return float(np.trapezoid(np.asarray(source(z), float), z))
 
 def energy_closure(res, m_dot, t_years, k_rock, geometry, exposure, fluid, rhocp_rock, film_mult,
-                   P_surface, rock_response, annulus_model, Trock, Q_face, friction_heat, annulus_heat_W):
+                   P_surface, rock_response, annulus_model, Trock, Q_face, friction_heat, annulus_heat_W,
+                   rotation=None, rpm=0.0):
     """Energy balance of a solved circulation [W].
 
     The heat the fluid gains, integrated along the string and up the annulus
@@ -388,7 +401,7 @@ def energy_closure(res, m_dot, t_years, k_rock, geometry, exposure, fluid, rhocp
     cp_L = float(_cp(np.array([res['Td'][-1]]), np.array([P_L]), fluid)[0])
     gain += m_dot * cp_L * float(res['Tu'][-1] - res['Td'][-1])
     _, UAo, _ = conductances(z, Td, Tu, m_dot, t_years, k_rock, geometry, exposure, fluid, rhocp_rock,
-                             None, film_mult, P_surface, rock_response, annulus_model)
+                             None, film_mult, P_surface, rock_response, annulus_model, rotation, rpm)
     rock = float(np.sum(UAo * (np.asarray(Trock(z), float) - Tu) * w))
     extra = 0.0 if annulus_heat_W is None else float(annulus_heat_W)
     closure = gain - (rock + friction + nozzle + Q_face + extra)
@@ -409,7 +422,7 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
           tfa=BIT_TFA_DEFAULT, film_mult=1.0, breaks=(), init=None, P_surface=P_SURF,
           hydraulics_model='v1.6.0', surface=None, transitions='abrupt',
           rock_response=None, annulus_heat=None, annulus_model=None,
-          friction=None, roughness=None, physics=None):
+          friction=None, roughness=None, physics=None, annulus_rotation=None, rotary_rpm=0.0):
     # physics: 'v1.8.0' (the default, also selected by None) or 'v1.7.0', the
     # defaults of annulus_model, friction, roughness, ordinary joints and tools
     # (physics.PRESETS). An explicit keyword overrides its row of the preset.
@@ -419,6 +432,9 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
     # breaks: extra measured depths at which to split the solve, where a
     # coefficient jumps for a reason other than geometry (exposure_breaks).
     # film_mult: multiplier on the annulus film coefficient (a calibration knob).
+    # annulus_rotation: None (the default) or a development candidate of entry 17
+    # (annulus_rotation.CANDIDATES) for a rotating string; rotary_rpm is the
+    # string's rotary speed. Zero rpm leaves the films unchanged.
     # rock_response: 'cylinder' (exact step response, the default with v1.6.0)
     # or 'logarithmic' (the original term, always used by v1.5.0).
     # annulus_heat: optional callable MD[m] -> W/m released into the annulus
@@ -475,6 +491,11 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
         raise ValueError(f'annulus_model must be one of {ANNULUS_MODELS}')
     if hydraulics_model == 'v1.5.0' and annulus_model != 'v1.6.0':
         raise ValueError('hydraulics_model v1.5.0 accepts only annulus_model v1.6.0')
+    if annulus_rotation is not None:
+        from borethm import annulus_rotation as _rotation
+        _rotation.check(annulus_rotation, rotary_rpm)
+        if annulus_model not in _ANNULUS_SETTINGS:
+            raise ValueError('annulus_rotation needs a Herschel-Bulkley annulus_model')
     regime = 'herschel-bulkley' if annulus_model in _ANNULUS_SETTINGS else 'apparent-viscosity'
     band = _ANNULUS_SETTINGS.get(annulus_model, ('founargiotakis',))[0]
     fm.check_friction(friction,roughness)
@@ -493,7 +514,7 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
     def derivs(zz, Td, Tu, geom_z=None):
         UAi, UAo, P = conductances(zz, Td, Tu, m_dot, t_years, k_rock, geometry, exposure,
                                    fluid, rhocp_rock, geom_z, film_mult, P_surface,
-                                   rock_response, annulus_model)
+                                   rock_response, annulus_model, annulus_rotation, rotary_rpm)
         cpd = _cp(Td, P, fluid)
         cpu = _cp(Tu, P, fluid)
         dTd = UAi * (Tu - Td) / (m_dot * cpd)
@@ -603,6 +624,8 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
                annulus_heat_W=(None if annulus_heat is None else _source_integral(annulus_heat, L)),
                surface=surface,transitions=transitions,physics=physics,physics_settings=settings,
                tool_warnings=[] if loss_model is None else [f for f in loss_model.tool_flags if f.startswith('tool_default_')])
+    if annulus_rotation is not None:
+        res.update(annulus_rotation=annulus_rotation, rotary_rpm=float(rotary_rpm))
     if loss_model is not None:
         if friction_heat:
             try:
@@ -615,7 +638,8 @@ def solve(m_dot=2.0, T_inj=40.0, G=C.GEOTHERM_GRADIENT, T_surf=C.SURFACE_TEMP,
     if res['success']:
         res['energy_closure'] = energy_closure(res, m_dot, t_years, k_rock, geometry, exposure, fluid,
                                                rhocp_rock, film_mult, P_surface, rock_response, annulus_model,
-                                               Trock, Q_face, friction_heat, res['annulus_heat_W'])
+                                               Trock, Q_face, friction_heat, res['annulus_heat_W'],
+                                               annulus_rotation, rotary_rpm)
         res['success'] = res['energy_closure']['passed']
     else:
         res['energy_closure'] = dict(evaluated=False, passed=False, status='not converged',

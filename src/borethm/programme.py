@@ -42,6 +42,8 @@ class HydraulicProgramme:
     joint_transition: str | None = None
     taper_angle_deg: float | None = None
     bha_tools: tuple = ()
+    annulus_rotation: str | None = None
+    rotary_rpm: float = 0.0
 
     def __post_init__(self):
         for name in ('joints','tools'):
@@ -53,6 +55,11 @@ class HydraulicProgramme:
             raise ValueError('programme.hydraulics_model must be v1.5.0 or v1.6.0')
         if self.physics is not None:
             _physics.check(self.physics)
+        if self.annulus_rotation is not None:
+            from borethm import annulus_rotation as _rotation
+            _rotation.check(self.annulus_rotation,self.rotary_rpm)
+        elif isinstance(self.rotary_rpm,bool) or not isinstance(self.rotary_rpm,(int,float)) or self.rotary_rpm!=0:
+            raise ValueError('programme.rotary_rpm needs programme.annulus_rotation')
         if not all(isinstance(t,DownholeTool) for t in self.bha_tools):
             raise TypeError('programme.bha_tools must contain DownholeTool records')
         if self.reference not in (None,REFERENCE):
@@ -242,10 +249,10 @@ def programme_from_dict(value):
     for name in ('joints','tools'):
         if name in values and type(values[name]) is not bool:
             raise ValueError(f'programme.{name}: expected a boolean')
-    for name in ('physics','annulus_model','friction','joint_transition'):
+    for name in ('physics','annulus_model','friction','joint_transition','annulus_rotation'):
         if name in values and not isinstance(values[name],str):
             raise ValueError(f'programme.{name}: expected text')
-    for name in ('roughness','taper_angle_deg'):
+    for name in ('roughness','taper_angle_deg','rotary_rpm'):
         if name in values and (isinstance(values[name],bool) or not isinstance(values[name],(int,float)) or not math.isfinite(values[name])):
             raise ValueError(f'programme.{name}: expected a finite number')
     if 'bha_tools' in values:
