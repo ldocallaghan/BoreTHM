@@ -1,0 +1,11 @@
+well,classified,inconsistent,share
+56-32 assemblies 2 to 5 (committed),136,113,0.8308823529411765
+56-32 assemblies 6 to 11 (committed),265,0,0.0
+"58-32 declared, primary flow",760,67,0.0881578947368421
+"58-32 declared, secondary flow",760,78,0.10263157894736842
+"58-32 under the 56-32 settings, primary flow",760,58,0.07631578947368421
+"58-32 under the 56-32 settings, secondary flow",760,72,0.09473684210526316
+16B,104,0,0.0
+16B with rotary power,104,0,0.0
+16A,358,0,0.0
+16A with rotary power,358,0,0.0
