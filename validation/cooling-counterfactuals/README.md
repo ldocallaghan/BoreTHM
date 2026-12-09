@@ -24,7 +24,7 @@ TK Drakōn is an internal drill-pipe coating made by NOV Tuboscope. Its properti
 | D, chilled and coated | as B | as C |
 | D at 0.508 and 0.762 mm | as B | TK Drakōn at that thickness |
 
-- The 29.5 K drop is NOV's reported mean. The 20 °C floor is a declared assumption with no source.
+- The 29.5 K drop is NOV's reported mean. NOV's case study 25-102266 (2025) charts two runs: the coated pipe and the chiller together, from 61.7 to 32.2 °C (29.5 K), and the chiller alone, from 64.4 to 37.8 °C (26.6 K) (measured by NOV). Case B uses the first pair. The 20 °C floor is a declared assumption with no source.
 - Only the drill pipe is coated: the string segment above every component of the bottom-hole assembly (BHA). Heavy-weight pipe, collars and the BHA are as declared. The coating is a layer inside the declared steel bore.
 - The pumped volume is as declared; the mass flow follows from the density at the case's inlet temperature.
 - Each FORGE window is run with its well's own forecast script at the forecast commit (`13aa9b7` for 78B-32, `a2cb31b` for 58-32), with BoreTHM 1.9.0 from the release, Python 3.12.13 and the v1.9.0 default physics.
@@ -239,7 +239,7 @@ Ten wells have a case B BHCT more than 44.25 K, 1.5 times the inlet drop of 29.5
 
 These large drops depend on the annulus switching to laminar flow under the package's default mud rheology (inferred): `fluids.Mud` with a plastic viscosity of 27 mPa s at 26.7 °C and a yield point of 28 lbf/100 ft², in the annulus model of the default physics. No measured case has tested the model's laminar annulus with a chilled inlet, so this part of the result is not validated. It is open work.
 
-[Development entry 16](../model-development/entry-16/README.md) examines these drops. Giving case B the film blend of case A removes 69 to 90 % of each drop, and with mud rheology that puts both cases on one side of the laminar to turbulent switch the drop is 1 to 28 K (calculated there).
+[Development entry 16](../model-development/entry-16/README.md) examines these drops. Under the package's default mud they arise where the annulus of case A is partly turbulent and that of case B laminar, and giving case B the film blend of case A removes 69 to 90 % of each drop (calculated there). With a yield point of 10 lbf/100 ft², below the median of 14 in the committed FORGE mud reports, the drop in the ten wells is 3.7 to 13.8 K (calculated there).
 
 ### BHCT above the formation
 
