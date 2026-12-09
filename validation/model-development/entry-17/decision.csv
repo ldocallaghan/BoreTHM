@@ -1,0 +1,3 @@
+config,decision_windows,decision_pairs,off_rmse_K,candidate_rmse_K,off_68,candidate_68,improvement_K,intervals_separate,groups_worse_by_more_than_0_3_K,improves
+tf-additive,63,91,37.3495,29.5001,36.238 to 38.379,28.586 to 30.390,7.84938,True,none,True
+tf-effective-velocity,63,91,37.3495,37.1997,36.238 to 38.379,36.091 to 38.229,0.149718,False,none,False

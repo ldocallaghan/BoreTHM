@@ -1,0 +1,1487 @@
+set,sample_id,quantity,reference_C,rerun_C,difference_K,reference
+16a,16A-s0001,return_C,53.4587,53.4587,2.501e-05,entry 16 rerun
+16a,16A-s0002,return_C,56.5998,56.5998,-2.575e-05,entry 16 rerun
+16a,16A-s0003,return_C,56.4245,56.4245,2.29e-05,entry 16 rerun
+16a,16A-s0004,return_C,57.0134,57.0134,-4.628e-05,entry 16 rerun
+16a,16A-s0005,return_C,57.941,57.941,1.099e-05,entry 16 rerun
+16a,16A-s0006,return_C,58.7788,58.7788,3.066e-05,entry 16 rerun
+16a,16A-s0007,return_C,59.3332,59.3332,1.241e-05,entry 16 rerun
+16a,16A-s0008,return_C,62.0168,62.0168,9.54e-06,entry 16 rerun
+16a,16A-s0009,return_C,62.7472,62.7472,3.269e-05,entry 16 rerun
+16a,16A-s0010,return_C,64.6644,64.6644,4.58e-05,entry 16 rerun
+16a,16A-s0011,return_C,66.2591,66.2591,-1.559e-05,entry 16 rerun
+16a,16A-s0012,return_C,66.8127,66.8127,1.845e-05,entry 16 rerun
+16a,16A-s0013,return_C,68.2057,68.2057,1.671e-05,entry 16 rerun
+16a,16A-s0014,return_C,68.742,68.742,-4.196e-05,entry 16 rerun
+16a,16A-s0015,return_C,69.3637,69.3637,-2.177e-05,entry 16 rerun
+16a,16A-s0016,return_C,61.7552,61.7552,-4.634e-05,entry 16 rerun
+16a,16A-s0017,return_C,64.2606,64.2606,-3.191e-05,entry 16 rerun
+16a,16A-s0018,return_C,62.0687,62.0687,-4.955e-05,entry 16 rerun
+16a,16A-s0019,return_C,61.5503,61.5503,1.533e-05,entry 16 rerun
+16a,16A-s0020,return_C,59.5533,59.5533,-4.348e-05,entry 16 rerun
+16a,16A-s0021,return_C,60.4416,60.4416,9.66e-06,entry 16 rerun
+16a,16A-s0022,return_C,60.4525,60.4525,2.229e-05,entry 16 rerun
+16a,16A-s0023,return_C,60.1352,60.1352,3.957e-05,entry 16 rerun
+16a,16A-s0024,return_C,60.6267,60.6267,3.259e-05,entry 16 rerun
+16a,16A-s0025,return_C,60.607,60.607,4.895e-05,entry 16 rerun
+16a,16A-s0026,return_C,60.1508,60.1508,1.821e-05,entry 16 rerun
+16a,16A-s0027,return_C,59.4617,59.4617,-4.84e-05,entry 16 rerun
+16a,16A-s0028,return_C,60.7421,60.7421,-1.915e-05,entry 16 rerun
+16a,16A-s0029,return_C,59.6992,59.6992,3.836e-05,entry 16 rerun
+16a,16A-s0030,return_C,59.3917,59.3917,-3.03e-06,entry 16 rerun
+16a,16A-s0031,return_C,58.7156,58.7156,2.162e-05,entry 16 rerun
+16a,16A-s0032,return_C,58.7753,58.7753,9.87e-06,entry 16 rerun
+16a,16A-s0033,return_C,58.3023,58.3023,-2.843e-05,entry 16 rerun
+16a,16A-s0034,return_C,58.4499,58.4499,-3.776e-05,entry 16 rerun
+16a,16A-s0035,return_C,58.9804,58.9804,-4.629e-05,entry 16 rerun
+16a,16A-s0036,return_C,58.7553,58.7553,-1.979e-05,entry 16 rerun
+16a,16A-s0037,return_C,59.2981,59.2981,3.295e-05,entry 16 rerun
+16a,16A-s0038,return_C,59.5641,59.5641,3.722e-05,entry 16 rerun
+16a,16A-s0039,return_C,59.6816,59.6816,2.925e-05,entry 16 rerun
+16a,16A-s0040,return_C,60.3889,60.3889,-4.607e-05,entry 16 rerun
+16a,16A-s0041,return_C,61.2448,61.2448,2.537e-05,entry 16 rerun
+16a,16A-s0042,return_C,61.2934,61.2934,2.053e-05,entry 16 rerun
+16a,16A-s0043,return_C,61.1266,61.1266,-2.658e-05,entry 16 rerun
+16a,16A-s0044,return_C,61.1304,61.1304,2.06e-06,entry 16 rerun
+16a,16A-s0045,return_C,61.212,61.212,1.323e-05,entry 16 rerun
+16a,16A-s0046,return_C,61.3517,61.3517,-3.008e-05,entry 16 rerun
+16a,16A-s0047,return_C,61.4178,61.4178,3.333e-05,entry 16 rerun
+16a,16A-s0048,return_C,61.8914,61.8914,4.224e-05,entry 16 rerun
+16a,16A-s0049,return_C,59.671,59.671,3.828e-05,entry 16 rerun
+16a,16A-s0050,return_C,59.8826,59.8826,2.679e-05,entry 16 rerun
+16a,16A-s0051,return_C,60.6398,60.6398,-2.021e-05,entry 16 rerun
+16a,16A-s0052,return_C,61.0394,61.0394,-4.509e-05,entry 16 rerun
+16a,16A-s0053,return_C,61.0075,61.0075,6.68e-06,entry 16 rerun
+16a,16A-s0054,return_C,60.8314,60.8314,3.321e-05,entry 16 rerun
+16a,16A-s0055,return_C,61.3476,61.3476,2.701e-05,entry 16 rerun
+16a,16A-s0056,return_C,60.4312,60.4312,2.348e-05,entry 16 rerun
+16a,16A-s0057,return_C,60.3465,60.3465,2.71e-05,entry 16 rerun
+16a,16A-s0058,return_C,43.8938,43.8938,-3.98e-05,entry 16 rerun
+16a,16A-s0059,return_C,55.9274,55.9274,3.78e-06,entry 16 rerun
+16a,16A-s0060,return_C,58.6488,58.6488,-1.375e-05,entry 16 rerun
+16a,16A-s0061,return_C,59.2777,59.2777,-6.86e-06,entry 16 rerun
+16a,16A-s0062,return_C,59.8712,59.8712,2.919e-05,entry 16 rerun
+16a,16A-s0063,return_C,58.7521,58.7521,2.101e-05,entry 16 rerun
+16a,16A-s0064,return_C,60.0695,60.0695,4.209e-05,entry 16 rerun
+16a,16A-s0065,return_C,60.4278,60.4278,8.66e-06,entry 16 rerun
+16a,16A-s0066,return_C,60.4412,60.4412,-4.14e-05,entry 16 rerun
+16a,16A-s0067,return_C,51.0688,51.0688,2.19e-05,entry 16 rerun
+16a,16A-s0068,return_C,56.0065,56.0065,4.179e-05,entry 16 rerun
+16a,16A-s0069,return_C,61.2299,61.2299,1.246e-05,entry 16 rerun
+16a,16A-s0070,return_C,61.2489,61.2489,2.256e-05,entry 16 rerun
+16a,16A-s0071,return_C,62.5881,62.5881,-3.054e-05,entry 16 rerun
+16a,16A-s0072,return_C,54.6845,54.6845,2.931e-05,entry 16 rerun
+16a,16A-s0073,return_C,56.8555,56.8555,-2.929e-05,entry 16 rerun
+16a,16A-s0074,return_C,60.175,60.175,1.96e-05,entry 16 rerun
+16a,16A-s0075,return_C,61.7329,61.7329,1.965e-05,entry 16 rerun
+16a,16A-s0076,return_C,46.8144,46.8144,-2.081e-05,entry 16 rerun
+16a,16A-s0077,return_C,46.8131,46.8131,4.191e-05,entry 16 rerun
+16a,16A-s0078,return_C,45.893,45.893,-1.492e-05,entry 16 rerun
+16a,16A-s0079,return_C,44.9623,44.9623,1.146e-05,entry 16 rerun
+16a,16A-s0080,return_C,45.0877,45.0877,-2.196e-05,entry 16 rerun
+16a,16A-s0081,return_C,45.2789,45.2789,-3.378e-05,entry 16 rerun
+16a,16A-s0082,return_C,45.3152,45.3152,-3.546e-05,entry 16 rerun
+16a,16A-s0083,return_C,44.9351,44.9351,-1.218e-05,entry 16 rerun
+16a,16A-s0084,return_C,45.2788,45.2788,1.201e-05,entry 16 rerun
+16a,16A-s0085,return_C,43.2254,43.2254,-3.144e-05,entry 16 rerun
+16a,16A-s0086,return_C,42.4631,42.4631,-1.837e-05,entry 16 rerun
+16a,16A-s0087,return_C,42.2661,42.2661,-3.882e-05,entry 16 rerun
+16a,16A-s0088,return_C,42.1853,42.1853,-1.085e-05,entry 16 rerun
+16a,16A-s0089,return_C,41.7675,41.7675,2.706e-05,entry 16 rerun
+16a,16A-s0090,return_C,41.1385,41.1385,-6.75e-06,entry 16 rerun
+16a,16A-s0091,return_C,42.34,42.34,1.002e-05,entry 16 rerun
+16a,16A-s0092,return_C,42.8691,42.8691,-2.685e-05,entry 16 rerun
+16a,16A-s0093,return_C,42.9843,42.9843,-1.727e-05,entry 16 rerun
+16a,16A-s0094,return_C,43.4525,43.4525,4.312e-05,entry 16 rerun
+16a,16A-s0095,return_C,42.8291,42.8291,-4.085e-05,entry 16 rerun
+16a,16A-s0096,return_C,38.9484,38.9484,2.143e-05,entry 16 rerun
+16a,16A-s0097,return_C,41.7479,41.7479,-4.501e-05,entry 16 rerun
+16a,16A-s0098,return_C,42.8158,42.8158,-2.083e-05,entry 16 rerun
+16a,16A-s0099,return_C,43.3794,43.3794,-3.023e-05,entry 16 rerun
+16a,16A-s0100,return_C,41.7914,41.7914,-1.828e-05,entry 16 rerun
+16a,16A-s0101,return_C,42.7728,42.7728,-4.016e-05,entry 16 rerun
+16a,16A-s0102,return_C,43.8295,43.8295,2.923e-05,entry 16 rerun
+16a,16A-s0103,return_C,44.0072,44.0072,4.55e-05,entry 16 rerun
+16a,16A-s0104,return_C,41.8936,41.8936,-3.904e-05,entry 16 rerun
+16a,16A-s0105,return_C,43.1053,43.1053,4.485e-05,entry 16 rerun
+16a,16A-s0106,return_C,43.634,43.634,-2.393e-05,entry 16 rerun
+16a,16A-s0107,return_C,43.9401,43.9401,4.058e-05,entry 16 rerun
+16a,16A-s0108,return_C,43.4904,43.4904,3.631e-05,entry 16 rerun
+16a,16A-s0109,return_C,44.6941,44.6941,-4.328e-05,entry 16 rerun
+16a,16A-s0110,return_C,44.6466,44.6466,4.8e-07,entry 16 rerun
+16a,16A-s0111,return_C,43.7431,43.7431,2.709e-05,entry 16 rerun
+16a,16A-s0112,return_C,44.2905,44.2905,-3.265e-05,entry 16 rerun
+16a,16A-s0113,return_C,44.323,44.323,-1.481e-05,entry 16 rerun
+16a,16A-s0114,return_C,44.3371,44.3371,-3.962e-05,entry 16 rerun
+16a,16A-s0115,return_C,39.9306,39.9306,-4.303e-05,entry 16 rerun
+16a,16A-s0116,return_C,41.7844,41.7844,7.94e-06,entry 16 rerun
+16a,16A-s0117,return_C,42.8425,42.8425,-1.9e-05,entry 16 rerun
+16a,16A-s0118,return_C,42.9281,42.9281,3.923e-05,entry 16 rerun
+16a,16A-s0119,return_C,43.8741,43.8741,-9.53e-06,entry 16 rerun
+16a,16A-s0120,return_C,43.319,43.319,2.578e-05,entry 16 rerun
+16a,16A-s0121,return_C,39.0037,39.0037,4.52e-05,entry 16 rerun
+16a,16A-s0122,return_C,41.3644,41.3644,2.102e-05,entry 16 rerun
+16a,16A-s0123,return_C,41.8658,41.8658,-7.59e-06,entry 16 rerun
+16a,16A-s0124,return_C,43.8249,43.8249,1.282e-05,entry 16 rerun
+16a,16A-s0125,return_C,44.4213,44.4213,1.93e-05,entry 16 rerun
+16a,16A-s0126,return_C,42.8996,42.8996,4.274e-05,entry 16 rerun
+16a,16A-s0127,return_C,44.1762,44.1762,-3.439e-05,entry 16 rerun
+16a,16A-s0128,return_C,44.5342,44.5342,1.348e-05,entry 16 rerun
+16a,16A-s0129,return_C,45.0171,45.0171,-3.973e-05,entry 16 rerun
+16a,16A-s0130,return_C,45.5539,45.5539,2.045e-05,entry 16 rerun
+16a,16A-s0131,return_C,45.5475,45.5475,-4.1e-06,entry 16 rerun
+16a,16A-s0132,return_C,45.4874,45.4874,-8.58e-06,entry 16 rerun
+16a,16A-s0133,return_C,45.9411,45.9411,-4.659e-05,entry 16 rerun
+16a,16A-s0134,return_C,46.1511,46.1511,-2.259e-05,entry 16 rerun
+16a,16A-s0135,return_C,45.8853,45.8853,2.641e-05,entry 16 rerun
+16b-s1,16B-16b-03-202304302200,return_C,59.1525,59.1525,4.143e-05,entry 16 rerun
+16b-s1,16B-16b-03-202304302330,return_C,56.5004,56.5004,-1.604e-05,entry 16 rerun
+16b-s1,16B-16b-03-202305010000,return_C,60.1652,60.1652,-4.198e-05,entry 16 rerun
+16b-s1,16B-16b-04-202305012200,return_C,49.5883,49.5883,3.539e-05,entry 16 rerun
+16b-s1,16B-16b-04-202305012230,return_C,51.688,51.688,1.341e-05,entry 16 rerun
+16b-s1,16B-16b-11-202305130730,return_C,35.2065,35.2065,1.332e-05,entry 16 rerun
+16b-s1,16B-16b-11-202305130800,return_C,41.667,41.667,-4.265e-05,entry 16 rerun
+16b-s1,16B-16b-11-202305130830,return_C,45.1213,45.1213,-1.523e-05,entry 16 rerun
+16b-s1,16B-16b-11-202305130930,return_C,43.7456,43.7456,3.465e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305132300,return_C,47.1596,47.1596,4.525e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305140000,return_C,48.3323,48.3323,-3.277e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305140030,return_C,49.256,49.256,2.635e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305140130,return_C,51.0688,51.0688,3.546e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305140200,return_C,51.5792,51.5792,1.68e-06,entry 16 rerun
+16b-s1,16B-16b-12-202305141830,return_C,33.7988,33.7988,-2.33e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305141930,return_C,40.0612,40.0612,-4.348e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305142000,return_C,41.5655,41.5655,5.63e-06,entry 16 rerun
+16b-s1,16B-16b-12-202305142330,return_C,42.706,42.706,3.854e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305150000,return_C,42.9994,42.9994,-1.63e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305150030,return_C,40.673,40.673,-1.171e-05,entry 16 rerun
+16b-s1,16B-16b-12-202305150100,return_C,43.293,43.293,3.778e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305151930,return_C,34.7392,34.7392,-3.909e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305152000,return_C,35.8084,35.8084,-3.35e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305152030,return_C,36.6351,36.6351,-2.034e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305152200,return_C,36.4214,36.4214,-7.9e-07,entry 16 rerun
+16b-s1,16B-16b-13-202305152230,return_C,36.7084,36.7084,3.87e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160000,return_C,34.0164,34.0164,4.905e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160100,return_C,35.0905,35.0905,-1.6e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160130,return_C,34.6667,34.6667,-2.971e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160200,return_C,34.792,34.792,1.982e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160600,return_C,34.6923,34.6923,2.57e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160630,return_C,34.4376,34.4376,3.467e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160700,return_C,34.6455,34.6455,1.688e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160730,return_C,34.8769,34.8769,4.905e-05,entry 16 rerun
+16b-s1,16B-16b-13-202305160830,return_C,35.4019,35.4019,3.06e-06,entry 16 rerun
+16b-s1,16B-16b-15-202305180100,return_C,34.0864,34.0864,3.243e-05,entry 16 rerun
+16b-s1,16B-16b-15-202305180330,return_C,35.5973,35.5973,-4.776e-05,entry 16 rerun
+16b-s1,16B-16b-15-202305182030,return_C,34.6454,34.6454,1.247e-05,entry 16 rerun
+16b-s1,16B-16b-15-202305182130,return_C,35.3252,35.3252,7.64e-06,entry 16 rerun
+16b-s1,16B-16b-16-202305200730,return_C,33.8837,33.8837,1.344e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305200830,return_C,36.6116,36.6116,1.62e-06,entry 16 rerun
+16b-s1,16B-16b-16-202305200900,return_C,37.4955,37.4955,-3.934e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305200930,return_C,36.1888,36.1888,-4.387e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201130,return_C,39.3834,39.3834,3.638e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201400,return_C,39.5651,39.5651,-4.525e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201430,return_C,40.5586,40.5586,1.592e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201500,return_C,40.6855,40.6855,-1.707e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201530,return_C,40.7566,40.7566,-4.952e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201630,return_C,38.929,38.929,8.39e-06,entry 16 rerun
+16b-s1,16B-16b-16-202305201700,return_C,39.673,39.673,-3.569e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201730,return_C,39.5889,39.5889,2.441e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305201800,return_C,39.7381,39.7381,-5.26e-06,entry 16 rerun
+16b-s1,16B-16b-16-202305201930,return_C,39.3453,39.3453,-2.802e-05,entry 16 rerun
+16b-s1,16B-16b-16-202305202000,return_C,39.8697,39.8697,4.125e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211130,return_C,38.3285,38.3285,-4.673e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211230,return_C,41.7176,41.7176,-7.44e-06,entry 16 rerun
+16b-s1,16B-16b-17-202305211330,return_C,43.715,43.715,6.24e-06,entry 16 rerun
+16b-s1,16B-16b-17-202305211430,return_C,44.4317,44.4317,3.225e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211500,return_C,44.806,44.806,-4.232e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211530,return_C,45.2467,45.2467,-4.584e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211630,return_C,46.1058,46.1058,2.682e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211700,return_C,47.9428,47.9428,-5.87e-06,entry 16 rerun
+16b-s1,16B-16b-17-202305211830,return_C,49.3264,49.3264,-3.634e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305211900,return_C,49.8834,49.8834,-3.88e-06,entry 16 rerun
+16b-s1,16B-16b-17-202305211930,return_C,50.6037,50.6037,-2.242e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305212000,return_C,50.6742,50.6742,-1.726e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305212100,return_C,50.6152,50.6152,-2.253e-05,entry 16 rerun
+16b-s1,16B-16b-17-202305212130,return_C,51.2407,51.2407,3.396e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230030,return_C,56.1413,56.1413,3.719e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230300,return_C,61.9557,61.9557,2.211e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230400,return_C,62.0225,62.0225,1.33e-06,entry 16 rerun
+16b-s1,16B-16b-18-202305230430,return_C,62.7537,62.7537,1.187e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230500,return_C,62.7118,62.7118,-3.819e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230530,return_C,61.2129,61.2129,-4.931e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230600,return_C,58.7664,58.7664,-9.93e-06,entry 16 rerun
+16b-s1,16B-16b-18-202305230630,return_C,56.4937,56.4937,2.64e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230700,return_C,56.8361,56.8361,3.231e-05,entry 16 rerun
+16b-s1,16B-16b-18-202305230800,return_C,56.4083,56.4083,-2.391e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250430,return_C,47.2777,47.2777,1.517e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250500,return_C,48.4277,48.4277,1.389e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250530,return_C,48.6987,48.6987,-2e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250700,return_C,47.4432,47.4432,2.077e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250730,return_C,48.9732,48.9732,4.03e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250830,return_C,48.2279,48.2279,-4.011e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250900,return_C,46.3862,46.3862,-3.226e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305250930,return_C,46.5974,46.5974,3.463e-05,entry 16 rerun
+16b-s1,16B-16b-19-202305251000,return_C,48.5388,48.5388,-6.8e-07,entry 16 rerun
+16b-s1,16B-16b-19-202305251030,return_C,48.9486,48.9486,-3.561e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270130,return_C,36.4921,36.4921,3.312e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270200,return_C,38.9195,38.9195,1.215e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270230,return_C,38.7011,38.7011,2.74e-06,entry 16 rerun
+16b-s1,16B-16b-20-202305270300,return_C,39.1343,39.1343,2.647e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270400,return_C,40.132,40.132,3.526e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270430,return_C,40.6214,40.6214,-2.561e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270600,return_C,39.3049,39.3049,2.105e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270700,return_C,38.6917,38.6917,-4.395e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270730,return_C,40.2716,40.2716,1.3e-07,entry 16 rerun
+16b-s1,16B-16b-20-202305270800,return_C,41.0512,41.0512,-4.008e-05,entry 16 rerun
+16b-s1,16B-16b-20-202305270830,return_C,40.1444,40.1444,-8.12e-06,entry 16 rerun
+16b-s1,16B-16b-27-202306040330,return_C,37.3813,37.3813,-2.676e-05,entry 16 rerun
+16b-s1,16B-16b-27-202306040500,return_C,42.5001,42.5001,-2.762e-05,entry 16 rerun
+16b-s1,16B-16b-27-202306040530,return_C,43.743,43.743,2.278e-05,entry 16 rerun
+16b-s1,16B-16b-27-202306040630,return_C,43.3103,43.3103,-4.832e-05,entry 16 rerun
+16b-s1,16B-16b-27-202306040730,return_C,41.8631,41.8631,-2.833e-05,entry 16 rerun
+16b-s1,16B-16b-38-202306170930,return_C,41.6926,41.6926,-4.9e-07,entry 16 rerun
+16b-s1,16B-16b-38-202306171000,return_C,43.477,43.477,-1.716e-05,entry 16 rerun
+16b-s1,16B-16b-38-202306171030,return_C,44.9123,44.9123,-2.547e-05,entry 16 rerun
+16b-s1,16B-16b-38-202306171230,return_C,41.2525,41.2525,4.035e-05,entry 16 rerun
+16b-s1,16B-16b-38-202306171300,return_C,43.7788,43.7788,1.677e-05,entry 16 rerun
+16b-s2,16B-16b-03-202304302200,return_C,59.1525,59.1525,4.143e-05,entry 16 rerun
+16b-s2,16B-16b-03-202304302330,return_C,56.5004,56.5004,-1.604e-05,entry 16 rerun
+16b-s2,16B-16b-03-202305010000,return_C,60.1652,60.1652,-4.198e-05,entry 16 rerun
+16b-s2,16B-16b-04-202305012200,return_C,49.5883,49.5883,3.539e-05,entry 16 rerun
+16b-s2,16B-16b-04-202305012230,return_C,51.688,51.688,1.341e-05,entry 16 rerun
+16b-s2,16B-16b-11-202305130730,return_C,34.7124,34.7124,3.413e-05,entry 16 rerun
+16b-s2,16B-16b-11-202305130800,return_C,41.0806,41.0806,-4.555e-05,entry 16 rerun
+16b-s2,16B-16b-11-202305130830,return_C,44.4888,44.4888,3.825e-05,entry 16 rerun
+16b-s2,16B-16b-11-202305130930,return_C,43.219,43.219,2.825e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305132300,return_C,46.7655,46.7655,-4.769e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305140000,return_C,47.9471,47.9471,-4.35e-06,entry 16 rerun
+16b-s2,16B-16b-12-202305140030,return_C,48.8654,48.8654,-3.841e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305140130,return_C,50.6319,50.6319,3.764e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305140200,return_C,51.1288,51.1288,-3.54e-06,entry 16 rerun
+16b-s2,16B-16b-12-202305141830,return_C,33.4584,33.4584,8e-08,entry 16 rerun
+16b-s2,16B-16b-12-202305141930,return_C,39.655,39.655,2.692e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305142000,return_C,41.1454,41.1454,-3.18e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305142330,return_C,42.2515,42.2515,9.57e-06,entry 16 rerun
+16b-s2,16B-16b-12-202305150000,return_C,42.536,42.536,4.045e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305150030,return_C,40.2171,40.2171,-3.575e-05,entry 16 rerun
+16b-s2,16B-16b-12-202305150100,return_C,42.8082,42.8082,2.555e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305151930,return_C,34.4534,34.4534,-5.3e-06,entry 16 rerun
+16b-s2,16B-16b-13-202305152000,return_C,35.4902,35.4902,1.703e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305152030,return_C,36.2336,36.2336,-4.002e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305152200,return_C,36.069,36.069,-2.68e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305152230,return_C,36.2486,36.2486,-2.956e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160000,return_C,33.6442,33.6442,8.37e-06,entry 16 rerun
+16b-s2,16B-16b-13-202305160100,return_C,34.6801,34.6801,-4.906e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160130,return_C,34.253,34.253,-1.8e-06,entry 16 rerun
+16b-s2,16B-16b-13-202305160200,return_C,34.3784,34.3784,-4.46e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160600,return_C,34.1152,34.1152,-4.974e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160630,return_C,33.8621,33.8621,2.523e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160700,return_C,34.062,34.062,3.973e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160730,return_C,34.2841,34.2841,-4.897e-05,entry 16 rerun
+16b-s2,16B-16b-13-202305160830,return_C,34.7776,34.7776,-3.177e-05,entry 16 rerun
+16b-s2,16B-16b-15-202305180100,return_C,33.5904,33.5904,2.49e-06,entry 16 rerun
+16b-s2,16B-16b-15-202305180330,return_C,34.91,34.91,-1.888e-05,entry 16 rerun
+16b-s2,16B-16b-15-202305182030,return_C,34.0356,34.0356,4.209e-05,entry 16 rerun
+16b-s2,16B-16b-15-202305182130,return_C,34.6139,34.6139,2.091e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305200730,return_C,32.7864,32.7864,4.39e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305200830,return_C,35.3467,35.3467,1.823e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305200900,return_C,36.2004,36.2004,4.377e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305200930,return_C,34.8906,34.8906,2.329e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305201130,return_C,37.65,37.65,6.52e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201400,return_C,37.5802,37.5802,-3.46e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201430,return_C,38.4551,38.4551,2.696e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305201500,return_C,38.5408,38.5408,-4.98e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305201530,return_C,38.5738,38.5738,5.13e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201630,return_C,37.0627,37.0627,1.78e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201700,return_C,37.6708,37.6708,-7.96e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201730,return_C,37.622,37.622,-2.12e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201800,return_C,37.7601,37.7601,-8.91e-06,entry 16 rerun
+16b-s2,16B-16b-16-202305201930,return_C,37.4159,37.4159,-3.66e-05,entry 16 rerun
+16b-s2,16B-16b-16-202305202000,return_C,37.825,37.825,1.28e-06,entry 16 rerun
+16b-s2,16B-16b-17-202305211130,return_C,36.0231,36.0231,-3.915e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211230,return_C,39.1953,39.1953,-2.269e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211330,return_C,40.9151,40.9151,-1.284e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211430,return_C,41.5609,41.5609,4.284e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211500,return_C,41.8885,41.8885,-2.572e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211530,return_C,42.312,42.312,3.8e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211630,return_C,43.2121,43.2121,-4.78e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211700,return_C,44.9092,44.9092,-1.73e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211830,return_C,46.2324,46.2324,1.405e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211900,return_C,46.8751,46.8751,-1.984e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305211930,return_C,47.465,47.465,-4.18e-06,entry 16 rerun
+16b-s2,16B-16b-17-202305212000,return_C,47.5029,47.5029,3.229e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305212100,return_C,47.4599,47.4599,3.142e-05,entry 16 rerun
+16b-s2,16B-16b-17-202305212130,return_C,47.9675,47.9675,8.34e-06,entry 16 rerun
+16b-s2,16B-16b-18-202305230030,return_C,55.4587,55.4587,3.608e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230300,return_C,61.2394,61.2394,3.873e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230400,return_C,61.2274,61.2274,1.775e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230430,return_C,62.0083,62.0083,4.686e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230500,return_C,61.923,61.923,1.795e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230530,return_C,60.4173,60.4173,7.37e-06,entry 16 rerun
+16b-s2,16B-16b-18-202305230600,return_C,57.9719,57.9719,-1.985e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230630,return_C,55.6985,55.6985,5.61e-06,entry 16 rerun
+16b-s2,16B-16b-18-202305230700,return_C,56.0378,56.0378,-1.064e-05,entry 16 rerun
+16b-s2,16B-16b-18-202305230800,return_C,55.5796,55.5796,3.119e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250430,return_C,47.2777,47.2777,1.517e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250500,return_C,48.4277,48.4277,1.389e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250530,return_C,48.6987,48.6987,-2e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250700,return_C,47.4432,47.4432,2.077e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250730,return_C,48.9732,48.9732,4.03e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250830,return_C,48.2279,48.2279,-4.011e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250900,return_C,46.3862,46.3862,-3.226e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305250930,return_C,46.5974,46.5974,3.463e-05,entry 16 rerun
+16b-s2,16B-16b-19-202305251000,return_C,48.5388,48.5388,-6.8e-07,entry 16 rerun
+16b-s2,16B-16b-19-202305251030,return_C,48.9486,48.9486,-3.561e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270130,return_C,36.4921,36.4921,3.312e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270200,return_C,38.9195,38.9195,1.215e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270230,return_C,38.7011,38.7011,2.74e-06,entry 16 rerun
+16b-s2,16B-16b-20-202305270300,return_C,39.1343,39.1343,2.647e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270400,return_C,40.132,40.132,3.526e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270430,return_C,40.6214,40.6214,-2.561e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270600,return_C,39.3049,39.3049,2.105e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270700,return_C,38.6917,38.6917,-4.395e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270730,return_C,40.2716,40.2716,1.3e-07,entry 16 rerun
+16b-s2,16B-16b-20-202305270800,return_C,41.0512,41.0512,-4.008e-05,entry 16 rerun
+16b-s2,16B-16b-20-202305270830,return_C,40.1444,40.1444,-8.12e-06,entry 16 rerun
+16b-s2,16B-16b-27-202306040330,return_C,37.3813,37.3813,-2.676e-05,entry 16 rerun
+16b-s2,16B-16b-27-202306040500,return_C,42.5001,42.5001,-2.762e-05,entry 16 rerun
+16b-s2,16B-16b-27-202306040530,return_C,43.743,43.743,2.278e-05,entry 16 rerun
+16b-s2,16B-16b-27-202306040630,return_C,43.3103,43.3103,-4.832e-05,entry 16 rerun
+16b-s2,16B-16b-27-202306040730,return_C,41.8631,41.8631,-2.833e-05,entry 16 rerun
+16b-s2,16B-16b-38-202306170930,return_C,41.6926,41.6926,-4.9e-07,entry 16 rerun
+16b-s2,16B-16b-38-202306171000,return_C,43.477,43.477,-1.716e-05,entry 16 rerun
+16b-s2,16B-16b-38-202306171030,return_C,44.9123,44.9123,-2.547e-05,entry 16 rerun
+16b-s2,16B-16b-38-202306171230,return_C,41.2525,41.2525,4.035e-05,entry 16 rerun
+16b-s2,16B-16b-38-202306171300,return_C,43.7788,43.7788,1.677e-05,entry 16 rerun
+58-32,58t-0001,return_C,35.9206,35.9206,-3.90524e-09,declared prediction
+58-32,58t-0002,return_C,36.7964,36.7964,1.20577e-09,declared prediction
+58-32,58t-0003,return_C,37.7084,37.7084,-4.31281e-09,declared prediction
+58-32,58t-0004,return_C,38.8313,38.8313,1.14566e-09,declared prediction
+58-32,58t-0005,return_C,39.7616,39.7616,3.58492e-09,declared prediction
+58-32,58t-0006,return_C,40.955,40.955,-2.34377e-09,declared prediction
+58-32,58t-0007,return_C,41.185,41.185,3.20624e-09,declared prediction
+58-32,58t-0008,return_C,42.9567,42.9567,9.48432e-11,declared prediction
+58-32,58t-0009,return_C,43.1084,43.1084,3.51809e-09,declared prediction
+58-32,58t-0010,return_C,43.9099,43.9099,-4.25702e-09,declared prediction
+58-32,58t-0011,return_C,44.3548,44.3548,-4.89959e-09,declared prediction
+58-32,58t-0012,return_C,44.6028,44.6028,-4.01862e-10,declared prediction
+58-32,58t-0013,return_C,43.8763,43.8763,4.29133e-09,declared prediction
+58-32,58t-0014,return_C,43.3486,43.3486,2.84897e-09,declared prediction
+58-32,58t-0015,return_C,43.2116,43.2116,-1.6142e-09,declared prediction
+58-32,58t-0016,return_C,44.0631,44.0631,-3.91625e-09,declared prediction
+58-32,58t-0017,return_C,44.9606,44.9606,3.60119e-09,declared prediction
+58-32,58t-0018,return_C,45.5461,45.5461,2.20684e-09,declared prediction
+58-32,58t-0019,return_C,45.9536,45.9536,2.52051e-09,declared prediction
+58-32,58t-0020,return_C,46.174,46.174,-1.34464e-09,declared prediction
+58-32,58t-0021,return_C,46.6334,46.6334,-2.64158e-10,declared prediction
+58-32,58t-0022,return_C,47.2428,47.2428,-3.38517e-09,declared prediction
+58-32,58t-0023,return_C,46.6252,46.6252,3.60536e-09,declared prediction
+58-32,58t-0024,return_C,46.8503,46.8503,5.29603e-10,declared prediction
+58-32,58t-0025,return_C,46.5836,46.5836,3.97584e-09,declared prediction
+58-32,58t-0026,return_C,46.7286,46.7286,-2.59827e-09,declared prediction
+58-32,58t-0027,return_C,46.4866,46.4866,9.01458e-10,declared prediction
+58-32,58t-0028,return_C,46.1334,46.1334,-1.05103e-10,declared prediction
+58-32,58t-0029,return_C,45.9914,45.9914,-5.67631e-10,declared prediction
+58-32,58t-0030,return_C,45.7567,45.7567,-1.21793e-09,declared prediction
+58-32,58t-0031,return_C,45.7089,45.7089,3.77082e-09,declared prediction
+58-32,58t-0032,return_C,46.1849,46.1849,-3.31336e-09,declared prediction
+58-32,58t-0033,return_C,46.5469,46.5469,-4.9653e-09,declared prediction
+58-32,58t-0034,return_C,46.8984,46.8984,-1.54986e-09,declared prediction
+58-32,58t-0035,return_C,47.02,47.02,3.67886e-09,declared prediction
+58-32,58t-0036,return_C,47.0381,47.0381,-2.26292e-09,declared prediction
+58-32,58t-0037,return_C,47.384,47.384,4.36258e-09,declared prediction
+58-32,58t-0038,return_C,47.8465,47.8465,-8.82281e-11,declared prediction
+58-32,58t-0039,return_C,48.3593,48.3593,1.35738e-09,declared prediction
+58-32,58t-0040,return_C,49.0238,49.0238,7.12305e-10,declared prediction
+58-32,58t-0041,return_C,49.9052,49.9052,-1.20754e-09,declared prediction
+58-32,58t-0042,return_C,48.9517,48.9517,9.69422e-10,declared prediction
+58-32,58t-0043,return_C,49.5326,49.5326,4.96286e-10,declared prediction
+58-32,58t-0044,return_C,49.63,49.63,-1.25253e-09,declared prediction
+58-32,58t-0045,return_C,50.2165,50.2165,1.89846e-09,declared prediction
+58-32,58t-0046,return_C,50.4313,50.4313,-4.43045e-09,declared prediction
+58-32,58t-0047,return_C,50.5667,50.5667,-4.5811e-09,declared prediction
+58-32,58t-0048,return_C,49.0586,49.0586,-4.35005e-09,declared prediction
+58-32,58t-0049,return_C,49.3435,49.3435,-2.99156e-09,declared prediction
+58-32,58t-0050,return_C,49.866,49.866,-1.16775e-09,declared prediction
+58-32,58t-0051,return_C,50.1138,50.1138,-5.88237e-10,declared prediction
+58-32,58t-0052,return_C,50.3116,50.3116,-3.5845e-09,declared prediction
+58-32,58t-0053,return_C,50.594,50.594,-7.8586e-10,declared prediction
+58-32,58t-0054,return_C,50.2785,50.2785,-9.4365e-10,declared prediction
+58-32,58t-0055,return_C,50.4381,50.4381,1.52007e-09,declared prediction
+58-32,58t-0056,return_C,50.5197,50.5197,1.10291e-09,declared prediction
+58-32,58t-0057,return_C,50.3927,50.3927,4.92408e-09,declared prediction
+58-32,58t-0058,return_C,50.1934,50.1934,1.91039e-09,declared prediction
+58-32,58t-0059,return_C,50.3074,50.3074,-2.5472e-09,declared prediction
+58-32,58t-0060,return_C,50.1941,50.1941,3.08132e-09,declared prediction
+58-32,58t-0061,return_C,50.4317,50.4317,-3.80122e-09,declared prediction
+58-32,58t-0062,return_C,50.2341,50.2341,2.47439e-09,declared prediction
+58-32,58t-0063,return_C,50.3415,50.3415,-1.42478e-10,declared prediction
+58-32,58t-0064,return_C,50.4121,50.4121,1.895e-09,declared prediction
+58-32,58t-0065,return_C,50.5728,50.5728,1.7282e-09,declared prediction
+58-32,58t-0066,return_C,50.7488,50.7488,3.88365e-09,declared prediction
+58-32,58t-0067,return_C,50.8907,50.8907,2.26752e-09,declared prediction
+58-32,58t-0068,return_C,51.1459,51.1459,8.69072e-10,declared prediction
+58-32,58t-0069,return_C,51.4582,51.4582,8.2138e-10,declared prediction
+58-32,58t-0070,return_C,52.2708,52.2708,1.08404e-09,declared prediction
+58-32,58t-0071,return_C,52.7114,52.7114,-4.97316e-10,declared prediction
+58-32,58t-0072,return_C,53.0772,53.0772,-2.35281e-09,declared prediction
+58-32,58t-0073,return_C,52.844,52.844,-1.34706e-09,declared prediction
+58-32,58t-0074,return_C,53.0089,53.0089,-2.77691e-09,declared prediction
+58-32,58t-0075,return_C,53.0787,53.0787,1.52182e-09,declared prediction
+58-32,58t-0076,return_C,53.0421,53.0421,-9.30662e-10,declared prediction
+58-32,58t-0077,return_C,53.3408,53.3408,3.44433e-09,declared prediction
+58-32,58t-0078,return_C,53.2694,53.2694,3.48513e-09,declared prediction
+58-32,58t-0079,return_C,52.9604,52.9604,-1.19382e-09,declared prediction
+58-32,58t-0080,return_C,53.2443,53.2443,4.96712e-09,declared prediction
+58-32,58t-0081,return_C,53.4514,53.4514,4.21124e-09,declared prediction
+58-32,58t-0082,return_C,53.7158,53.7158,-4.61343e-09,declared prediction
+58-32,58t-0083,return_C,53.9182,53.9182,2.59662e-09,declared prediction
+58-32,58t-0084,return_C,54.2327,54.2327,-1.286e-09,declared prediction
+58-32,58t-0085,return_C,54.5406,54.5406,-1.63939e-09,declared prediction
+58-32,58t-0086,return_C,54.7064,54.7064,1.94277e-10,declared prediction
+58-32,58t-0087,return_C,54.7987,54.7987,2.86661e-09,declared prediction
+58-32,58t-0088,return_C,54.8172,54.8172,3.16095e-09,declared prediction
+58-32,58t-0089,return_C,54.8622,54.8622,-1.90705e-09,declared prediction
+58-32,58t-0090,return_C,55.034,55.034,-1.53388e-09,declared prediction
+58-32,58t-0091,return_C,55.4457,55.4457,4.98838e-09,declared prediction
+58-32,58t-0092,return_C,55.8537,55.8537,2.48584e-09,declared prediction
+58-32,58t-0093,return_C,55.6409,55.6409,1.01833e-09,declared prediction
+58-32,58t-0094,return_C,55.1054,55.1054,2.04575e-09,declared prediction
+58-32,58t-0095,return_C,54.6545,54.6545,-3.72449e-09,declared prediction
+58-32,58t-0096,return_C,55.0073,55.0073,-4.72841e-09,declared prediction
+58-32,58t-0097,return_C,55.0443,55.0443,7.36947e-10,declared prediction
+58-32,58t-0098,return_C,55.4421,55.4421,-4.7314e-09,declared prediction
+58-32,58t-0099,return_C,55.6123,55.6123,-4.10997e-09,declared prediction
+58-32,58t-0100,return_C,55.6636,55.6636,-2.05803e-09,declared prediction
+58-32,58t-0101,return_C,55.3532,55.3532,2.50734e-09,declared prediction
+58-32,58t-0102,return_C,55.308,55.308,1.66766e-09,declared prediction
+58-32,58t-0103,return_C,55.094,55.094,2.04891e-09,declared prediction
+58-32,58t-0104,return_C,55.1237,55.1237,1.21339e-10,declared prediction
+58-32,58t-0105,return_C,55.1445,55.1445,1.0737e-09,declared prediction
+58-32,58t-0106,return_C,54.7698,54.7698,-2.99766e-09,declared prediction
+58-32,58t-0107,return_C,54.8614,54.8614,6.32689e-10,declared prediction
+58-32,58t-0108,return_C,55.0718,55.0718,-8.91639e-10,declared prediction
+58-32,58t-0109,return_C,55.4976,55.4976,-3.90517e-09,declared prediction
+58-32,58t-0110,return_C,55.872,55.872,-3.0392e-09,declared prediction
+58-32,58t-0111,return_C,56.2342,56.2342,-1.65765e-09,declared prediction
+58-32,58t-0112,return_C,48.5572,48.5572,6.95806e-10,declared prediction
+58-32,58t-0113,return_C,49.3788,49.3788,-2.5579e-09,declared prediction
+58-32,58t-0114,return_C,50.1458,50.1458,1.61163e-09,declared prediction
+58-32,58t-0115,return_C,50.2581,50.2581,-4.86302e-09,declared prediction
+58-32,58t-0116,return_C,50.5895,50.5895,-3.9563e-11,declared prediction
+58-32,58t-0117,return_C,51.0534,51.0534,-1.35731e-09,declared prediction
+58-32,58t-0118,return_C,51.2557,51.2557,1.76291e-09,declared prediction
+58-32,58t-0119,return_C,51.8557,51.8557,1.65431e-09,declared prediction
+58-32,58t-0120,return_C,52.0464,52.0464,1.77071e-09,declared prediction
+58-32,58t-0121,return_C,52.294,52.294,4.95455e-09,declared prediction
+58-32,58t-0122,return_C,52.7209,52.7209,2.89707e-09,declared prediction
+58-32,58t-0123,return_C,52.987,52.987,-2.14055e-09,declared prediction
+58-32,58t-0124,return_C,53.3024,53.3024,-3.63995e-09,declared prediction
+58-32,58t-0125,return_C,52.896,52.896,-4.71222e-09,declared prediction
+58-32,58t-0126,return_C,53.4581,53.4581,4.23234e-09,declared prediction
+58-32,58t-0127,return_C,53.7039,53.7039,1.22585e-09,declared prediction
+58-32,58t-0128,return_C,54.3203,54.3203,2.31491e-09,declared prediction
+58-32,58t-0129,return_C,54.888,54.888,1.49995e-09,declared prediction
+58-32,58t-0130,return_C,55.5903,55.5903,1.97563e-09,declared prediction
+58-32,58t-0131,return_C,55.4747,55.4747,-1.61555e-09,declared prediction
+58-32,58t-0132,return_C,56.1035,56.1035,-1.07578e-09,declared prediction
+58-32,58t-0133,return_C,55.9305,55.9305,-4.84242e-09,declared prediction
+58-32,58t-0134,return_C,56.3598,56.3598,2.50421e-09,declared prediction
+58-32,58t-0135,return_C,56.4259,56.4259,-1.47821e-10,declared prediction
+58-32,58t-0136,return_C,59.2197,59.2197,-2.49214e-09,declared prediction
+58-32,58t-0137,return_C,57.1779,57.1779,4.79316e-09,declared prediction
+58-32,58t-0138,return_C,57.595,57.595,-4.85865e-09,declared prediction
+58-32,58t-0139,return_C,57.8831,57.8831,-2.44664e-09,declared prediction
+58-32,58t-0140,return_C,58.1204,58.1204,1.51255e-09,declared prediction
+58-32,58t-0141,return_C,58.2617,58.2617,4.39503e-09,declared prediction
+58-32,58t-0142,return_C,58.5491,58.5491,-4.2038e-09,declared prediction
+58-32,58t-0143,return_C,58.7506,58.7506,1.6826e-09,declared prediction
+58-32,58t-0144,return_C,58.7799,58.7799,3.63797e-09,declared prediction
+58-32,58t-0145,return_C,58.9852,58.9852,1.99626e-09,declared prediction
+58-32,58t-0146,return_C,58.4843,58.4843,-3.40116e-09,declared prediction
+58-32,58t-0147,return_C,58.424,58.424,-2.56852e-09,declared prediction
+58-32,58t-0148,return_C,58.4021,58.4021,1.55457e-09,declared prediction
+58-32,58t-0149,return_C,58.5377,58.5377,-1.51921e-09,declared prediction
+58-32,58t-0150,return_C,58.5221,58.5221,-3.8598e-09,declared prediction
+58-32,58t-0151,return_C,56.1416,56.1416,3.67491e-09,declared prediction
+58-32,58t-0152,return_C,57.2591,57.2591,-1.78802e-09,declared prediction
+58-32,58t-0153,return_C,57.767,57.767,2.49941e-09,declared prediction
+58-32,58t-0154,return_C,58.0412,58.0412,1.5716e-09,declared prediction
+58-32,58t-0155,return_C,58.4891,58.4891,-9.65223e-10,declared prediction
+58-32,58t-0156,return_C,59.1002,59.1002,4.51202e-09,declared prediction
+58-32,58t-0157,return_C,59.6774,59.6774,6.82185e-10,declared prediction
+58-32,58t-0158,return_C,59.89,59.89,2.02499e-09,declared prediction
+58-32,58t-0159,return_C,60.7953,60.7953,1.89796e-09,declared prediction
+58-32,58t-0160,return_C,60.7706,60.7706,2.28616e-09,declared prediction
+58-32,58t-0161,return_C,61.0449,61.0449,-1.12269e-09,declared prediction
+58-32,58t-0162,return_C,61.5491,61.5491,4.2242e-09,declared prediction
+58-32,58t-0163,return_C,61.431,61.431,1.16167e-10,declared prediction
+58-32,58t-0164,return_C,61.4419,61.4419,-6.74994e-10,declared prediction
+58-32,58t-0165,return_C,61.0063,61.0063,3.14218e-09,declared prediction
+58-32,58t-0166,return_C,61.0591,61.0591,-4.63272e-09,declared prediction
+58-32,58t-0167,return_C,61.4369,61.4369,2.63568e-09,declared prediction
+58-32,58t-0168,return_C,61.6621,61.6621,-1.82757e-09,declared prediction
+58-32,58t-0169,return_C,62.1863,62.1863,-2.97498e-09,declared prediction
+58-32,58t-0170,return_C,62.3678,62.3678,-1.61562e-09,declared prediction
+58-32,58t-0171,return_C,62.832,62.832,4.04754e-10,declared prediction
+58-32,58t-0172,return_C,63.0312,63.0312,-3.88101e-09,declared prediction
+58-32,58t-0173,return_C,61.2813,61.2813,1.2819e-09,declared prediction
+58-32,58t-0174,return_C,61.8187,61.8187,9.57598e-10,declared prediction
+58-32,58t-0183,return_C,52.4393,52.4393,-1.17545e-09,declared prediction
+58-32,58t-0184,return_C,53.3924,53.3924,3.78525e-09,declared prediction
+58-32,58t-0185,return_C,54.5439,54.5439,-2.61785e-09,declared prediction
+58-32,58t-0186,return_C,55.4567,55.4567,-2.54945e-09,declared prediction
+58-32,58t-0187,return_C,55.6923,55.6923,1.90781e-11,declared prediction
+58-32,58t-0188,return_C,56.0829,56.0829,-1.19556e-09,declared prediction
+58-32,58t-0189,return_C,56.4983,56.4983,-2.65333e-09,declared prediction
+58-32,58t-0190,return_C,56.4045,56.4045,1.12287e-10,declared prediction
+58-32,58t-0191,return_C,57.1061,57.1061,-1.80624e-09,declared prediction
+58-32,58t-0192,return_C,57.419,57.419,-3.90622e-09,declared prediction
+58-32,58t-0193,return_C,57.373,57.373,3.6019e-09,declared prediction
+58-32,58t-0194,return_C,57.9616,57.9616,2.00071e-09,declared prediction
+58-32,58t-0195,return_C,58.6092,58.6092,-3.55814e-09,declared prediction
+58-32,58t-0196,return_C,59.221,59.221,2.77169e-10,declared prediction
+58-32,58t-0197,return_C,59.7601,59.7601,-6.20616e-10,declared prediction
+58-32,58t-0198,return_C,59.4579,59.4579,2.61798e-09,declared prediction
+58-32,58t-0199,return_C,60.0166,60.0166,-1.94137e-09,declared prediction
+58-32,58t-0200,return_C,60.4778,60.4778,-2.89533e-09,declared prediction
+58-32,58t-0201,return_C,60.0838,60.0838,-3.6384e-09,declared prediction
+58-32,58t-0202,return_C,58.6514,58.6514,-3.02653e-09,declared prediction
+58-32,58t-0203,return_C,58.9026,58.9026,-1.01586e-10,declared prediction
+58-32,58t-0204,return_C,58.5085,58.5085,3.65878e-09,declared prediction
+58-32,58t-0205,return_C,58.5899,58.5899,4.97506e-09,declared prediction
+58-32,58t-0206,return_C,58.6851,58.6851,1.74501e-09,declared prediction
+58-32,58t-0207,return_C,58.7638,58.7638,-2.16613e-09,declared prediction
+58-32,58t-0208,return_C,58.6643,58.6643,4.71634e-09,declared prediction
+58-32,58t-0209,return_C,59.225,59.225,2.59993e-09,declared prediction
+58-32,58t-0210,return_C,59.1417,59.1417,3.24773e-09,declared prediction
+58-32,58t-0211,return_C,59.3782,59.3782,3.68672e-10,declared prediction
+58-32,58t-0212,return_C,59.8872,59.8872,-4.80533e-10,declared prediction
+58-32,58t-0213,return_C,59.9158,59.9158,-3.38545e-09,declared prediction
+58-32,58t-0214,return_C,60.2624,60.2624,-1.13877e-09,declared prediction
+58-32,58t-0215,return_C,60.6178,60.6178,2.24972e-10,declared prediction
+58-32,58t-0216,return_C,60.9514,60.9514,1.94601e-09,declared prediction
+58-32,58t-0217,return_C,59.9999,59.9999,1.73231e-09,declared prediction
+58-32,58t-0218,return_C,59.0042,59.0042,-3.55035e-09,declared prediction
+58-32,58t-0219,return_C,59.4577,59.4577,2.65888e-09,declared prediction
+58-32,58t-0220,return_C,59.9611,59.9611,3.03372e-09,declared prediction
+58-32,58t-0221,return_C,60.5712,60.5712,-4.42612e-09,declared prediction
+58-32,58t-0222,return_C,61.0617,61.0617,-1.4148e-09,declared prediction
+58-32,58t-0223,return_C,61.384,61.384,4.52571e-09,declared prediction
+58-32,58t-0224,return_C,61.3627,61.3627,3.12551e-09,declared prediction
+58-32,58t-0225,return_C,61.0169,61.0169,3.92401e-09,declared prediction
+58-32,58t-0226,return_C,60.4798,60.4798,3.81348e-09,declared prediction
+58-32,58t-0227,return_C,60.8605,60.8605,3.46415e-09,declared prediction
+58-32,58t-0228,return_C,60.898,60.898,-2.2538e-09,declared prediction
+58-32,58t-0229,return_C,60.874,60.874,-2.94959e-09,declared prediction
+58-32,58t-0230,return_C,60.4723,60.4723,-4.01604e-09,declared prediction
+58-32,58t-0231,return_C,59.9939,59.9939,3.54521e-09,declared prediction
+58-32,58t-0232,return_C,60.3462,60.3462,-4.92726e-10,declared prediction
+58-32,58t-0233,return_C,60.5631,60.5631,-2.89093e-09,declared prediction
+58-32,58t-0234,return_C,60.3861,60.3861,2.37534e-11,declared prediction
+58-32,58t-0235,return_C,60.4298,60.4298,2.9033e-09,declared prediction
+58-32,58t-0236,return_C,60.6164,60.6164,-1.52037e-09,declared prediction
+58-32,58t-0237,return_C,60.9864,60.9864,-3.98209e-09,declared prediction
+58-32,58t-0238,return_C,61.234,61.234,-3.87413e-09,declared prediction
+58-32,58t-0239,return_C,61.0979,61.0979,3.31384e-09,declared prediction
+58-32,58t-0240,return_C,60.3609,60.3609,-1.60851e-09,declared prediction
+58-32,58t-0241,return_C,59.3545,59.3545,-3.06744e-09,declared prediction
+58-32,58t-0242,return_C,59.9415,59.9415,-8.26553e-10,declared prediction
+58-32,58t-0243,return_C,60.3493,60.3493,-1.2375e-09,declared prediction
+58-32,58t-0244,return_C,60.9152,60.9152,4.62926e-09,declared prediction
+58-32,58t-0245,return_C,61.1981,61.1981,2.04508e-10,declared prediction
+58-32,58t-0246,return_C,61.3283,61.3283,-4.9965e-09,declared prediction
+58-32,58t-0247,return_C,60.8034,60.8034,2.42441e-09,declared prediction
+58-32,58t-0248,return_C,61.1217,61.1217,-4.55997e-09,declared prediction
+58-32,58t-0249,return_C,61.675,61.675,2.07068e-09,declared prediction
+58-32,58t-0250,return_C,62.1744,62.1744,-6.5566e-10,declared prediction
+58-32,58t-0251,return_C,62.2457,62.2457,-4.50036e-10,declared prediction
+58-32,58t-0252,return_C,61.664,61.664,3.63542e-09,declared prediction
+58-32,58t-0253,return_C,62.1796,62.1796,-1.58618e-09,declared prediction
+58-32,58t-0254,return_C,62.5545,62.5545,-1.29999e-09,declared prediction
+58-32,58t-0255,return_C,62.8888,62.8888,3.6173e-09,declared prediction
+58-32,58t-0256,return_C,62.7901,62.7901,3.41336e-09,declared prediction
+58-32,58t-0257,return_C,62.0332,62.0332,-4.75542e-09,declared prediction
+58-32,58t-0258,return_C,62.5147,62.5147,9.76002e-10,declared prediction
+58-32,58t-0259,return_C,62.558,62.558,-2.61067e-09,declared prediction
+58-32,58t-0260,return_C,62.5875,62.5875,-3.07152e-09,declared prediction
+58-32,58t-0261,return_C,62.4499,62.4499,4.60606e-09,declared prediction
+58-32,58t-0262,return_C,62.5166,62.5166,4.78816e-09,declared prediction
+58-32,58t-0263,return_C,62.8321,62.8321,-1.0534e-09,declared prediction
+58-32,58t-0264,return_C,63.2662,63.2662,-2.82142e-09,declared prediction
+58-32,58t-0265,return_C,63.8018,63.8018,2.6202e-10,declared prediction
+58-32,58t-0266,return_C,63.8381,63.8381,-3.03191e-09,declared prediction
+58-32,58t-0267,return_C,64.1849,64.1849,-4.06618e-09,declared prediction
+58-32,58t-0268,return_C,64.3303,64.3303,-4.22203e-09,declared prediction
+58-32,58t-0269,return_C,64.3978,64.3978,-4.54639e-09,declared prediction
+58-32,58t-0270,return_C,64.0871,64.0871,-9.76854e-11,declared prediction
+58-32,58t-0271,return_C,64.4884,64.4884,3.09521e-09,declared prediction
+58-32,58t-0272,return_C,64.4958,64.4958,-4.73771e-09,declared prediction
+58-32,58t-0273,return_C,64.2443,64.2443,-3.94493e-10,declared prediction
+58-32,58t-0274,return_C,62.4723,62.4723,-3.31347e-09,declared prediction
+58-32,58t-0275,return_C,62.3112,62.3112,-2.36346e-09,declared prediction
+58-32,58t-0276,return_C,62.999,62.999,4.99928e-09,declared prediction
+58-32,58t-0277,return_C,63.3535,63.3535,2.65531e-09,declared prediction
+58-32,58t-0278,return_C,63.8431,63.8431,-4.77678e-09,declared prediction
+58-32,58t-0279,return_C,63.9022,63.9022,2.78538e-09,declared prediction
+58-32,58t-0280,return_C,64.1895,64.1895,2.59013e-09,declared prediction
+58-32,58t-0281,return_C,63.8225,63.8225,3.49246e-10,declared prediction
+58-32,58t-0282,return_C,64.9038,64.9038,-1.74387e-09,declared prediction
+58-32,58t-0283,return_C,64.8949,64.8949,1.99182e-09,declared prediction
+58-32,58t-0284,return_C,65.3023,65.3023,-4.83553e-09,declared prediction
+58-32,58t-0285,return_C,60.6735,60.6735,4.44231e-09,declared prediction
+58-32,58t-0286,return_C,61.5846,61.5846,-3.19839e-09,declared prediction
+58-32,58t-0287,return_C,60.8218,60.8218,-2.92689e-09,declared prediction
+58-32,58t-0288,return_C,61.0322,61.0322,3.66295e-09,declared prediction
+58-32,58t-0289,return_C,62.3123,62.3123,2.32439e-09,declared prediction
+58-32,58t-0290,return_C,63.4224,63.4224,-3.27183e-09,declared prediction
+58-32,58t-0291,return_C,64.4734,64.4734,1.84652e-09,declared prediction
+58-32,58t-0292,return_C,64.8909,64.8909,3.91083e-09,declared prediction
+58-32,58t-0293,return_C,65.5737,65.5737,4.97118e-09,declared prediction
+58-32,58t-0294,return_C,65.9835,65.9835,-3.66271e-10,declared prediction
+58-32,58t-0295,return_C,65.9787,65.9787,2.62065e-09,declared prediction
+58-32,58t-0296,return_C,63.4857,63.4857,-6.33307e-10,declared prediction
+58-32,58t-0297,return_C,57.6997,57.6997,4.63591e-09,declared prediction
+58-32,58t-0298,return_C,54.8267,54.8267,4.48733e-09,declared prediction
+58-32,58t-0299,return_C,52.3083,52.3083,-9.94937e-10,declared prediction
+58-32,58t-0300,return_C,50.7658,50.7658,2.60585e-09,declared prediction
+58-32,58t-0301,return_C,49.8371,49.8371,2.14682e-09,declared prediction
+58-32,58t-0302,return_C,48.9494,48.9494,1.13114e-09,declared prediction
+58-32,58t-0303,return_C,47.9761,47.9761,-1.63485e-09,declared prediction
+58-32,58t-0304,return_C,47.2767,47.2767,1.87313e-09,declared prediction
+58-32,58t-0305,return_C,47.0756,47.0756,3.10872e-09,declared prediction
+58-32,58t-0306,return_C,45.5959,45.5959,-4.30104e-09,declared prediction
+58-32,58t-0307,return_C,45.6601,45.6601,4.52208e-09,declared prediction
+58-32,58t-0308,return_C,45.7069,45.7069,3.50579e-09,declared prediction
+58-32,58t-0309,return_C,44.8375,44.8375,-2.47827e-09,declared prediction
+58-32,58t-0310,return_C,44.7291,44.7291,-2.55625e-10,declared prediction
+58-32,58t-0311,return_C,44.7265,44.7265,-1.8716e-09,declared prediction
+58-32,58t-0312,return_C,44.57,44.57,-1.43649e-09,declared prediction
+58-32,58t-0313,return_C,43.8471,43.8471,1.97541e-09,declared prediction
+58-32,58t-0314,return_C,44.0188,44.0188,3.61833e-09,declared prediction
+58-32,58t-0315,return_C,43.8299,43.8299,-1.26562e-09,declared prediction
+58-32,58t-0316,return_C,43.7598,43.7598,-3.76262e-09,declared prediction
+58-32,58t-0317,return_C,43.514,43.514,-4.83426e-09,declared prediction
+58-32,58t-0318,return_C,42.9549,42.9549,4.91355e-09,declared prediction
+58-32,58t-0319,return_C,42.6239,42.6239,3.11835e-09,declared prediction
+58-32,58t-0320,return_C,42.6072,42.6072,1.51226e-09,declared prediction
+58-32,58t-0321,return_C,43.2073,43.2073,-2.84579e-10,declared prediction
+58-32,58t-0322,return_C,43.4554,43.4554,-3.41828e-10,declared prediction
+58-32,58t-0323,return_C,42.6699,42.6699,5.61279e-10,declared prediction
+58-32,58t-0324,return_C,43.5546,43.5546,-1.52468e-09,declared prediction
+58-32,58t-0325,return_C,43.4169,43.4169,2.11335e-09,declared prediction
+58-32,58t-0326,return_C,43.5607,43.5607,4.94794e-10,declared prediction
+58-32,58t-0327,return_C,41.2618,41.2618,4.63977e-09,declared prediction
+58-32,58t-0328,return_C,44.1623,44.1623,1.17667e-09,declared prediction
+58-32,58t-0329,return_C,44.4802,44.4802,3.5505e-09,declared prediction
+58-32,58t-0330,return_C,43.5496,43.5496,-3.57709e-10,declared prediction
+58-32,58t-0331,return_C,44.0017,44.0017,-4.4555e-09,declared prediction
+58-32,58t-0332,return_C,43.9831,43.9831,1.39764e-10,declared prediction
+58-32,58t-0333,return_C,43.9232,43.9232,-2.48254e-09,declared prediction
+58-32,58t-0334,return_C,43.9565,43.9565,1.44221e-09,declared prediction
+58-32,58t-0335,return_C,43.9242,43.9242,6.48797e-11,declared prediction
+58-32,58t-0336,return_C,44.4311,44.4311,-6.13177e-10,declared prediction
+58-32,58t-0337,return_C,44.7084,44.7084,-2.18873e-09,declared prediction
+58-32,58t-0338,return_C,44.652,44.652,4.98176e-09,declared prediction
+58-32,58t-0339,return_C,44.4473,44.4473,1.6648e-11,declared prediction
+58-32,58t-0340,return_C,44.2565,44.2565,-1.83555e-09,declared prediction
+58-32,58t-0341,return_C,44.0507,44.0507,-1.11323e-09,declared prediction
+58-32,58t-0342,return_C,43.189,43.189,1.07899e-09,declared prediction
+58-32,58t-0343,return_C,43.4222,43.4222,8.41894e-10,declared prediction
+58-32,58t-0344,return_C,43.7481,43.7481,3.50673e-09,declared prediction
+58-32,58t-0345,return_C,43.7944,43.7944,4.77819e-09,declared prediction
+58-32,58t-0346,return_C,43.3987,43.3987,-1.81977e-09,declared prediction
+58-32,58t-0347,return_C,43.7168,43.7168,2.93433e-10,declared prediction
+58-32,58t-0348,return_C,43.6282,43.6282,2.54349e-09,declared prediction
+58-32,58t-0349,return_C,43.5857,43.5857,-2.83514e-10,declared prediction
+58-32,58t-0350,return_C,42.7178,42.7178,2.62795e-09,declared prediction
+58-32,58t-0351,return_C,43.3383,43.3383,-1.44503e-09,declared prediction
+58-32,58t-0352,return_C,43.8055,43.8055,-4.95433e-10,declared prediction
+58-32,58t-0353,return_C,43.9675,43.9675,1.13866e-09,declared prediction
+58-32,58t-0354,return_C,44.1076,44.1076,-4.00739e-10,declared prediction
+58-32,58t-0355,return_C,44.2341,44.2341,-3.85796e-09,declared prediction
+58-32,58t-0356,return_C,43.8897,43.8897,2.32549e-09,declared prediction
+58-32,58t-0357,return_C,44.6146,44.6146,-3.10428e-09,declared prediction
+58-32,58t-0358,return_C,44.7693,44.7693,-3.43788e-09,declared prediction
+58-32,58t-0359,return_C,45.1111,45.1111,1.57492e-09,declared prediction
+58-32,58t-0360,return_C,45.0406,45.0406,-1.61803e-09,declared prediction
+58-32,58t-0361,return_C,44.991,44.991,2.9821e-09,declared prediction
+58-32,58t-0362,return_C,45.5014,45.5014,-2.93411e-09,declared prediction
+58-32,58t-0363,return_C,45.7279,45.7279,9.67653e-10,declared prediction
+58-32,58t-0364,return_C,45.7417,45.7417,9.24352e-10,declared prediction
+58-32,58t-0365,return_C,45.9017,45.9017,-2.58108e-09,declared prediction
+58-32,58t-0366,return_C,45.9764,45.9764,-2.95768e-09,declared prediction
+58-32,58t-0367,return_C,45.2863,45.2863,4.35664e-09,declared prediction
+58-32,58t-0368,return_C,45.7969,45.7969,1.68643e-09,declared prediction
+58-32,58t-0369,return_C,45.8292,45.8292,-2.6256e-09,declared prediction
+58-32,58t-0370,return_C,45.7775,45.7775,2.99745e-09,declared prediction
+58-32,58t-0371,return_C,45.5544,45.5544,4.32495e-09,declared prediction
+58-32,58t-0372,return_C,45.2839,45.2839,2.06148e-09,declared prediction
+58-32,58t-0373,return_C,45.1724,45.1724,3.4656e-09,declared prediction
+58-32,58t-0374,return_C,45.0056,45.0056,3.17224e-09,declared prediction
+58-32,58t-0375,return_C,44.2074,44.2074,4.45202e-09,declared prediction
+58-32,58t-0376,return_C,44.6067,44.6067,-4.06936e-09,declared prediction
+58-32,58t-0377,return_C,44.8585,44.8585,-4.28607e-09,declared prediction
+58-32,58t-0378,return_C,44.8957,44.8957,-4.89572e-09,declared prediction
+58-32,58t-0379,return_C,44.9045,44.9045,3.55926e-09,declared prediction
+58-32,58t-0380,return_C,44.9428,44.9428,3.32914e-09,declared prediction
+58-32,58t-0381,return_C,45.0016,45.0016,-5.33333e-11,declared prediction
+58-32,58t-0382,return_C,44.5825,44.5825,2.81734e-09,declared prediction
+58-32,58t-0383,return_C,44.6735,44.6735,2.27466e-09,declared prediction
+58-32,58t-0384,return_C,44.6844,44.6844,-2.14845e-09,declared prediction
+58-32,58t-0385,return_C,44.0815,44.0815,1.02462e-09,declared prediction
+58-32,58t-0386,return_C,44.2408,44.2408,-4.24753e-09,declared prediction
+58-32,58t-0387,return_C,44.1275,44.1275,4.21316e-10,declared prediction
+58-32,58t-0388,return_C,45.7332,45.7332,-8.16698e-11,declared prediction
+58-32,58t-0389,return_C,46.3376,46.3376,2.41484e-09,declared prediction
+58-32,58t-0390,return_C,46.5143,46.5143,-2.11249e-09,declared prediction
+58-32,58t-0391,return_C,46.5954,46.5954,-1.28679e-11,declared prediction
+58-32,58t-0392,return_C,46.0634,46.0634,9.09388e-10,declared prediction
+58-32,58t-0393,return_C,46.2605,46.2605,-2.15627e-09,declared prediction
+58-32,58t-0394,return_C,46.3719,46.3719,1.83829e-09,declared prediction
+58-32,58t-0395,return_C,46.5483,46.5483,-3.9671e-09,declared prediction
+58-32,58t-0396,return_C,46.424,46.424,2.35431e-09,declared prediction
+58-32,58t-0397,return_C,45.8133,45.8133,2.31487e-09,declared prediction
+58-32,58t-0398,return_C,45.7098,45.7098,-3.48466e-09,declared prediction
+58-32,58t-0399,return_C,45.9392,45.9392,3.13867e-09,declared prediction
+58-32,58t-0400,return_C,44.6892,44.6892,1.59573e-09,declared prediction
+58-32,58t-0401,return_C,45.5759,45.5759,-1.70935e-09,declared prediction
+58-32,58t-0402,return_C,45.6899,45.6899,2.49769e-09,declared prediction
+58-32,58t-0403,return_C,45.6622,45.6622,-3.12885e-09,declared prediction
+58-32,58t-0404,return_C,45.1212,45.1212,1.05257e-09,declared prediction
+58-32,58t-0405,return_C,45.2881,45.2881,-4.1813e-09,declared prediction
+58-32,58t-0406,return_C,45.5227,45.5227,-2.5364e-09,declared prediction
+58-32,58t-0407,return_C,44.8113,44.8113,-3.63009e-09,declared prediction
+58-32,58t-0408,return_C,45.7481,45.7481,2.84986e-09,declared prediction
+58-32,58t-0409,return_C,46.2282,46.2282,-1.56529e-09,declared prediction
+58-32,58t-0410,return_C,46.7,46.7,6.69864e-10,declared prediction
+58-32,58t-0411,return_C,43.6159,43.6159,-3.7113e-09,declared prediction
+58-32,58t-0412,return_C,44.3754,44.3754,3.32351e-09,declared prediction
+58-32,58t-0413,return_C,43.6309,43.6309,4.00635e-09,declared prediction
+58-32,58t-0414,return_C,44.3834,44.3834,5.0504e-09,declared prediction
+58-32,58t-0415,return_C,44.1847,44.1847,-4.24816e-09,declared prediction
+58-32,58t-0416,return_C,44.0999,44.0999,-4.55827e-09,declared prediction
+58-32,58t-0417,return_C,43.6903,43.6903,3.20713e-09,declared prediction
+58-32,58t-0418,return_C,43.6035,43.6035,-4.62092e-09,declared prediction
+58-32,58t-0419,return_C,43.5129,43.5129,3.71294e-09,declared prediction
+58-32,58t-0420,return_C,43.3523,43.3523,3.89178e-09,declared prediction
+58-32,58t-0421,return_C,43.6712,43.6712,3.57525e-09,declared prediction
+58-32,58t-0422,return_C,43.9043,43.9043,3.45526e-09,declared prediction
+58-32,58t-0423,return_C,43.6909,43.6909,-1.68248e-09,declared prediction
+58-32,58t-0424,return_C,43.8852,43.8852,-5.99911e-10,declared prediction
+58-32,58t-0425,return_C,43.7083,43.7083,1.40448e-09,declared prediction
+58-32,58t-0426,return_C,43.7996,43.7996,4.92529e-09,declared prediction
+58-32,58t-0427,return_C,43.5473,43.5473,-3.21133e-09,declared prediction
+58-32,58t-0428,return_C,42.6266,42.6266,-8.14211e-11,declared prediction
+58-32,58t-0429,return_C,43.0643,43.0643,2.51889e-09,declared prediction
+58-32,58t-0430,return_C,42.5418,42.5418,-1.85646e-09,declared prediction
+58-32,58t-0431,return_C,43.1868,43.1868,-4.01921e-09,declared prediction
+58-32,58t-0432,return_C,43.1356,43.1356,3.65505e-09,declared prediction
+58-32,58t-0433,return_C,43.0354,43.0354,4.86504e-09,declared prediction
+58-32,58t-0434,return_C,43.1886,43.1886,9.45519e-11,declared prediction
+58-32,58t-0435,return_C,43.1332,43.1332,4.9331e-09,declared prediction
+58-32,58t-0436,return_C,43.1595,43.1595,2.61078e-09,declared prediction
+58-32,58t-0437,return_C,43.1266,43.1266,-4.43903e-09,declared prediction
+58-32,58t-0438,return_C,43.0598,43.0598,1.4058e-09,declared prediction
+58-32,58t-0439,return_C,42.9162,42.9162,-1.76923e-09,declared prediction
+58-32,58t-0440,return_C,38.6784,38.6784,-5.84485e-10,declared prediction
+58-32,58t-0441,return_C,43.3591,43.3591,4.71311e-09,declared prediction
+58-32,58t-0442,return_C,44.7365,44.7365,2.83033e-09,declared prediction
+58-32,58t-0443,return_C,45.1497,45.1497,2.4796e-09,declared prediction
+58-32,58t-0444,return_C,45.6003,45.6003,-4.53191e-10,declared prediction
+58-32,58t-0445,return_C,45.8051,45.8051,2.17709e-09,declared prediction
+58-32,58t-0446,return_C,45.7104,45.7104,-1.56476e-09,declared prediction
+58-32,58t-0447,return_C,45.5889,45.5889,-1.03038e-09,declared prediction
+58-32,58t-0448,return_C,45.5913,45.5913,4.43278e-09,declared prediction
+58-32,58t-0449,return_C,44.7125,44.7125,-1.75898e-09,declared prediction
+58-32,58t-0450,return_C,44.9142,44.9142,2.37281e-09,declared prediction
+58-32,58t-0451,return_C,44.785,44.785,2.42238e-10,declared prediction
+58-32,58t-0452,return_C,44.1433,44.1433,4.28973e-09,declared prediction
+58-32,58t-0453,return_C,44.0914,44.0914,1.32819e-09,declared prediction
+58-32,58t-0454,return_C,44.0627,44.0627,-3.6325e-09,declared prediction
+58-32,58t-0455,return_C,44.1382,44.1382,-1.05024e-09,declared prediction
+58-32,58t-0456,return_C,44.1329,44.1329,-1.10447e-09,declared prediction
+58-32,58t-0457,return_C,43.9441,43.9441,-2.49472e-10,declared prediction
+58-32,58t-0458,return_C,44.2001,44.2001,-3.66016e-09,declared prediction
+58-32,58t-0459,return_C,43.9744,43.9744,-6.43709e-10,declared prediction
+58-32,58t-0460,return_C,43.8539,43.8539,-1.25613e-09,declared prediction
+58-32,58t-0461,return_C,43.8925,43.8925,-3.28939e-09,declared prediction
+58-32,58t-0462,return_C,44.0451,44.0451,-4.48252e-09,declared prediction
+58-32,58t-0463,return_C,44.0742,44.0742,1.50921e-09,declared prediction
+58-32,58t-0464,return_C,44.3408,44.3408,-3.59864e-09,declared prediction
+58-32,58t-0465,return_C,44.4855,44.4855,-8.37709e-10,declared prediction
+58-32,58t-0466,return_C,44.2021,44.2021,-7.24107e-10,declared prediction
+58-32,58t-0467,return_C,44.1034,44.1034,2.34212e-09,declared prediction
+58-32,58t-0468,return_C,44.1343,44.1343,1.95141e-09,declared prediction
+58-32,58t-0469,return_C,43.9717,43.9717,-1.16609e-09,declared prediction
+58-32,58t-0470,return_C,43.8665,43.8665,4.62999e-09,declared prediction
+58-32,58t-0471,return_C,43.906,43.906,-3.90351e-09,declared prediction
+58-32,58t-0472,return_C,43.8116,43.8116,5.25802e-12,declared prediction
+58-32,58t-0473,return_C,43.7923,43.7923,1.03839e-09,declared prediction
+58-32,58t-0474,return_C,43.6769,43.6769,1.40649e-09,declared prediction
+58-32,58t-0475,return_C,43.5939,43.5939,5.06873e-10,declared prediction
+58-32,58t-0476,return_C,43.4986,43.4986,-3.47829e-09,declared prediction
+58-32,58t-0477,return_C,43.5357,43.5357,2.36933e-09,declared prediction
+58-32,58t-0478,return_C,43.8219,43.8219,-3.63467e-09,declared prediction
+58-32,58t-0479,return_C,43.8721,43.8721,3.63243e-09,declared prediction
+58-32,58t-0480,return_C,43.7342,43.7342,2.02362e-09,declared prediction
+58-32,58t-0481,return_C,43.556,43.556,1.78544e-09,declared prediction
+58-32,58t-0482,return_C,43.6607,43.6607,5.14753e-10,declared prediction
+58-32,58t-0483,return_C,43.7817,43.7817,1.57883e-09,declared prediction
+58-32,58t-0484,return_C,43.9714,43.9714,4.46619e-10,declared prediction
+58-32,58t-0485,return_C,44.2128,44.2128,4.41484e-09,declared prediction
+58-32,58t-0486,return_C,44.4451,44.4451,-6.3671e-10,declared prediction
+58-32,58t-0487,return_C,44.0767,44.0767,-9.16671e-10,declared prediction
+58-32,58t-0488,return_C,44.8121,44.8121,4.1685e-09,declared prediction
+58-32,58t-0489,return_C,44.9581,44.9581,1.15406e-09,declared prediction
+58-32,58t-0490,return_C,44.8242,44.8242,-3.31583e-09,declared prediction
+58-32,58t-0491,return_C,44.5692,44.5692,2.62739e-09,declared prediction
+58-32,58t-0492,return_C,44.5171,44.5171,4.51995e-09,declared prediction
+58-32,58t-0493,return_C,44.526,44.526,1.91362e-09,declared prediction
+58-32,58t-0494,return_C,44.445,44.445,-4.38512e-09,declared prediction
+58-32,58t-0495,return_C,44.3176,44.3176,-4.78397e-09,declared prediction
+58-32,58t-0496,return_C,44.2693,44.2693,-2.95897e-09,declared prediction
+58-32,58t-0497,return_C,43.7447,43.7447,-1.05882e-09,declared prediction
+58-32,58t-0498,return_C,44.3851,44.3851,2.27567e-09,declared prediction
+58-32,58t-0499,return_C,44.4978,44.4978,-5.00572e-09,declared prediction
+58-32,58t-0500,return_C,44.5706,44.5706,1.7081e-09,declared prediction
+58-32,58t-0501,return_C,44.6522,44.6522,-3.01235e-10,declared prediction
+58-32,58t-0502,return_C,44.6289,44.6289,8.87503e-10,declared prediction
+58-32,58t-0503,return_C,44.4902,44.4902,-1.60344e-09,declared prediction
+58-32,58t-0504,return_C,44.6253,44.6253,-2.60044e-09,declared prediction
+58-32,58t-0505,return_C,44.7221,44.7221,-3.74674e-09,declared prediction
+58-32,58t-0506,return_C,44.3204,44.3204,9.64903e-10,declared prediction
+58-32,58t-0507,return_C,44.4815,44.4815,-4.54905e-09,declared prediction
+58-32,58t-0508,return_C,44.5063,44.5063,-4.24885e-09,declared prediction
+58-32,58t-0509,return_C,44.5758,44.5758,3.44727e-10,declared prediction
+58-32,58t-0510,return_C,44.4097,44.4097,-2.2042e-09,declared prediction
+58-32,58t-0511,return_C,44.3111,44.3111,-4.34326e-09,declared prediction
+58-32,58t-0512,return_C,44.0839,44.0839,-3.80667e-09,declared prediction
+58-32,58t-0513,return_C,44.2376,44.2376,1.21903e-09,declared prediction
+58-32,58t-0514,return_C,43.9371,43.9371,3.92766e-09,declared prediction
+58-32,58t-0515,return_C,44.4393,44.4393,3.3603e-10,declared prediction
+58-32,58t-0516,return_C,44.5177,44.5177,1.12211e-09,declared prediction
+58-32,58t-0517,return_C,44.6223,44.6223,-3.50582e-10,declared prediction
+58-32,58t-0518,return_C,44.7285,44.7285,-3.03221e-09,declared prediction
+58-32,58t-0519,return_C,44.7791,44.7791,-2.57032e-09,declared prediction
+58-32,58t-0520,return_C,45.0282,45.0282,-4.6787e-09,declared prediction
+58-32,58t-0521,return_C,45.3356,45.3356,-1.90018e-09,declared prediction
+58-32,58t-0522,return_C,44.9269,44.9269,-5.3344e-10,declared prediction
+58-32,58t-0523,return_C,45.4949,45.4949,1.60315e-09,declared prediction
+58-32,58t-0524,return_C,45.7603,45.7603,4.81594e-09,declared prediction
+58-32,58t-0525,return_C,45.9059,45.9059,-4.29882e-09,declared prediction
+58-32,58t-0526,return_C,45.96,45.96,2.37838e-09,declared prediction
+58-32,58t-0527,return_C,45.9196,45.9196,-2.90238e-09,declared prediction
+58-32,58t-0528,return_C,45.838,45.838,2.9186e-09,declared prediction
+58-32,58t-0529,return_C,45.7174,45.7174,2.01015e-09,declared prediction
+58-32,58t-0530,return_C,45.6801,45.6801,-2.17767e-09,declared prediction
+58-32,58t-0531,return_C,45.3729,45.3729,4.97029e-09,declared prediction
+58-32,58t-0532,return_C,46.0222,46.0222,-7.42361e-10,declared prediction
+58-32,58t-0533,return_C,46.0486,46.0486,2.71498e-10,declared prediction
+58-32,58t-0534,return_C,45.7959,45.7959,3.89936e-09,declared prediction
+58-32,58t-0535,return_C,45.5625,45.5625,4.61057e-09,declared prediction
+58-32,58t-0536,return_C,45.5671,45.5671,3.00059e-09,declared prediction
+58-32,58t-0537,return_C,45.002,45.002,-2.29286e-09,declared prediction
+58-32,58t-0538,return_C,45.2019,45.2019,2.41158e-10,declared prediction
+58-32,58t-0539,return_C,45.2783,45.2783,-2.71736e-09,declared prediction
+58-32,58t-0540,return_C,44.3704,44.3704,1.12432e-09,declared prediction
+58-32,58t-0541,return_C,44.8152,44.8152,4.20437e-09,declared prediction
+58-32,58t-0542,return_C,44.8496,44.8496,3.38551e-09,declared prediction
+58-32,58t-0543,return_C,44.6458,44.6458,2.05092e-09,declared prediction
+58-32,58t-0544,return_C,44.6897,44.6897,2.20233e-10,declared prediction
+58-32,58t-0545,return_C,44.8095,44.8095,-3.9735e-09,declared prediction
+58-32,58t-0546,return_C,44.9613,44.9613,3.72489e-09,declared prediction
+58-32,58t-0547,return_C,44.9495,44.9495,-1.76492e-09,declared prediction
+58-32,58t-0548,return_C,44.9212,44.9212,1.74907e-09,declared prediction
+58-32,58t-0549,return_C,44.845,44.845,-1.19583e-09,declared prediction
+58-32,58t-0550,return_C,44.3868,44.3868,1.30122e-10,declared prediction
+58-32,58t-0551,return_C,44.463,44.463,1.15204e-09,declared prediction
+58-32,58t-0552,return_C,44.4577,44.4577,3.29747e-09,declared prediction
+58-32,58t-0553,return_C,44.3915,44.3915,-3.36559e-09,declared prediction
+58-32,58t-0554,return_C,44.3634,44.3634,2.81823e-09,declared prediction
+58-32,58t-0555,return_C,44.3385,44.3385,-4.45168e-09,declared prediction
+58-32,58t-0556,return_C,44.2708,44.2708,2.1188e-09,declared prediction
+58-32,58t-0557,return_C,43.6608,43.6608,3.86469e-09,declared prediction
+58-32,58t-0558,return_C,44.0792,44.0792,4.7504e-10,declared prediction
+58-32,58t-0559,return_C,44.4054,44.4054,-4.52253e-09,declared prediction
+58-32,58t-0560,return_C,44.7222,44.7222,5.35572e-10,declared prediction
+58-32,58t-0561,return_C,44.9709,44.9709,2.91217e-09,declared prediction
+58-32,58t-0562,return_C,44.8208,44.8208,4.21616e-09,declared prediction
+58-32,58t-0563,return_C,45.042,45.042,-4.18877e-09,declared prediction
+58-32,58t-0564,return_C,44.9201,44.9201,4.17542e-09,declared prediction
+58-32,58t-0565,return_C,45.3364,45.3364,4.71017e-09,declared prediction
+58-32,58t-0566,return_C,45.3246,45.3246,-9.73714e-10,declared prediction
+58-32,58t-0567,return_C,45.2738,45.2738,7.32591e-10,declared prediction
+58-32,58t-0568,return_C,45.6009,45.6009,-2.35444e-09,declared prediction
+58-32,58t-0569,return_C,45.8169,45.8169,-3.18918e-09,declared prediction
+58-32,58t-0570,return_C,45.88,45.88,-1.60649e-09,declared prediction
+58-32,58t-0571,return_C,45.3848,45.3848,-4.77904e-10,declared prediction
+58-32,58t-0572,return_C,45.8697,45.8697,-4.47533e-09,declared prediction
+58-32,58t-0573,return_C,46.0531,46.0531,-1.41483e-10,declared prediction
+58-32,58t-0574,return_C,45.8392,45.8392,-2.2146e-09,declared prediction
+58-32,58t-0575,return_C,45.5739,45.5739,-2.26174e-09,declared prediction
+58-32,58t-0576,return_C,45.5336,45.5336,-1.28782e-09,declared prediction
+58-32,58t-0577,return_C,45.8015,45.8015,-1.39664e-09,declared prediction
+58-32,58t-0578,return_C,46.019,46.019,-7.15936e-10,declared prediction
+58-32,58t-0579,return_C,45.7847,45.7847,3.39978e-09,declared prediction
+58-32,58t-0580,return_C,46.4931,46.4931,4.55241e-09,declared prediction
+58-32,58t-0581,return_C,46.7558,46.7558,2.4718e-09,declared prediction
+58-32,58t-0582,return_C,46.5926,46.5926,-1.09942e-09,declared prediction
+58-32,58t-0583,return_C,46.5232,46.5232,-4.02344e-09,declared prediction
+58-32,58t-0584,return_C,46.4298,46.4298,2.70519e-09,declared prediction
+58-32,58t-0585,return_C,46.1228,46.1228,-1.57576e-09,declared prediction
+58-32,58t-0586,return_C,46.2583,46.2583,-5.12941e-10,declared prediction
+58-32,58t-0587,return_C,46.2539,46.2539,3.27774e-09,declared prediction
+58-32,58t-0588,return_C,46.3541,46.3541,-2.59419e-09,declared prediction
+58-32,58t-0589,return_C,46.3305,46.3305,-1.13948e-09,declared prediction
+58-32,58t-0590,return_C,45.8759,45.8759,-3.07256e-09,declared prediction
+58-32,58t-0591,return_C,45.6919,45.6919,2.44589e-09,declared prediction
+58-32,58t-0592,return_C,45.517,45.517,3.55848e-09,declared prediction
+58-32,58t-0593,return_C,45.4471,45.4471,2.55303e-09,declared prediction
+58-32,58t-0594,return_C,45.347,45.347,1.57454e-09,declared prediction
+58-32,58t-0595,return_C,45.1976,45.1976,2.3359e-09,declared prediction
+58-32,58t-0596,return_C,45.6141,45.6141,-1.70864e-10,declared prediction
+58-32,58t-0597,return_C,45.707,45.707,4.77506e-10,declared prediction
+58-32,58t-0598,return_C,44.8942,44.8942,4.63862e-09,declared prediction
+58-32,58t-0599,return_C,45.3775,45.3775,-5.79725e-10,declared prediction
+58-32,58t-0600,return_C,45.2129,45.2129,-9.03313e-11,declared prediction
+58-32,58t-0601,return_C,45.7959,45.7959,-4.95419e-09,declared prediction
+58-32,58t-0602,return_C,46.1484,46.1484,-5.02092e-09,declared prediction
+58-32,58t-0603,return_C,46.2857,46.2857,-3.4326e-09,declared prediction
+58-32,58t-0604,return_C,46.0412,46.0412,-4.4385e-09,declared prediction
+58-32,58t-0605,return_C,46.4148,46.4148,-2.73123e-09,declared prediction
+58-32,58t-0606,return_C,46.3683,46.3683,2.96237e-09,declared prediction
+58-32,58t-0607,return_C,46.5592,46.5592,-3.90565e-09,declared prediction
+58-32,58t-0608,return_C,46.5457,46.5457,3.10186e-09,declared prediction
+58-32,58t-0609,return_C,47.2533,47.2533,-1.9304e-10,declared prediction
+58-32,58t-0610,return_C,47.7278,47.7278,4.38302e-09,declared prediction
+58-32,58t-0611,return_C,48.0821,48.0821,9.70857e-10,declared prediction
+58-32,58t-0612,return_C,48.0142,48.0142,-2.03104e-09,declared prediction
+58-32,58t-0613,return_C,47.9927,47.9927,2.98519e-09,declared prediction
+58-32,58t-0614,return_C,48.0836,48.0836,2.87623e-09,declared prediction
+58-32,58t-0615,return_C,47.3601,47.3601,-1.86134e-09,declared prediction
+58-32,58t-0616,return_C,47.6265,47.6265,6.89916e-10,declared prediction
+58-32,58t-0617,return_C,47.4009,47.4009,-3.54905e-09,declared prediction
+58-32,58t-0618,return_C,47.2372,47.2372,-1.33231e-09,declared prediction
+58-32,58t-0619,return_C,47.1954,47.1954,-1.31516e-09,declared prediction
+58-32,58t-0620,return_C,47.3447,47.3447,-2.42358e-09,declared prediction
+58-32,58t-0621,return_C,47.4205,47.4205,3.01283e-09,declared prediction
+58-32,58t-0622,return_C,45.2448,45.2448,-8.62563e-10,declared prediction
+58-32,58t-0623,return_C,46.4813,46.4813,9.00258e-10,declared prediction
+58-32,58t-0624,return_C,46.5495,46.5495,1.2318e-10,declared prediction
+58-32,58t-0625,return_C,47.2639,47.2639,4.51379e-10,declared prediction
+58-32,58t-0626,return_C,47.0185,47.0185,-3.00965e-10,declared prediction
+58-32,58t-0627,return_C,47.1302,47.1302,1.75462e-09,declared prediction
+58-32,58t-0628,return_C,46.9801,46.9801,2.97702e-09,declared prediction
+58-32,58t-0629,return_C,47.3523,47.3523,1.70651e-10,declared prediction
+58-32,58t-0630,return_C,47.5182,47.5182,-9.04173e-10,declared prediction
+58-32,58t-0631,return_C,47.6418,47.6418,-3.76355e-09,declared prediction
+58-32,58t-0632,return_C,47.7267,47.7267,3.84448e-09,declared prediction
+58-32,58t-0633,return_C,47.7985,47.7985,-2.23764e-09,declared prediction
+58-32,58t-0634,return_C,47.3369,47.3369,2.82562e-09,declared prediction
+58-32,58t-0635,return_C,47.9203,47.9203,2.76867e-09,declared prediction
+58-32,58t-0636,return_C,47.8043,47.8043,1.03994e-09,declared prediction
+58-32,58t-0637,return_C,47.8135,47.8135,-7.83935e-10,declared prediction
+58-32,58t-0638,return_C,47.9362,47.9362,-1.72163e-09,declared prediction
+58-32,58t-0639,return_C,48.1376,48.1376,1.98853e-09,declared prediction
+58-32,58t-0640,return_C,48.3533,48.3533,-4.22392e-09,declared prediction
+58-32,58t-0641,return_C,48.665,48.665,-8.9522e-10,declared prediction
+58-32,58t-0642,return_C,49.0237,49.0237,3.71614e-09,declared prediction
+58-32,58t-0643,return_C,47.8681,47.8681,2.76927e-09,declared prediction
+58-32,58t-0644,return_C,48.165,48.165,4.70181e-09,declared prediction
+58-32,58t-0645,return_C,48.428,48.428,-3.65031e-09,declared prediction
+58-32,58t-0646,return_C,48.6772,48.6772,4.13114e-09,declared prediction
+58-32,58t-0647,return_C,48.8455,48.8455,-2.407e-09,declared prediction
+58-32,58t-0648,return_C,48.9819,48.9819,4.51927e-09,declared prediction
+58-32,58t-0649,return_C,49.1412,49.1412,3.98259e-10,declared prediction
+58-32,58t-0650,return_C,49.2585,49.2585,-4.49872e-09,declared prediction
+58-32,58t-0651,return_C,49.3689,49.3689,-1.38046e-09,declared prediction
+58-32,58t-0652,return_C,49.64,49.64,7.7727e-10,declared prediction
+58-32,58t-0653,return_C,54.2772,54.2772,4.33977e-09,declared prediction
+58-32,58t-0654,return_C,54.3898,54.3898,-2.63969e-09,declared prediction
+58-32,58t-0655,return_C,54.3402,54.3402,-9.04997e-10,declared prediction
+58-32,58t-0656,return_C,53.3948,53.3948,3.27896e-09,declared prediction
+58-32,58t-0657,return_C,53.8025,53.8025,-1.55262e-09,declared prediction
+58-32,58t-0658,return_C,53.9465,53.9465,-4.2844e-09,declared prediction
+58-32,58t-0659,return_C,54.4395,54.4395,-7.36733e-10,declared prediction
+58-32,58t-0713,return_C,52.7222,52.7222,-3.19352e-09,declared prediction
+58-32,58t-0714,return_C,52.4237,52.4237,1.00757e-09,declared prediction
+58-32,58t-0715,return_C,52.1368,52.1368,2.01485e-09,declared prediction
+58-32,58t-0716,return_C,52.0382,52.0382,1.72506e-09,declared prediction
+58-32,58t-0717,return_C,53.2296,53.2296,2.93152e-09,declared prediction
+58-32,58t-0718,return_C,54.8447,54.8447,-2.16599e-09,declared prediction
+58-32,58t-0719,return_C,54.214,54.214,-1.59202e-09,declared prediction
+58-32,58t-0720,return_C,54.6201,54.6201,1.22466e-09,declared prediction
+58-32,58t-0721,return_C,54.5106,54.5106,1.47357e-09,declared prediction
+58-32,58t-0722,return_C,54.2163,54.2163,8.51266e-10,declared prediction
+58-32,58t-0723,return_C,53.0591,53.0591,2.22116e-09,declared prediction
+58-32,58t-0724,return_C,53.7145,53.7145,4.15767e-09,declared prediction
+58-32,58t-0725,return_C,54.0081,54.0081,7.61823e-10,declared prediction
+58-32,58t-0726,return_C,53.7564,53.7564,2.87727e-10,declared prediction
+58-32,58t-0727,return_C,53.7596,53.7596,-3.94778e-09,declared prediction
+58-32,58t-0728,return_C,51.8382,51.8382,-4.25573e-09,declared prediction
+58-32,58t-0729,return_C,52.607,52.607,3.13428e-09,declared prediction
+58-32,58t-0730,return_C,53.1407,53.1407,4.65015e-09,declared prediction
+58-32,58t-0731,return_C,53.4583,53.4583,-3.36728e-09,declared prediction
+58-32,58t-0732,return_C,53.5463,53.5463,-2.66619e-09,declared prediction
+58-32,58t-0733,return_C,53.2613,53.2613,3.69163e-09,declared prediction
+58-32,58t-0734,return_C,52.2158,52.2158,1.77358e-09,declared prediction
+58-32,58t-0735,return_C,53.2783,53.2783,-1.9989e-10,declared prediction
+58-32,58t-0736,return_C,53.8787,53.8787,-4.56581e-09,declared prediction
+58-32,58t-0737,return_C,54.1817,54.1817,6.25135e-10,declared prediction
+58-32,58t-0738,return_C,53.6568,53.6568,1.45333e-09,declared prediction
+58-32,58t-0739,return_C,53.5986,53.5986,2.40023e-09,declared prediction
+58-32,58t-0740,return_C,54.3576,54.3576,3.3032e-09,declared prediction
+58-32,58t-0741,return_C,54.3892,54.3892,-9.57932e-10,declared prediction
+58-32,58t-0742,return_C,54.6612,54.6612,-2.50034e-09,declared prediction
+58-32,58t-0743,return_C,53.3666,53.3666,-3.78689e-09,declared prediction
+58-32,58t-0744,return_C,53.8143,53.8143,-2.36523e-09,declared prediction
+58-32,58t-0745,return_C,53.9863,53.9863,-4.28967e-09,declared prediction
+58-32,58t-0746,return_C,54.1391,54.1391,-1.57504e-09,declared prediction
+58-32,58t-0747,return_C,53.5652,53.5652,2.00148e-09,declared prediction
+58-32,58t-0748,return_C,54.1281,54.1281,-1.57799e-09,declared prediction
+58-32,58t-0749,return_C,54.6464,54.6464,3.1327e-09,declared prediction
+58-32,58t-0750,return_C,54.4789,54.4789,1.77138e-11,declared prediction
+58-32,58t-0751,return_C,54.6649,54.6649,2.79454e-09,declared prediction
+58-32,58t-0752,return_C,54.7597,54.7597,-3.04971e-09,declared prediction
+58-32,58t-0753,return_C,54.8711,54.8711,-2.31481e-10,declared prediction
+58-32,58t-0754,return_C,53.8006,53.8006,-5.0614e-09,declared prediction
+58-32,58t-0755,return_C,54.3929,54.3929,3.89173e-09,declared prediction
+58-32,58t-0756,return_C,54.6911,54.6911,4.26616e-09,declared prediction
+58-32,58t-0757,return_C,54.4019,54.4019,-1.8896e-09,declared prediction
+58-32,58t-0758,return_C,54.5765,54.5765,2.36963e-09,declared prediction
+58-32,58t-0759,return_C,54.6708,54.6708,2.13433e-10,declared prediction
+58-32,58t-0760,return_C,53.7688,53.7688,1.27101e-09,declared prediction
+58-32,58t-0761,return_C,54.6094,54.6094,1.02962e-09,declared prediction
+58-32,58t-0762,return_C,54.8133,54.8133,-4.68702e-10,declared prediction
+58-32,58t-0763,return_C,54.8128,54.8128,1.07018e-09,declared prediction
+58-32,58t-0764,return_C,54.0461,54.0461,5.66061e-10,declared prediction
+58-32,58t-0765,return_C,53.9791,53.9791,-1.92937e-09,declared prediction
+58-32,58t-0766,return_C,53.7407,53.7407,2.73095e-09,declared prediction
+58-32,58t-0767,return_C,53.2119,53.2119,-6.18286e-10,declared prediction
+58-32,58t-0768,return_C,53.996,53.996,1.47602e-09,declared prediction
+58-32,58t-0769,return_C,54.1404,54.1404,2.01976e-09,declared prediction
+58-32,58t-0770,return_C,53.6867,53.6867,-8.58314e-10,declared prediction
+58-32,58t-0771,return_C,54.0241,54.0241,-3.68097e-09,declared prediction
+58-32,58t-0772,return_C,54.0455,54.0455,-3.50997e-09,declared prediction
+58-32,58t-0773,return_C,53.4247,53.4247,-4.1667e-09,declared prediction
+58-32,58t-0774,return_C,54.0504,54.0504,6.67647e-10,declared prediction
+58-32,58t-0775,return_C,54.1006,54.1006,1.36306e-09,declared prediction
+58-32,58t-0776,return_C,54.1795,54.1795,4.21597e-09,declared prediction
+58-32,58t-0777,return_C,54.293,54.293,-4.01799e-09,declared prediction
+58-32,58t-0778,return_C,54.4876,54.4876,2.37455e-09,declared prediction
+58-32,58t-0779,return_C,54.3622,54.3622,3.45286e-09,declared prediction
+58-32,58t-0780,return_C,52.8563,52.8563,5.04542e-10,declared prediction
+58-32,58t-0781,return_C,55.3049,55.3049,-1.15759e-09,declared prediction
+58-32,58t-0782,return_C,56.7919,56.7919,-1.69621e-09,declared prediction
+58-32,58t-0783,return_C,56.3602,56.3602,4.28106e-09,declared prediction
+58-32,58t-0784,return_C,56.829,56.829,-3.41362e-09,declared prediction
+58-32,58t-0785,return_C,57.0701,57.0701,4.27563e-09,declared prediction
+58-32,58t-0786,return_C,57.2375,57.2375,3.99184e-09,declared prediction
+58-32,58t-0787,return_C,56.6645,56.6645,3.94424e-09,declared prediction
+58-32,58t-0788,return_C,57.3854,57.3854,1.06128e-09,declared prediction
+58-32,58t-0789,return_C,57.2144,57.2144,-3.76177e-09,declared prediction
+58-32,58t-0790,return_C,57.3089,57.3089,1.76374e-09,declared prediction
+58-32,58t-0791,return_C,55.9561,55.9561,1.67923e-10,declared prediction
+58-32,58t-0792,return_C,56.9435,56.9435,1.8526e-09,declared prediction
+58-32,58t-0793,return_C,56.923,56.923,-2.50274e-09,declared prediction
+58-32,58t-0794,return_C,56.4966,56.4966,2.8043e-09,declared prediction
+58-32,58t-0795,return_C,56.2777,56.2777,-4.83658e-09,declared prediction
+58-32,58t-0796,return_C,56.6475,56.6475,3.35071e-09,declared prediction
+58-32,58t-0797,return_C,55.983,55.983,-4.49187e-09,declared prediction
+58-32,58t-0798,return_C,56.0768,56.0768,1.27661e-09,declared prediction
+58-32,58t-0799,return_C,55.2671,55.2671,3.23321e-09,declared prediction
+58-32,58t-0800,return_C,55.7163,55.7163,-2.98684e-09,declared prediction
+58-32,58t-0801,return_C,55.9026,55.9026,1.16486e-10,declared prediction
+58-32,58t-0802,return_C,56.121,56.121,4.06809e-09,declared prediction
+58-32,58t-0803,return_C,55.5315,55.5315,-3.85125e-09,declared prediction
+58-32,58t-0804,return_C,55.9681,55.9681,-6.46729e-10,declared prediction
+58-32,58t-0805,return_C,56.112,56.112,4.67253e-09,declared prediction
+58-32,58t-0806,return_C,56.0798,56.0798,4.43689e-09,declared prediction
+58-32,58t-0807,return_C,55.5237,55.5237,-1.8403e-09,declared prediction
+58-32,58t-0808,return_C,55.4039,55.4039,4.80933e-09,declared prediction
+58-32,58t-0809,return_C,56.1046,56.1046,-3.3976e-10,declared prediction
+58-32,58t-0810,return_C,56.0741,56.0741,-1.51705e-09,declared prediction
+58-32,58t-0811,return_C,56.1298,56.1298,-4.38737e-09,declared prediction
+58-32,58t-0812,return_C,56.8698,56.8698,-2.74301e-09,declared prediction
+58-32,58t-0813,return_C,55.9384,55.9384,-2.21497e-09,declared prediction
+58-32,58t-0814,return_C,56.1587,56.1587,6.42487e-10,declared prediction
+58-32,58t-0815,return_C,56.2068,56.2068,-3.85822e-09,declared prediction
+58-32,58t-0816,return_C,56.5833,56.5833,6.39986e-11,declared prediction
+58-32,58t-0817,return_C,56.5933,56.5933,3.33586e-09,declared prediction
+58-32,58t-0818,return_C,55.4928,55.4928,2.78452e-09,declared prediction
+58-32,58t-0819,return_C,55.9643,55.9643,4.52156e-09,declared prediction
+58-32,58t-0820,return_C,56.0928,56.0928,2.33034e-09,declared prediction
+58-32,58t-0821,return_C,56.5898,56.5898,-4.85876e-10,declared prediction
+56-32,56b-0185,return_C,52.0173,52.0173,7.24789e-10,declared prediction
+56-32,56b-0187,return_C,52.5488,52.5488,-4.39324e-09,declared prediction
+56-32,56b-0188,return_C,49.4654,49.4654,-6.47226e-10,declared prediction
+56-32,56b-0189,return_C,47.722,47.722,3.8349e-09,declared prediction
+56-32,56b-0190,return_C,46.8528,46.8528,-1.85683e-09,declared prediction
+56-32,56b-0192,return_C,45.4325,45.4325,7.29564e-10,declared prediction
+56-32,56b-0193,return_C,45.5351,45.5351,1.11189e-09,declared prediction
+56-32,56b-0194,return_C,45.1477,45.1477,-4.06931e-09,declared prediction
+56-32,56b-0195,return_C,44.4898,44.4898,4.45257e-09,declared prediction
+56-32,56b-0197,return_C,44.2348,44.2348,-4.96885e-09,declared prediction
+56-32,56b-0198,return_C,44.2754,44.2754,-2.49043e-09,declared prediction
+56-32,56b-0199,return_C,43.7874,43.7874,-4.70318e-09,declared prediction
+56-32,56b-0201,return_C,42.2364,42.2364,1.48074e-09,declared prediction
+56-32,56b-0202,return_C,42.7805,42.7805,4.33873e-09,declared prediction
+56-32,56b-0203,return_C,42.9883,42.9883,-7.4602e-10,declared prediction
+56-32,56b-0204,return_C,42.9155,42.9155,-2.92031e-09,declared prediction
+56-32,56b-0205,return_C,42.8525,42.8525,3.38412e-09,declared prediction
+56-32,56b-0206,return_C,42.7683,42.7683,-2.3047e-09,declared prediction
+56-32,56b-0207,return_C,42.6531,42.6531,4.70666e-09,declared prediction
+56-32,56b-0208,return_C,42.5473,42.5473,1.77196e-09,declared prediction
+56-32,56b-0209,return_C,42.3684,42.3684,3.83589e-09,declared prediction
+56-32,56b-0210,return_C,43.6209,43.6209,1.24769e-09,declared prediction
+56-32,56b-0211,return_C,45.8214,45.8214,2.30947e-09,declared prediction
+56-32,56b-0212,return_C,47.4156,47.4156,-4.89302e-09,declared prediction
+56-32,56b-0213,return_C,48.182,48.182,-5.47985e-10,declared prediction
+56-32,56b-0214,return_C,48.8438,48.8438,-2.89073e-09,declared prediction
+56-32,56b-0215,return_C,49.3834,49.3834,-8.90985e-10,declared prediction
+56-32,56b-0216,return_C,49.9417,49.9417,-4.83132e-09,declared prediction
+56-32,56b-0218,return_C,47.7727,47.7727,2.96927e-09,declared prediction
+56-32,56b-0219,return_C,49.0285,49.0285,-4.42861e-09,declared prediction
+56-32,56b-0220,return_C,49.7472,49.7472,3.74645e-09,declared prediction
+56-32,56b-0221,return_C,50.1792,50.1792,-5.38776e-10,declared prediction
+56-32,56b-0222,return_C,50.6062,50.6062,-3.24402e-09,declared prediction
+56-32,56b-0228,return_C,43.8927,43.8927,4.83531e-09,declared prediction
+56-32,56b-0229,return_C,45.5388,45.5388,-3.85641e-09,declared prediction
+56-32,56b-0230,return_C,45.3816,45.3816,-1.04002e-10,declared prediction
+56-32,56b-0231,return_C,44.6351,44.6351,9.80705e-10,declared prediction
+56-32,56b-0233,return_C,43.779,43.779,-2.05958e-09,declared prediction
+56-32,56b-0234,return_C,43.567,43.567,-2.48191e-09,declared prediction
+56-32,56b-0235,return_C,43.5425,43.5425,-1.93842e-09,declared prediction
+56-32,56b-0236,return_C,43.3066,43.3066,-2.55015e-09,declared prediction
+56-32,56b-0238,return_C,42.7973,42.7973,-9.66423e-10,declared prediction
+56-32,56b-0239,return_C,43.0175,43.0175,1.34786e-09,declared prediction
+56-32,56b-0240,return_C,43.0929,43.0929,4.18064e-09,declared prediction
+56-32,56b-0241,return_C,42.9756,42.9756,3.24106e-09,declared prediction
+56-32,56b-0242,return_C,42.8865,42.8865,8.05976e-10,declared prediction
+56-32,56b-0243,return_C,42.7414,42.7414,3.52109e-09,declared prediction
+56-32,56b-0245,return_C,41.6644,41.6644,4.22418e-10,declared prediction
+56-32,56b-0246,return_C,42.024,42.024,-5.88336e-10,declared prediction
+56-32,56b-0247,return_C,42.6491,42.6491,-1.23114e-09,declared prediction
+56-32,56b-0248,return_C,44.6857,44.6857,3.41807e-10,declared prediction
+56-32,56b-0249,return_C,46.4254,46.4254,1.35717e-09,declared prediction
+56-32,56b-0250,return_C,47.2116,47.2116,4.44172e-09,declared prediction
+56-32,56b-0251,return_C,48.159,48.159,-1.2293e-09,declared prediction
+56-32,56b-0252,return_C,48.9659,48.9659,-4.9851e-09,declared prediction
+56-32,56b-0254,return_C,49.2062,49.2062,-3.76674e-09,declared prediction
+56-32,56b-0255,return_C,50.0415,50.0415,-3.3715e-09,declared prediction
+56-32,56b-0257,return_C,49.7146,49.7146,2.4148e-09,declared prediction
+56-32,56b-0258,return_C,50.4414,50.4414,-2.74621e-09,declared prediction
+56-32,56b-0259,return_C,51.1502,51.1502,-5.04194e-10,declared prediction
+56-32,56b-0260,return_C,51.455,51.455,-1.1099e-09,declared prediction
+56-32,56b-0261,return_C,51.7215,51.7215,-3.86257e-09,declared prediction
+56-32,56b-0262,return_C,52.1637,52.1637,4.58343e-09,declared prediction
+56-32,56b-0263,return_C,52.297,52.297,2.09452e-09,declared prediction
+56-32,56b-0269,return_C,47.5353,47.5353,-5.91868e-10,declared prediction
+56-32,56b-0270,return_C,52.4937,52.4937,-4.83627e-09,declared prediction
+56-32,56b-0271,return_C,57.0084,57.0084,4.03464e-09,declared prediction
+56-32,56b-0272,return_C,54.0256,54.0256,4.696e-09,declared prediction
+56-32,56b-0273,return_C,53.608,53.608,-1.33701e-09,declared prediction
+56-32,56b-0275,return_C,53.3826,53.3826,-3.17208e-10,declared prediction
+56-32,56b-0276,return_C,54.0931,54.0931,3.61167e-09,declared prediction
+56-32,56b-0277,return_C,54.605,54.605,-4.31214e-09,declared prediction
+56-32,56b-0278,return_C,54.8921,54.8921,-2.041e-09,declared prediction
+56-32,56b-0280,return_C,52.5228,52.5228,-5.93587e-11,declared prediction
+56-32,56b-0281,return_C,49.0428,49.0428,-4.50319e-09,declared prediction
+56-32,56b-0282,return_C,47.9884,47.9884,-4.77189e-09,declared prediction
+56-32,56b-0283,return_C,47.6726,47.6726,-2.35069e-09,declared prediction
+56-32,56b-0284,return_C,47.1333,47.1333,-3.10843e-09,declared prediction
+56-32,56b-0286,return_C,45.5984,45.5984,2.594e-09,declared prediction
+56-32,56b-0287,return_C,45.9954,45.9954,-1.15691e-09,declared prediction
+56-32,56b-0288,return_C,45.7856,45.7856,-4.28663e-09,declared prediction
+56-32,56b-0289,return_C,45.4816,45.4816,3.10716e-09,declared prediction
+56-32,56b-0290,return_C,44.9311,44.9311,5.06098e-10,declared prediction
+56-32,56b-0291,return_C,44.7521,44.7521,3.01791e-09,declared prediction
+56-32,56b-0292,return_C,44.813,44.813,3.5174e-09,declared prediction
+56-32,56b-0293,return_C,44.6397,44.6397,-4.35302e-09,declared prediction
+56-32,56b-0294,return_C,44.678,44.678,-8.97906e-10,declared prediction
+56-32,56b-0295,return_C,44.7456,44.7456,-3.16887e-09,declared prediction
+56-32,56b-0296,return_C,44.6082,44.6082,1.63577e-09,declared prediction
+56-32,56b-0298,return_C,43.0536,43.0536,2.84573e-09,declared prediction
+56-32,56b-0299,return_C,44.2326,44.2326,-4.18932e-09,declared prediction
+56-32,56b-0300,return_C,44.418,44.418,-1.50779e-09,declared prediction
+56-32,56b-0301,return_C,44.3589,44.3589,3.39405e-10,declared prediction
+56-32,56b-0302,return_C,44.2832,44.2832,-2.66935e-09,declared prediction
+56-32,56b-0303,return_C,43.8555,43.8555,-7.77462e-10,declared prediction
+56-32,56b-0304,return_C,43.581,43.581,4.44486e-09,declared prediction
+56-32,56b-0305,return_C,43.7918,43.7918,-3.2881e-09,declared prediction
+56-32,56b-0306,return_C,43.8802,43.8802,3.36053e-09,declared prediction
+56-32,56b-0308,return_C,43.2381,43.2381,2.18149e-09,declared prediction
+56-32,56b-0309,return_C,43.8898,43.8898,-3.30202e-09,declared prediction
+56-32,56b-0310,return_C,43.4825,43.4825,1.1823e-09,declared prediction
+56-32,56b-0311,return_C,43.1096,43.1096,-2.56097e-09,declared prediction
+56-32,56b-0312,return_C,43.5907,43.5907,-4.31221e-09,declared prediction
+56-32,56b-0313,return_C,43.8349,43.8349,4.92937e-09,declared prediction
+56-32,56b-0314,return_C,43.9987,43.9987,4.57356e-09,declared prediction
+56-32,56b-0315,return_C,44.3964,44.3964,3.94846e-09,declared prediction
+56-32,56b-0316,return_C,44.8784,44.8784,-1.94888e-10,declared prediction
+56-32,56b-0318,return_C,43.7976,43.7976,-4.49973e-09,declared prediction
+56-32,56b-0319,return_C,43.5834,43.5834,3.13072e-10,declared prediction
+56-32,56b-0320,return_C,44.3066,44.3066,-1.09697e-09,declared prediction
+56-32,56b-0321,return_C,44.078,44.078,-4.03429e-09,declared prediction
+56-32,56b-0322,return_C,44.3334,44.3334,1.09146e-09,declared prediction
+56-32,56b-0323,return_C,44.0835,44.0835,7.18138e-10,declared prediction
+56-32,56b-0324,return_C,44.484,44.484,3.94735e-10,declared prediction
+56-32,56b-0325,return_C,44.7,44.7,-3.19829e-09,declared prediction
+56-32,56b-0326,return_C,45.0364,45.0364,1.05265e-09,declared prediction
+56-32,56b-0327,return_C,45.2835,45.2835,-4.19446e-09,declared prediction
+56-32,56b-0328,return_C,45.7681,45.7681,3.13275e-09,declared prediction
+56-32,56b-0330,return_C,44.7891,44.7891,-1.45293e-09,declared prediction
+56-32,56b-0331,return_C,45.6364,45.6364,2.61498e-09,declared prediction
+56-32,56b-0332,return_C,45.6969,45.6969,-4.85496e-09,declared prediction
+56-32,56b-0333,return_C,46.5916,46.5916,4.33431e-09,declared prediction
+56-32,56b-0334,return_C,46.3922,46.3922,3.03088e-09,declared prediction
+56-32,56b-0335,return_C,46.4647,46.4647,4.93716e-09,declared prediction
+56-32,56b-0336,return_C,46.6743,46.6743,-3.07188e-09,declared prediction
+56-32,56b-0337,return_C,46.9705,46.9705,5.34861e-10,declared prediction
+56-32,56b-0338,return_C,47.1218,47.1218,9.61869e-10,declared prediction
+56-32,56b-0340,return_C,46.406,46.406,-3.89661e-09,declared prediction
+56-32,56b-0341,return_C,47.4292,47.4292,4.39805e-09,declared prediction
+56-32,56b-0342,return_C,46.6684,46.6684,4.34966e-09,declared prediction
+56-32,56b-0343,return_C,47.2366,47.2366,4.99642e-09,declared prediction
+56-32,56b-0344,return_C,47.2093,47.2093,4.61332e-09,declared prediction
+56-32,56b-0345,return_C,47.0535,47.0535,-2.65038e-09,declared prediction
+56-32,56b-0346,return_C,47.4025,47.4025,1.02904e-09,declared prediction
+56-32,56b-0347,return_C,47.3166,47.3166,3.8352e-09,declared prediction
+56-32,56b-0348,return_C,47.3802,47.3802,-2.16413e-09,declared prediction
+56-32,56b-0350,return_C,46.7776,46.7776,1.4611e-09,declared prediction
+56-32,56b-0351,return_C,47.0679,47.0679,-2.18711e-09,declared prediction
+56-32,56b-0352,return_C,46.7939,46.7939,-3.95289e-09,declared prediction
+56-32,56b-0353,return_C,46.846,46.846,-3.26988e-09,declared prediction
+56-32,56b-0354,return_C,45.9408,45.9408,-4.43701e-09,declared prediction
+56-32,56b-0355,return_C,46.2667,46.2667,4.49519e-09,declared prediction
+56-32,56b-0356,return_C,46.1711,46.1711,-6.99018e-10,declared prediction
+56-32,56b-0357,return_C,46.3082,46.3082,-3.91612e-09,declared prediction
+56-32,56b-0358,return_C,45.8214,45.8214,2.8576e-09,declared prediction
+56-32,56b-0359,return_C,45.9111,45.9111,4.43354e-09,declared prediction
+56-32,56b-0360,return_C,46.9267,46.9267,-8.47713e-10,declared prediction
+56-32,56b-0361,return_C,50.0169,50.0169,-2.11453e-09,declared prediction
+56-32,56b-0362,return_C,51.0156,51.0156,3.37707e-10,declared prediction
+56-32,56b-0363,return_C,49.4863,49.4863,-2.60154e-09,declared prediction
+56-32,56b-0364,return_C,48.5647,48.5647,4.36609e-09,declared prediction
+56-32,56b-0365,return_C,48.6314,48.6314,-1.77366e-09,declared prediction
+56-32,56b-0366,return_C,48.4987,48.4987,-2.32584e-09,declared prediction
+56-32,56b-0367,return_C,48.0899,48.0899,4.27792e-09,declared prediction
+56-32,56b-0368,return_C,48.5276,48.5276,2.1697e-09,declared prediction
+56-32,56b-0369,return_C,48.7458,48.7458,-2.22962e-09,declared prediction
+56-32,56b-0370,return_C,48.3066,48.3066,-3.54669e-09,declared prediction
+56-32,56b-0371,return_C,48.3015,48.3015,3.61664e-09,declared prediction
+56-32,56b-0372,return_C,49.0887,49.0887,4.55622e-09,declared prediction
+56-32,56b-0373,return_C,49.5926,49.5926,-2.27141e-09,declared prediction
+56-32,56b-0374,return_C,48.5481,48.5481,-5.40489e-10,declared prediction
+56-32,56b-0376,return_C,48.0689,48.0689,-1.19094e-10,declared prediction
+56-32,56b-0377,return_C,50.0881,50.0881,3.14981e-09,declared prediction
+56-32,56b-0378,return_C,49.4074,49.4074,5.29816e-10,declared prediction
+56-32,56b-0379,return_C,47.9646,47.9646,-3.84257e-09,declared prediction
+56-32,56b-0380,return_C,47.8592,47.8592,-2.80608e-09,declared prediction
+56-32,56b-0381,return_C,48.4042,48.4042,-2.41405e-09,declared prediction
+56-32,56b-0382,return_C,48.3063,48.3063,2.70383e-09,declared prediction
+56-32,56b-0383,return_C,48.5996,48.5996,-1.01092e-09,declared prediction
+56-32,56b-0385,return_C,48.8754,48.8754,2.58184e-09,declared prediction
+56-32,56b-0386,return_C,48.4559,48.4559,1.8729e-09,declared prediction
+56-32,56b-0387,return_C,49.0883,49.0883,-2.43924e-09,declared prediction
+56-32,56b-0388,return_C,49.5492,49.5492,3.99724e-09,declared prediction
+56-32,56b-0389,return_C,47.8132,47.8132,3.18326e-09,declared prediction
+56-32,56b-0395,return_C,49.053,49.053,-4.28301e-10,declared prediction
+56-32,56b-0397,return_C,49.2773,49.2773,2.95882e-09,declared prediction
+56-32,56b-0398,return_C,50.2858,50.2858,4.18198e-09,declared prediction
+56-32,56b-0400,return_C,50.643,50.643,1.62144e-09,declared prediction
+56-32,56b-0401,return_C,51.0269,51.0269,8.63437e-10,declared prediction
+56-32,56b-0402,return_C,52.0522,52.0522,-2.0313e-09,declared prediction
+56-32,56b-0403,return_C,52.1702,52.1702,1.28157e-09,declared prediction
+56-32,56b-0405,return_C,52.4467,52.4467,2.80721e-09,declared prediction
+56-32,56b-0406,return_C,53.0603,53.0603,1.6739e-09,declared prediction
+56-32,56b-0407,return_C,54.0168,54.0168,-2.87483e-09,declared prediction
+56-32,56b-0409,return_C,52.4614,52.4614,-2.23581e-09,declared prediction
+56-32,56b-0436,return_C,47.9827,47.9827,2.4596e-09,declared prediction
+56-32,56b-0437,return_C,51.8903,51.8903,-2.76832e-09,declared prediction
+56-32,56b-0438,return_C,53.9454,53.9454,-3.1246e-09,declared prediction
+56-32,56b-0440,return_C,52.4219,52.4219,3.6524e-09,declared prediction
+56-32,56b-0441,return_C,53.1283,53.1283,2.7273e-09,declared prediction
+56-32,56b-0442,return_C,54.5543,54.5543,3.53903e-09,declared prediction
+56-32,56b-0444,return_C,55.1543,55.1543,2.7043e-09,declared prediction
+56-32,56b-0446,return_C,53.0673,53.0673,3.06054e-09,declared prediction
+56-32,56b-0447,return_C,54.5642,54.5642,-2.69179e-09,declared prediction
+56-32,56b-0448,return_C,54.4018,54.4018,2.73432e-09,declared prediction
+56-32,56b-0449,return_C,52.1014,52.1014,4.1284e-10,declared prediction
+56-32,56b-0451,return_C,52.5484,52.5484,-2.10039e-09,declared prediction
+56-32,56b-0452,return_C,53.6774,53.6774,4.78381e-09,declared prediction
+56-32,56b-0453,return_C,53.9722,53.9722,1.39787e-09,declared prediction
+56-32,56b-0454,return_C,54.4028,54.4028,-3.02447e-09,declared prediction
+56-32,56b-0455,return_C,54.1143,54.1143,-8.51088e-10,declared prediction
+56-32,56b-0457,return_C,52.5609,52.5609,1.84362e-09,declared prediction
+56-32,56b-0458,return_C,53.4308,53.4308,-3.04093e-09,declared prediction
+56-32,56b-0459,return_C,53.9808,53.9808,-4.43443e-09,declared prediction
+56-32,56b-0460,return_C,54.0668,54.0668,2.26132e-09,declared prediction
+56-32,56b-0461,return_C,54.0301,54.0301,2.15042e-09,declared prediction
+56-32,56b-0462,return_C,53.9169,53.9169,3.99599e-09,declared prediction
+56-32,56b-0463,return_C,53.9292,53.9292,-1.03528e-09,declared prediction
+56-32,56b-0465,return_C,53.125,53.125,-3.94616e-09,declared prediction
+56-32,56b-0466,return_C,53.4772,53.4772,-1.0663e-09,declared prediction
+56-32,56b-0467,return_C,53.6841,53.6841,4.31272e-09,declared prediction
+56-32,56b-0468,return_C,53.9504,53.9504,-2.42324e-09,declared prediction
+56-32,56b-0469,return_C,54.0648,54.0648,-8.68965e-10,declared prediction
+56-32,56b-0471,return_C,52.8485,52.8485,-2.68827e-10,declared prediction
+56-32,56b-0472,return_C,53.408,53.408,3.99351e-09,declared prediction
+56-32,56b-0473,return_C,53.6511,53.6511,1.70247e-09,declared prediction
+56-32,56b-0474,return_C,53.5718,53.5718,4.41526e-09,declared prediction
+56-32,56b-0475,return_C,53.6173,53.6173,-2.35627e-09,declared prediction
+56-32,56b-0476,return_C,53.5171,53.5171,-2.50504e-09,declared prediction
+56-32,56b-0478,return_C,52.6326,52.6326,2.37496e-09,declared prediction
+56-32,56b-0479,return_C,52.317,52.317,-4.68617e-09,declared prediction
+56-32,56b-0480,return_C,52.6276,52.6276,3.7287e-09,declared prediction
+56-32,56b-0481,return_C,52.9089,52.9089,-1.81427e-09,declared prediction
+56-32,56b-0482,return_C,53.1517,53.1517,3.56847e-09,declared prediction
+56-32,56b-0483,return_C,53.0972,53.0972,3.11553e-09,declared prediction
+56-32,56b-0484,return_C,52.7717,52.7717,2.9441e-09,declared prediction
+56-32,56b-0485,return_C,52.5246,52.5246,-2.28434e-09,declared prediction
+56-32,56b-0486,return_C,52.8727,52.8727,1.23178e-09,declared prediction
+56-32,56b-0487,return_C,53.0696,53.0696,2.37605e-09,declared prediction
+56-32,56b-0488,return_C,52.8623,52.8623,8.70877e-10,declared prediction
+56-32,56b-0490,return_C,53.1659,53.1659,3.70569e-10,declared prediction
+56-32,56b-0491,return_C,53.688,53.688,-4.20776e-09,declared prediction
+56-32,56b-0492,return_C,52.9639,52.9639,5.51637e-10,declared prediction
+56-32,56b-0493,return_C,53.0958,53.0958,1.85582e-09,declared prediction
+56-32,56b-0494,return_C,53.591,53.591,-2.41862e-09,declared prediction
+56-32,56b-0495,return_C,54.2801,54.2801,-1.16884e-09,declared prediction
+56-32,56b-0497,return_C,53.6262,53.6262,-9.33348e-10,declared prediction
+56-32,56b-0498,return_C,54.277,54.277,4.88903e-09,declared prediction
+56-32,56b-0499,return_C,55.253,55.253,-3.91793e-09,declared prediction
+56-32,56b-0500,return_C,55.4808,55.4808,-3.01791e-09,declared prediction
+56-32,56b-0501,return_C,54.9203,54.9203,1.78873e-09,declared prediction
+56-32,56b-0502,return_C,54.8428,54.8428,4.24009e-09,declared prediction
+56-32,56b-0503,return_C,54.5449,54.5449,4.83872e-10,declared prediction
+56-32,56b-0504,return_C,54.8752,54.8752,-1.09018e-09,declared prediction
+56-32,56b-0507,return_C,54.9549,54.9549,-1.1055e-09,declared prediction
+56-32,56b-0508,return_C,55.0742,55.0742,4.29385e-09,declared prediction
+56-32,56b-0510,return_C,52.8477,52.8477,1.629e-09,declared prediction
+56-32,56b-0512,return_C,54.0928,54.0928,2.30924e-09,declared prediction
+56-32,56b-0513,return_C,54.8492,54.8492,-3.73184e-09,declared prediction
+56-32,56b-0514,return_C,54.8572,54.8572,4.10059e-09,declared prediction
+56-32,56b-0516,return_C,54.3727,54.3727,-2.77603e-09,declared prediction
+56-32,56b-0517,return_C,54.7642,54.7642,-4.87832e-09,declared prediction
+56-32,56b-0518,return_C,54.8366,54.8366,-2.09928e-09,declared prediction
+56-32,56b-0519,return_C,54.3663,54.3663,-3.23999e-09,declared prediction
+56-32,56b-0520,return_C,54.6917,54.6917,5.67546e-10,declared prediction
+56-32,56b-0521,return_C,54.796,54.796,-2.77367e-09,declared prediction
+56-32,56b-0523,return_C,54.269,54.269,-3.45793e-10,declared prediction
+56-32,56b-0524,return_C,54.8287,54.8287,-1.32097e-10,declared prediction
+56-32,56b-0525,return_C,55.0343,55.0343,1.49003e-09,declared prediction
+56-32,56b-0548,return_C,53.6643,53.6643,3.14132e-09,declared prediction
+56-32,56b-0549,return_C,54.5599,54.5599,-5.74829e-10,declared prediction
+56-32,56b-0552,return_C,54.0188,54.0188,-3.88084e-10,declared prediction
+56-32,56b-0553,return_C,52.9448,52.9448,6.19025e-10,declared prediction
+56-32,56b-0555,return_C,53.211,53.211,8.26162e-10,declared prediction
+56-32,56b-0556,return_C,53.7682,53.7682,4.41391e-09,declared prediction
+78b-32,78t-0001,sensor_C,29.7732,29.7732,1.12699e-10,declared prediction
+78b-32,78t-0002,sensor_C,29.8251,29.8251,4.41502e-09,declared prediction
+78b-32,78t-0003,sensor_C,29.867,29.867,2.13396e-09,declared prediction
+78b-32,78t-0006,sensor_C,45.2044,45.2044,3.5093e-09,declared prediction
+78b-32,78t-0007,sensor_C,45.2677,45.2677,-4.50133e-09,declared prediction
+78b-32,78t-0008,sensor_C,45.781,45.781,3.60245e-12,declared prediction
+78b-32,78t-0009,sensor_C,46.1064,46.1064,4.90432e-09,declared prediction
+78b-32,78t-0010,sensor_C,46.1897,46.1897,-2.45605e-09,declared prediction
+78b-32,78t-0011,sensor_C,46.057,46.057,-2.88025e-09,declared prediction
+78b-32,78t-0012,sensor_C,46.0506,46.0506,-7.35483e-11,declared prediction
+78b-32,78t-0013,sensor_C,46.0525,46.0525,-2.19178e-09,declared prediction
+78b-32,78t-0014,sensor_C,44.9698,44.9698,4.22805e-09,declared prediction
+78b-32,78t-0015,sensor_C,46.251,46.251,-2.12786e-10,declared prediction
+78b-32,78t-0016,sensor_C,46.3802,46.3802,-2.33072e-10,declared prediction
+78b-32,78t-0018,sensor_C,44.2946,44.2946,-4.54129e-10,declared prediction
+78b-32,78t-0019,sensor_C,44.3544,44.3544,-4.02945e-09,declared prediction
+78b-32,78t-0020,sensor_C,44.3537,44.3537,-3.62295e-09,declared prediction
+78b-32,78t-0021,sensor_C,44.3391,44.3391,3.2806e-09,declared prediction
+78b-32,78t-0022,sensor_C,44.3185,44.3185,-1.02645e-10,declared prediction
+78b-32,78t-0024,sensor_C,44.3196,44.3196,-1.76792e-09,declared prediction
+78b-32,78t-0025,sensor_C,44.3202,44.3202,9.08074e-10,declared prediction
+78b-32,78t-0026,sensor_C,49.7113,49.7113,6.29967e-11,declared prediction
+78b-32,78t-0027,sensor_C,49.702,49.702,2.62287e-09,declared prediction
+78b-32,78t-0032,sensor_C,49.8102,49.8102,3.86105e-09,declared prediction
+78b-32,78t-0033,sensor_C,49.8295,49.8295,-5.07725e-10,declared prediction
+78b-32,78t-0036,sensor_C,49.8679,49.8679,-2.52203e-09,declared prediction
+78b-32,78t-0039,sensor_C,49.0479,49.0479,-1.93079e-09,declared prediction
+78b-32,78t-0040,sensor_C,48.9764,48.9764,2.91096e-09,declared prediction
+78b-32,78t-0041,sensor_C,49.098,49.098,-1.6835e-09,declared prediction
+78b-32,78t-0043,sensor_C,49.0754,49.0754,3.13082e-09,declared prediction
+78b-32,78t-0044,sensor_C,49.0778,49.0778,2.22829e-09,declared prediction
+78b-32,78t-0045,sensor_C,31.1699,31.1699,4.95646e-09,declared prediction
+78b-32,78t-0046,sensor_C,31.7863,31.7863,-4.51801e-09,declared prediction
+78b-32,78t-0047,sensor_C,32.0723,32.0723,-4.56722e-09,declared prediction
+78b-32,78t-0049,sensor_C,31.8236,31.8236,1.30439e-09,declared prediction
+78b-32,78t-0050,sensor_C,41.6749,41.6749,-3.03766e-09,declared prediction
+78b-32,78t-0051,sensor_C,41.715,41.715,1.78501e-09,declared prediction
+78b-32,78t-0054,sensor_C,42.1334,42.1334,-2.45973e-09,declared prediction
+78b-32,78t-0056,sensor_C,42.2335,42.2335,3.62755e-09,declared prediction
+78b-32,78t-0057,sensor_C,42.3158,42.3158,2.60804e-09,declared prediction
+78b-32,78t-0065,sensor_C,42.9322,42.9322,-2.53928e-09,declared prediction
+78b-32,78t-0066,sensor_C,42.9848,42.9848,-4.98432e-09,declared prediction
+78b-32,78t-0067,sensor_C,43.0405,43.0405,5.61222e-10,declared prediction
+78b-32,78t-0068,sensor_C,43.4665,43.4665,5.75753e-11,declared prediction
+78b-32,78t-0069,sensor_C,43.5774,43.5774,2.53134e-09,declared prediction
+78b-32,78t-0070,sensor_C,43.6469,43.6469,-3.97944e-09,declared prediction
+78b-32,78t-0074,sensor_C,43.3943,43.3943,2.69809e-09,declared prediction
+78b-32,78t-0075,sensor_C,47.5402,47.5402,2.46338e-10,declared prediction
+78b-32,78t-0076,sensor_C,48.0117,48.0117,4.28803e-09,declared prediction
+78b-32,78t-0077,sensor_C,48.5748,48.5748,2.566e-09,declared prediction
+78b-32,78t-0078,sensor_C,49.2292,49.2292,-1.06768e-09,declared prediction
+78b-32,78t-0079,sensor_C,49.5973,49.5973,-3.54393e-09,declared prediction
+78b-32,78t-0080,sensor_C,50.0197,50.0197,4.79847e-09,declared prediction
+78b-32,78t-0081,sensor_C,50.3614,50.3614,-1.81265e-09,declared prediction
+78b-32,78t-0082,sensor_C,50.6614,50.6614,1.63495e-09,declared prediction
+78b-32,78t-0084,sensor_C,51.2666,51.2666,4.34357e-09,declared prediction
+78b-32,78t-0085,sensor_C,51.3916,51.3916,-2.6198e-09,declared prediction
+78b-32,78t-0086,sensor_C,51.6528,51.6528,3.87735e-09,declared prediction
+78b-32,78t-0087,sensor_C,51.9938,51.9938,-4.10772e-10,declared prediction
+78b-32,78t-0088,sensor_C,52.3367,52.3367,-3.25088e-09,declared prediction
+78b-32,78t-0089,sensor_C,52.7984,52.7984,-5.03649e-09,declared prediction
+78b-32,78t-0090,sensor_C,53.1925,53.1925,-3.27555e-09,declared prediction
+78b-32,78t-0091,sensor_C,53.6457,53.6457,7.33017e-10,declared prediction
+78b-32,78t-0093,sensor_C,54.6145,54.6145,-1.63267e-09,declared prediction
+78b-32,78t-0094,sensor_C,54.9706,54.9706,2.00967e-09,declared prediction
+78b-32,78t-0096,sensor_C,55.5622,55.5622,-2.22744e-09,declared prediction
+78b-32,78t-0099,sensor_C,56.2281,56.2281,-2.27687e-09,declared prediction
+78b-32,78t-0101,sensor_C,56.5842,56.5842,-2.69512e-09,declared prediction
+78b-32,78t-0102,sensor_C,56.8924,56.8924,4.46489e-09,declared prediction
+78b-32,78t-0103,sensor_C,57.1059,57.1059,-2.21321e-09,declared prediction
+78b-32,78t-0104,sensor_C,57.3499,57.3499,4.50381e-09,declared prediction
+78b-32,78t-0106,sensor_C,57.8164,57.8164,-3.78358e-09,declared prediction
+78b-32,78t-0107,sensor_C,57.9598,57.9598,4.43143e-09,declared prediction
+78b-32,78t-0109,sensor_C,58.0531,58.0531,4.33355e-09,declared prediction
+78b-32,78t-0111,sensor_C,58.3302,58.3302,3.24276e-09,declared prediction
+78b-32,78t-0112,sensor_C,58.5356,58.5356,1.67601e-09,declared prediction
+78b-32,78t-0113,sensor_C,58.7173,58.7173,3.36639e-09,declared prediction
+78b-32,78t-0114,sensor_C,58.9223,58.9223,-5.74943e-10,declared prediction
+78b-32,78t-0115,sensor_C,59.1496,59.1496,-1.07573e-09,declared prediction
+78b-32,78t-0116,sensor_C,59.3955,59.3955,-3.17964e-09,declared prediction
+78b-32,78t-0117,sensor_C,59.6076,59.6076,1.62343e-09,declared prediction
+78b-32,78t-0121,sensor_C,59.2842,59.2842,-4.3169e-09,declared prediction
+78b-32,78t-0123,sensor_C,60.0155,60.0155,-2.9918e-09,declared prediction
+78b-32,78t-0124,sensor_C,60.5186,60.5186,-1.85344e-09,declared prediction
+78b-32,78t-0127,sensor_C,61.5265,61.5265,6.72635e-10,declared prediction
+78b-32,78t-0130,sensor_C,62.7201,62.7201,-3.79822e-09,declared prediction
+78b-32,78t-0132,sensor_C,62.8729,62.8729,-1.20448e-09,declared prediction
+78b-32,78t-0133,sensor_C,63.0102,63.0102,-4.15424e-09,declared prediction
+78b-32,78t-0134,sensor_C,63.082,63.082,2.51325e-09,declared prediction
+78b-32,78t-0135,sensor_C,63.3345,63.3345,3.16682e-10,declared prediction
+78b-32,78t-0137,sensor_C,71.4943,71.4943,-4.63373e-09,declared prediction
+78b-32,78t-0138,sensor_C,75.0568,75.0568,-7.48344e-11,declared prediction
+78b-32,78t-0139,sensor_C,76.4643,76.4643,-5.98874e-10,declared prediction
+78b-32,78t-0140,sensor_C,76.5902,76.5902,-4.63585e-09,declared prediction
+78b-32,78t-0141,sensor_C,77.1843,77.1843,3.14913e-11,declared prediction
+78b-32,78t-0142,sensor_C,76.4046,76.4046,3.17851e-09,declared prediction
+78b-32,78t-0143,sensor_C,75.1807,75.1807,-2.49715e-09,declared prediction
+78b-32,78t-0145,sensor_C,76.1547,76.1547,-1.4942e-09,declared prediction
+78b-32,78t-0146,sensor_C,75.8438,75.8438,2.22578e-09,declared prediction
+78b-32,78t-0147,sensor_C,76.7003,76.7003,1.73351e-09,declared prediction
+78b-32,78t-0148,sensor_C,76.8727,76.8727,-2.10122e-10,declared prediction
+78b-32,78t-0149,sensor_C,77.0963,77.0963,3.38096e-09,declared prediction
+78b-32,78t-0151,sensor_C,77.696,77.696,-7.78229e-10,declared prediction
+78b-32,78t-0152,sensor_C,77.4446,77.4446,-9.53264e-11,declared prediction
+78b-32,78t-0155,sensor_C,77.9382,77.9382,-4.04503e-09,declared prediction
+78b-32,78t-0156,sensor_C,77.9318,77.9318,1.60298e-11,declared prediction
+78b-32,78t-0158,sensor_C,77.7146,77.7146,6.78526e-10,declared prediction
+78b-32,78t-0160,sensor_C,80.5711,80.5711,-5.78709e-10,declared prediction
