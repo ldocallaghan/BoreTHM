@@ -1,0 +1,31 @@
+well,file,subset,quantity,count,p10,median,p90,minimum,maximum
+58-32,forge58-32/mud_reports.csv,all,density_kg_m3,52,1007,1031,1114,1007,1138
+58-32,forge58-32/mud_reports.csv,all,pv_cP,52,6,8,14.9,4,22
+58-32,forge58-32/mud_reports.csv,all,yp_lbf_100ft2,52,10.1,14,19.9,7,24
+58-32,forge58-32/mud_reports.csv,thickened,pv_cP,52,6,8,14.9,4,22
+58-32,forge58-32/mud_reports.csv,thickened,yp_lbf_100ft2,52,10.1,14,19.9,7,24
+56-32,forge56-32/mud_reports.csv,all,density_kg_m3,28,1031,1054,1078,994.6,3954
+56-32,forge56-32/mud_reports.csv,all,pv_cP,25,12,15,19,5,40
+56-32,forge56-32/mud_reports.csv,all,yp_lbf_100ft2,25,6.4,17,23.6,4,25
+56-32,forge56-32/mud_reports.csv,thickened,pv_cP,25,12,15,19,5,40
+56-32,forge56-32/mud_reports.csv,thickened,yp_lbf_100ft2,25,6.4,17,23.6,4,25
+78B-32,forge78b-32/thermal/inputs/mud_reports.csv,all,density_kg_m3,31,994.6,994.6,1066,994.6,1090
+78B-32,forge78b-32/thermal/inputs/mud_reports.csv,all,pv_cP,16,2,2,17,1,43
+78B-32,forge78b-32/thermal/inputs/mud_reports.csv,all,yp_lbf_100ft2,16,1.5,2,18.5,1,29
+78B-32,forge78b-32/thermal/inputs/mud_reports.csv,thickened,pv_cP,6,11,14.5,31,8,43
+78B-32,forge78b-32/thermal/inputs/mud_reports.csv,thickened,yp_lbf_100ft2,6,8,14,25.5,7,29
+16A,forge16a/daily_well_inputs.csv,all,density_kg_m3,97,1054,1078,1078,1019,1114
+16A,forge16a/daily_well_inputs.csv,all,pv_cP,94,12,17,21.7,4,28
+16A,forge16a/daily_well_inputs.csv,all,yp_lbf_100ft2,94,7,15,25,1,31
+16A,forge16a/daily_well_inputs.csv,thickened,pv_cP,94,12,17,21.7,4,28
+16A,forge16a/daily_well_inputs.csv,thickened,yp_lbf_100ft2,94,7,15,25,1,31
+16B,forge16b/mud_samples.csv,all,density_kg_m3,72,1001,1007,1030,994.6,1090
+16B,forge16b/mud_samples.csv,all,pv_cP,22,1,1.5,13,1,15
+16B,forge16b/mud_samples.csv,all,yp_lbf_100ft2,22,1,1,8,1,17
+16B,forge16b/mud_samples.csv,thickened,pv_cP,8,10.4,13,14.3,9,15
+16B,forge16b/mud_samples.csv,thickened,yp_lbf_100ft2,8,6.7,8,11.4,6,17
+all,all five,all,density_kg_m3,280,994.6,1042,1078,994.6,3954
+all,all five,all,pv_cP,209,2,14,20,1,43
+all,all five,all,yp_lbf_100ft2,209,2,14,23.2,1,31
+all,all five,thickened,pv_cP,185,7,15,20,4,43
+all,all five,thickened,yp_lbf_100ft2,185,7,14,24,1,31

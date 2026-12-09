@@ -1,0 +1,81 @@
+site,physics,value,current,preset,changed
+soultz,v1.8.0,status/label,NO-GO,NO-GO,False
+soultz,v1.8.0,cycle/site_verdict,NO-GO [CONDITIONAL..NO-GO],NO-GO [CONDITIONAL..NO-GO],False
+soultz,v1.8.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+soultz,v1.8.0,programme/flow,45,45,False
+soultz,v1.8.0,programme/mass_flow_kg_s,61.99616063926334,61.99028619984056,True
+soultz,v1.8.0,programme/bit_C,194.049685072398,194.14950923284783,True
+soultz,v1.8.0,programme/return_C,80.06016563005892,79.7822695946831,True
+soultz,v1.8.0,pump_check/drilling/spp_Pa,43043802.83257809,41949478.60282031,True
+united-downs,v1.8.0,status/label,NO-GO,NO-GO,False
+united-downs,v1.8.0,cycle/site_verdict,NO-GO [CONDITIONAL..NO-GO],NO-GO [CONDITIONAL..NO-GO],False
+united-downs,v1.8.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+united-downs,v1.8.0,programme/flow,45,45,False
+united-downs,v1.8.0,programme/mass_flow_kg_s,60.54119150276744,60.533624471924085,True
+united-downs,v1.8.0,programme/bit_C,226.37405877222287,226.42572992714713,True
+united-downs,v1.8.0,programme/return_C,77.163419949818,76.8653332290598,True
+united-downs,v1.8.0,pump_check/drilling/spp_Pa,48258412.85490722,47019198.45559287,True
+larderello,v1.8.0,status/label,CONDITIONAL,CONDITIONAL,False
+larderello,v1.8.0,cycle/site_verdict,CONDITIONAL,CONDITIONAL,False
+larderello,v1.8.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+larderello,v1.8.0,programme/flow,30,30,False
+larderello,v1.8.0,programme/mass_flow_kg_s,30.973428958863376,31.079627518383706,True
+larderello,v1.8.0,programme/bit_C,46.1715850957943,60.78756242173572,True
+larderello,v1.8.0,programme/return_C,59.6046125741643,62.08775405546587,True
+larderello,v1.8.0,pump_check/drilling/spp_Pa,7806991.127932896,7138282.174906052,True
+pannonian,v1.8.0,status/label,NO-GO,NO-GO,False
+pannonian,v1.8.0,cycle/site_verdict,CONDITIONAL,CONDITIONAL,False
+pannonian,v1.8.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+pannonian,v1.8.0,programme/flow,40,40,False
+pannonian,v1.8.0,programme/mass_flow_kg_s,58.73977533162937,58.73787866398171,True
+pannonian,v1.8.0,programme/bit_C,193.57827907081963,193.81983638891774,True
+pannonian,v1.8.0,programme/return_C,76.52921873403061,76.2767998384556,True
+pannonian,v1.8.0,pump_check/drilling/spp_Pa,33764179.09571613,32885495.695738968,True
+newberry,v1.8.0,status/label,GO,GO,False
+newberry,v1.8.0,cycle/site_verdict,GO,GO,False
+newberry,v1.8.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+newberry,v1.8.0,programme/flow,30,30,False
+newberry,v1.8.0,programme/mass_flow_kg_s,30.0,30.0,False
+newberry,v1.8.0,programme/bit_C,92.31315069035121,92.31315069035121,False
+newberry,v1.8.0,programme/return_C,63.60024782974055,63.60024782974055,False
+newberry,v1.8.0,pump_check/drilling/spp_Pa,5156077.216672034,5156077.216672034,False
+soultz,v1.7.0,status/label,NO-GO,NO-GO,False
+soultz,v1.7.0,cycle/site_verdict,NO-GO [CONDITIONAL..NO-GO],NO-GO [CONDITIONAL..NO-GO],False
+soultz,v1.7.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+soultz,v1.7.0,programme/flow,45,45,False
+soultz,v1.7.0,programme/mass_flow_kg_s,62.10848297709408,62.094102362389805,True
+soultz,v1.7.0,programme/bit_C,196.28145969563093,196.1219093438018,True
+soultz,v1.7.0,programme/return_C,80.94576599684345,80.63830787040776,True
+soultz,v1.7.0,pump_check/drilling/spp_Pa,48968030.16743559,47578566.59172888,True
+united-downs,v1.7.0,status/label,NO-GO,NO-GO,False
+united-downs,v1.7.0,cycle/site_verdict,NO-GO [CONDITIONAL..NO-GO],NO-GO [CONDITIONAL..NO-GO],False
+united-downs,v1.7.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+united-downs,v1.7.0,programme/flow,40,40,False
+united-downs,v1.7.0,programme/mass_flow_kg_s,54.2208778966752,54.21187259321243,True
+united-downs,v1.7.0,programme/bit_C,239.4296368359696,239.39528072510933,True
+united-downs,v1.7.0,programme/return_C,75.28752622981594,75.00009281422297,True
+united-downs,v1.7.0,pump_check/drilling/spp_Pa,44423302.56255667,43130815.88898733,True
+larderello,v1.7.0,status/label,CONDITIONAL,CONDITIONAL,False
+larderello,v1.7.0,cycle/site_verdict,CONDITIONAL,CONDITIONAL,False
+larderello,v1.7.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+larderello,v1.7.0,programme/flow,30,30,False
+larderello,v1.7.0,programme/mass_flow_kg_s,31.12233619887435,31.12233619887435,False
+larderello,v1.7.0,programme/bit_C,68.68395678227817,68.80651215262266,True
+larderello,v1.7.0,programme/return_C,62.29226705532289,61.98246336435287,True
+larderello,v1.7.0,pump_check/drilling/spp_Pa,8967188.808384566,7614006.778831629,True
+pannonian,v1.7.0,status/label,NO-GO,NO-GO,False
+pannonian,v1.7.0,cycle/site_verdict,CONDITIONAL,CONDITIONAL,False
+pannonian,v1.7.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+pannonian,v1.7.0,programme/flow,40,40,False
+pannonian,v1.7.0,programme/mass_flow_kg_s,58.82358924574066,58.81461812344132,True
+pannonian,v1.7.0,programme/bit_C,195.23432252951235,195.25288107536423,True
+pannonian,v1.7.0,programme/return_C,77.16467726191738,76.8967245134203,True
+pannonian,v1.7.0,pump_check/drilling/spp_Pa,38093472.86228455,37004783.01841101,True
+newberry,v1.7.0,status/label,GO,GO,False
+newberry,v1.7.0,cycle/site_verdict,GO,GO,False
+newberry,v1.7.0,programme/pipe,TK-Drakon coated,TK-Drakon coated,False
+newberry,v1.7.0,programme/flow,30,30,False
+newberry,v1.7.0,programme/mass_flow_kg_s,30.0,30.0,False
+newberry,v1.7.0,programme/bit_C,92.09408437733273,92.09408437733273,False
+newberry,v1.7.0,programme/return_C,63.56394718329563,63.56394718329563,False
+newberry,v1.7.0,pump_check/drilling/spp_Pa,4929815.298101914,4929815.298101914,False

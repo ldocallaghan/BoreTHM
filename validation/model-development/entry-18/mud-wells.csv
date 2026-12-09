@@ -1,0 +1,11 @@
+well,converged_A,bhct_A_C,converged_B,bhct_B_C,drop_K,default_drop_K
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",True,169.313,True,78.7503,90.5629,69.4986
+"3.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",True,179.679,True,140.914,38.7647,95.7604
+"3.5 km TVD, 2 km lateral, 2 m3/min, 2 m/h",True,172.353,True,154.229,18.1239,54.9082
+"3.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",True,191.973,True,156.963,35.0097,102.233
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",True,176.563,True,115.269,61.2941,80.9011
+"4.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",True,184.64,True,155.856,28.7839,97.7079
+"4.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",True,195.248,True,168.747,26.501,78.856
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 2 m/h",True,181.902,True,136.656,45.2462,87.0862
+"5.5 km TVD, 2 km lateral, 1.5 m3/min, 20 m/h",True,188.214,True,166.723,21.4906,55.8837
+"5.5 km TVD, 4 km lateral, 1.5 m3/min, 2 m/h",True,197.643,True,177.411,20.2312,53.642
